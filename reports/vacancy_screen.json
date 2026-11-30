@@ -1,0 +1,56 @@
+{
+  "note": "screening-level MLFF numbers; verify with DFT (PySCF/periodic) before decisions",
+  "results": [
+    {
+      "host": "graphene V_C",
+      "n_pristine": 32,
+      "E_pristine_eV": -295.022,
+      "E_defective_eV": -279.182,
+      "E_vac_vs_free_atom_eV": 13.92,
+      "provenance": "mace:mace_mp-small:vacancy-screen:MPtrj-DFT (MLFF)",
+      "E_vac_vs_solid_ref_eV": 6.759
+    },
+    {
+      "host": "diamond V_C",
+      "n_pristine": 64,
+      "E_pristine_eV": -581.169,
+      "E_defective_eV": -566.845,
+      "E_vac_vs_free_atom_eV": 12.405,
+      "provenance": "mace:mace_mp-small:vacancy-screen:MPtrj-DFT (MLFF)",
+      "E_vac_vs_solid_ref_eV": 5.244
+    },
+    {
+      "host": "hBN V_B",
+      "n_pristine": 32,
+      "E_pristine_eV": -280.305,
+      "E_defective_eV": -265.879,
+      "E_vac_vs_free_atom_eV": 13.418,
+      "provenance": "mace:mace_mp-small:vacancy-screen:MPtrj-DFT (MLFF)"
+    },
+    {
+      "host": "WSe2 V_Se",
+      "n_pristine": 27,
+      "E_pristine_eV": -193.913,
+      "E_defective_eV": -187.424,
+      "E_vac_vs_free_atom_eV": 5.549,
+      "provenance": "mace:mace_mp-small:vacancy-screen:MPtrj-DFT (MLFF)"
+    },
+    {
+      "host": "MoS2 V_S",
+      "n_pristine": 27,
+      "E_pristine_eV": -195.237,
+      "E_defective_eV": -188.368,
+      "E_vac_vs_free_atom_eV": 5.715,
+      "provenance": "mace:mace_mp-small:vacancy-screen:MPtrj-DFT (MLFF)"
+    },
+    {
+      "host": "SiC V_Si",
+      "n_pristine": 64,
+      "E_pristine_eV": -482.754,
+      "E_defective_eV": -468.348,
+      "E_vac_vs_free_atom_eV": 13.391,
+      "provenance": "mace:mace_mp-small:vacancy-screen:MPtrj-DFT (MLFF)",
+      "E_vac_vs_solid_ref_eV": 9.036
+    }
+  ]
+}

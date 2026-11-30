@@ -1,0 +1,821 @@
+{
+  "prompt": "research/emitter-chemistry-prompt.md",
+  "Q": 10000000.0,
+  "V": "0.5*(lambda/n)^3",
+  "candidates": [
+    {
+      "host": "hBN",
+      "defect": "V_B- (boron vacancy)",
+      "lam_nm": 575,
+      "n": 2.1,
+      "mu_D": 2.0,
+      "gamma_300K_MHz": 3000000.0,
+      "qe": 0.5,
+      "best_g_MHz": 500,
+      "charge": "blinking / spectral diffusion at 300 K",
+      "integration": "2D transfer onto cavity, easy",
+      "physics": {
+        "V_m3": 0.0,
+        "g_2pi_MHz": 6609.8423,
+        "kappa_2pi_MHz": 52.1378,
+        "f_cav": 521.3782
+      },
+      "g_over_gamma": 0.002,
+      "g_over_kappa": 126.776,
+      "blockade_ok_gk3": false,
+      "numbers_provenance": "seed literature values (mu_D, gamma_300K) + physics-calc g/kappa; VERIFY against mined refs"
+    },
+    {
+      "host": "diamond",
+      "defect": "NV-",
+      "lam_nm": 637,
+      "n": 2.4,
+      "mu_D": 3.9,
+      "gamma_300K_MHz": 1000,
+      "qe": 0.7,
+      "best_g_MHz": 300,
+      "charge": "stable charge state, ms spin T1 at 300 K",
+      "integration": "nanodiamond in/near cavity; quenching risk",
+      "physics": {
+        "V_m3": 0.0,
+        "g_2pi_MHz": 11227.3822,
+        "kappa_2pi_MHz": 47.0632,
+        "f_cav": 470.6318
+      },
+      "g_over_gamma": 11.227,
+      "g_over_kappa": 238.56,
+      "blockade_ok_gk3": true,
+      "numbers_provenance": "seed literature values (mu_D, gamma_300K) + physics-calc g/kappa; VERIFY against mined refs"
+    },
+    {
+      "host": "diamond",
+      "defect": "SiV-",
+      "lam_nm": 738,
+      "n": 2.4,
+      "mu_D": 2.9,
+      "gamma_300K_MHz": 3000,
+      "qe": 0.7,
+      "best_g_MHz": 10000,
+      "charge": "stable, narrow ZPL at low T; broadens at 300 K",
+      "integration": "diamond PC cavity, mature",
+      "physics": {
+        "V_m3": 0.0,
+        "g_2pi_MHz": 6219.8232,
+        "kappa_2pi_MHz": 40.6223,
+        "f_cav": 406.2228
+      },
+      "g_over_gamma": 2.073,
+      "g_over_kappa": 153.114,
+      "blockade_ok_gk3": true,
+      "numbers_provenance": "seed literature values (mu_D, gamma_300K) + physics-calc g/kappa; VERIFY against mined refs"
+    },
+    {
+      "host": "diamond",
+      "defect": "GeV / SnV",
+      "lam_nm": 602,
+      "n": 2.4,
+      "mu_D": 4.5,
+      "gamma_300K_MHz": 5000,
+      "qe": 0.6,
+      "best_g_MHz": 5000,
+      "charge": "stable; SnV better at 300 K",
+      "integration": "diamond PC cavity",
+      "physics": {
+        "V_m3": 0.0,
+        "g_2pi_MHz": 14504.8184,
+        "kappa_2pi_MHz": 49.7994,
+        "f_cav": 497.9941
+      },
+      "g_over_gamma": 2.901,
+      "g_over_kappa": 291.265,
+      "blockade_ok_gk3": true,
+      "numbers_provenance": "seed literature values (mu_D, gamma_300K) + physics-calc g/kappa; VERIFY against mined refs"
+    },
+    {
+      "host": "SiC",
+      "defect": "V_Si / divacancy",
+      "lam_nm": 738,
+      "n": 2.65,
+      "mu_D": 3.0,
+      "gamma_300K_MHz": 2000,
+      "qe": 0.5,
+      "best_g_MHz": 1000,
+      "charge": "stable; long spin coherence",
+      "integration": "SiC cavities, telecom-adjacent option ~1100 nm",
+      "physics": {
+        "V_m3": 0.0,
+        "g_2pi_MHz": 6761.1195,
+        "kappa_2pi_MHz": 40.6223,
+        "f_cav": 406.2228
+      },
+      "g_over_gamma": 3.381,
+      "g_over_kappa": 166.439,
+      "blockade_ok_gk3": true,
+      "numbers_provenance": "seed literature values (mu_D, gamma_300K) + physics-calc g/kappa; VERIFY against mined refs"
+    },
+    {
+      "host": "WSe2/MoS2 monolayer",
+      "defect": "chalcogen vacancy",
+      "lam_nm": 760,
+      "n": 2.8,
+      "mu_D": 7.0,
+      "gamma_300K_MHz": 100000.0,
+      "qe": 0.3,
+      "best_g_MHz": 2000,
+      "charge": "blinking, spectral diffusion; sits ON cavity surface",
+      "integration": "by construction on surface; quenching risk",
+      "physics": {
+        "V_m3": 0.0,
+        "g_2pi_MHz": 15291.0397,
+        "kappa_2pi_MHz": 39.4464,
+        "f_cav": 394.4638
+      },
+      "g_over_gamma": 0.153,
+      "g_over_kappa": 387.641,
+      "blockade_ok_gk3": false,
+      "numbers_provenance": "seed literature values (mu_D, gamma_300K) + physics-calc g/kappa; VERIFY against mined refs"
+    },
+    {
+      "host": "CsPbBr3 nanocrystal",
+      "defect": "- (intrinsic exciton)",
+      "lam_nm": 530,
+      "n": 2.3,
+      "mu_D": 15.0,
+      "gamma_300K_MHz": 3000000.0,
+      "qe": 0.9,
+      "best_g_MHz": 100,
+      "charge": "blinking, spectral diffusion, photodegradation",
+      "integration": "easy to place, unstable chemically",
+      "physics": {
+        "V_m3": 0.0,
+        "g_2pi_MHz": 61064.7499,
+        "kappa_2pi_MHz": 56.5646,
+        "f_cav": 565.6461
+      },
+      "g_over_gamma": 0.02,
+      "g_over_kappa": 1079.557,
+      "blockade_ok_gk3": false,
+      "numbers_provenance": "seed literature values (mu_D, gamma_300K) + physics-calc g/kappa; VERIFY against mined refs"
+    }
+  ],
+  "refs_by_query": {
+    "hBN boron vacancy single photon emitter linewidth room temperature": [
+      {
+        "title": "Site-specific stable deterministic single photon emitters with low Huang-Rhys value in layered hexagonal boron nitride at room temperature",
+        "doi": null,
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Development of stable room-temperature bright single-photon emitters using atomic defects in hexagonal-boron nitride flakes (h-BN) provides significant promises for quantum technologies. However, an outstanding challenge in h-BN is creating site-specific, stable, high emission rate single photon emi"
+      },
+      {
+        "title": "Room-temperature strong coupling in a single photon emitter-dielectric metasurface system",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Single-photon sources with high brightness and long coherence time are promising qubit candidates for quantum technology. To this end, interfacing emitters with high-finesse cavities is required, especially in the strong coupling regime, which so far has only been limited to cryogenic temperatures. "
+      },
+      {
+        "title": "Room-temperature giant Stark effect of single photon emitter in van der Waals material",
+        "doi": "10.1021/acs.nanolett.9b02640",
+        "year": "2019",
+        "verified": true,
+        "provenance": "crossref:10.1021/acs.nanolett.9b02640",
+        "source": "arxiv",
+        "abstract": "Single photon emitters (SPEs) are critical building blocks needed for quantum science and technology. For practical applications, large-scale room-temperature solid-state platforms are required. Color centers in layered hexagonal boron nitride (hBN) have recently been found to be ultra-bright and st"
+      },
+      {
+        "title": "Temporal coherence of single photons emitted by hexagonal Boron Nitride defects at room temperature",
+        "doi": "10.1021/acsphotonics.5c02227",
+        "year": "2025",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Color centers in hexagonal boron nitride (hBN) emerge as promising quantum light sources at room temperature, with potential applications in quantum communications, among others. The temporal coherence of emitted photons (i.e. their capacity to interfere and distribute photonic entanglement) is esse"
+      },
+      {
+        "title": "Tunable and high purity room-temperature single photon emission from atomic defects in hexagonal boron nitride",
+        "doi": "10.1038/s41467-017-00810-2",
+        "year": "2016",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Two-dimensional van der Waals materials have emerged as promising platforms for solid-state quantum information processing devices with unusual potential for heterogeneous assembly. Recently, bright and photostable single photon emitters were reported from atomic defects in layered hexagonal boron n"
+      }
+    ],
+    "hBN single photon emitter nanophotonic cavity strong coupling Purcell": [
+      {
+        "title": "Coupling hBN quantum emitters to 1D photonic crystal cavities",
+        "doi": null,
+        "year": "2019",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Quantum photonics technologies require a scalable approach for integration of non-classical light sources with photonic resonators to achieve strong light confinement and enhancement of quantum light emission. Point defects from hexagonal Boron Nitride (hBN) are amongst the front runners for single "
+      },
+      {
+        "title": "Purcell enhancement of a cavity-coupled emitter in hexagonal boron nitride",
+        "doi": null,
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Integration of solid state quantum emitters into nanophotonic circuits is a critical step towards fully on-chip quantum photonic based technologies. Among potential materials platforms, quantum emitters in hexagonal boron nitride have emerged over the last years as viable candidate. While the fundam"
+      },
+      {
+        "title": "A hybrid single quantum dot coupled cavity on a CMOS-compatible SiC photonic chip for Purcell-enhanced deterministic single-photon emission",
+        "doi": "10.1038/s41377-024-01676-y",
+        "year": "2024",
+        "verified": true,
+        "provenance": "crossref:10.1038/s41377-024-01676-y",
+        "source": "arxiv",
+        "abstract": "The ability to control nonclassical light emission from a single quantum emitter by an integrated cavity may unleash new perspectives for integrated photonic quantum applications. However, coupling a single quantum emitter to cavity within photonic circuitry towards creation of the Purcell-enhanced "
+      },
+      {
+        "title": "A telecom band single-photon source using a grafted carbon nanotube coupled to a fiber Fabry-Perot cavity in the Purcell regime",
+        "doi": "10.1021/acsphotonics.3c00541",
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report on the coupling of a reconfigurable high Q fiber micro-cavity to an organic color center grafted to a carbon nanotube for telecom wavelength emission of single photons in the Purcell regime. Using three complementary approaches we assess various figures of merit of this tunable single phot"
+      },
+      {
+        "title": "Purcell modified Doppler cooling of quantum emitters inside optical cavities",
+        "doi": "10.1103/PhysRevA.110.013115",
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Standard cavity cooling of atoms or dielectric particles is based on the action of dispersive optical forces in high-finesse cavities. We investigate here a complementary regime characterized by large cavity losses, resembling the standard Doppler cooling technique. For a single two-level emitter a "
+      }
+    ],
+    "NV center diamond photonic crystal cavity strong coupling vacuum Rabi room temperature": [
+      {
+        "title": "Hybrid photonic crystal cavity and waveguide for coupling to diamond NV-centers",
+        "doi": "10.1364/OE.17.009588",
+        "year": "2009",
+        "verified": true,
+        "provenance": "crossref:10.1364/OE.17.009588",
+        "source": "arxiv",
+        "abstract": "A design for an ultra-high Q photonic crystal nanocavity engineered to interact with nitrogen-vacancy (NV) centers located near the surface of a single crystal diamond sample is presented. The structure is based upon a nanowire photonic crystal geometry, and consists of a patterned high refractive i"
+      },
+      {
+        "title": "Nanoimplantation and Purcell enhancement of single NV centers in photonic crystal cavities in diamond",
+        "doi": "10.1063/1.4922117",
+        "year": "2015",
+        "verified": true,
+        "provenance": "crossref:10.1063/1.4922117",
+        "source": "arxiv",
+        "abstract": "We present the controlled creation of single nitrogen-vacancy (NV) centers via ion implantation at the center of a photonic crystal cavity which is fabricated in an ultrapure, single crystal diamond membrane. High-resolution placement of NV centers is achieved using collimation of a 5keV-nitrogen io"
+      },
+      {
+        "title": "Strong Coupling between a Single NV Spin and the Rotational Mode of Diamonds Levitating in an Ion Trap",
+        "doi": "10.1103/PhysRevA.96.063810",
+        "year": "2017",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevA.96.063810",
+        "source": "arxiv",
+        "abstract": "A scheme for strong coupling between a single atomic spin and the rotational mode of levitating nanoparticles is proposed. The idea is based on spin read-out of NV centers embedded in aspherical nanodiamonds levitating in an ion trap. We show that the asymmetry of the diamond induces a rotational co"
+      },
+      {
+        "title": "Deterministic coupling of delta-doped NV centers to a nanobeam photonic crystal cavity",
+        "doi": "10.1063/1.4904909",
+        "year": "2014",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The negatively-charged nitrogen vacancy center (NV) in diamond has generated significant interest as a platform for quantum information processing and sensing in the solid state. For most applications, high quality optical cavities are required to enhance the NV zero-phonon line (ZPL) emission. An o"
+      },
+      {
+        "title": "Observing hyperfine interactions of NV centers in diamond in an advanced quantum teaching lab",
+        "doi": "10.1119/5.0075519",
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The negatively charged nitrogen-vacancy (NV$^-$) center in diamond is a model quantum system for university teaching labs due to its room-temperature compatibility and cost-effective operation. Based on the low-cost experimental setup that we have developed and described for the coherent control of "
+      }
+    ],
+    "SiV center diamond nanocavity strong coupling g 2pi Sipahigil": [
+      {
+        "title": "Constraining the p-mode--g-mode tidal instability with GW170817",
+        "doi": "10.1103/PhysRevLett.122.061104",
+        "year": "2018",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevLett.122.061104",
+        "source": "arxiv",
+        "abstract": "We analyze the impact of a proposed tidal instability coupling $p$-modes and $g$-modes within neutron stars on GW170817. This non-resonant instability transfers energy from the orbit of the binary to internal modes of the stars, accelerating the gravitational-wave driven inspiral. We model the impac"
+      },
+      {
+        "title": "Expected Performance of the ATLAS Experiment - Detector, Trigger and Physics",
+        "doi": null,
+        "year": "2008",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A detailed study is presented of the expected performance of the ATLAS detector. The reconstruction of tracks, leptons, photons, missing energy and jets is investigated, together with the performance of b-tagging and the trigger. The physics potential for a variety of interesting physics processes, "
+      },
+      {
+        "title": "Observation of the rare $B^0_s\\to\u03bc^+\u03bc^-$ decay from the combined analysis of CMS and LHCb data",
+        "doi": "10.1038/nature14474",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1038/nature14474",
+        "source": "arxiv",
+        "abstract": "A joint measurement is presented of the branching fractions $B^0_s\\to\u03bc^+\u03bc^-$ and $B^0\\to\u03bc^+\u03bc^-$ in proton-proton collisions at the LHC by the CMS and LHCb experiments. The data samples were collected in 2011 at a centre-of-mass energy of 7 TeV, and in 2012 at 8 TeV. The combined analysis produces th"
+      },
+      {
+        "title": "Search for High-energy Neutrinos from Binary Neutron Star Merger GW170817 with ANTARES, IceCube, and the Pierre Auger Observatory",
+        "doi": "10.3847/2041-8213/aa9aed",
+        "year": "2017",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The Advanced LIGO and Advanced Virgo observatories recently discovered gravitational waves from a binary neutron star inspiral. A short gamma-ray burst (GRB) that followed the merger of this binary was also recorded by the Fermi Gamma-ray Burst Monitor (Fermi-GBM), and the Anticoincidence Shield for"
+      },
+      {
+        "title": "Improved measurement of $\u03b7/ \u03b7^{\\prime}$ mixing in $B^{0}_{(s)} \\rightarrow J/\u03c8\u03b7^{(\\prime)}$ decays",
+        "doi": "10.1007/JHEP10(2025)113",
+        "year": "2025",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Branching fraction ratios between the decays $B^{0}_{(s)} \\rightarrow J/\u03c8\u03b7^{(\\prime)}$ are measured using proton-proton collision data collected by the LHCb experiment at centre-of-mass energies of $7$, $8$ and $13~\\textrm{TeV}$, corresponding to an integrated luminosity of $9~ \\textrm{fb}^{-1}$. Th"
+      }
+    ],
+    "silicon vacancy SiC cavity QED room temperature linewidth": [
+      {
+        "title": "Room temperature coherent spin alignment of silicon vacancies in 4H- and 6H-SiC",
+        "doi": "10.1103/PhysRevLett.108.226402",
+        "year": "2012",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevLett.108.226402",
+        "source": "arxiv",
+        "abstract": "We report the realization of the optically induced inverse population of the ground-state spin sublevels of the silicon vacancies ($V_{\\mathrm{Si}}$) in silicon carbide (SiC) at room temperature. The data show that the probed silicon vacancy spin ensemble can be prepared in a coherent superposition "
+      },
+      {
+        "title": "Quantum sensing with duplex qubits of silicon vacancy centers in SiC at room temperature",
+        "doi": "10.1038/s41534-025-01011-2",
+        "year": "2024",
+        "verified": true,
+        "provenance": "crossref:10.1038/s41534-025-01011-2",
+        "source": "arxiv",
+        "abstract": "The silicon vacancy center in Silicon Carbide (SiC) provides an optically addressable qubit at room temperature in its spin-$\\frac{3}{2}$ electronic state. However, optical spin initialization and readout are less efficient compared to those of spin-1 systems, such as nitrogen-vacancy centers in dia"
+      },
+      {
+        "title": "Identification of Si-vacancy related room temperature qubits in 4H silicon carbide",
+        "doi": "10.1103/PhysRevB.96.161114",
+        "year": "2017",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevB.96.161114",
+        "source": "arxiv",
+        "abstract": "Identification of microscopic configuration of point defects acting as quantum bits is a key step in the advance of quantum information processing and sensing. Among the numerous candidates, silicon vacancy related centers in silicon carbide (SiC) have shown remarkable properties owing to their part"
+      },
+      {
+        "title": "Optical diode effect in the room-temperature multiferroic BiFeO$_3",
+        "doi": "10.1103/PhysRevLett.115.127203",
+        "year": "2015",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Multiferroics permit the magnetic control of the electric polarization and electric control of the magnetization. These static magnetoelectric (ME) effects are of enormous interest: The ability to read and write a magnetic state current-free by an electric voltage would provide a huge technological "
+      },
+      {
+        "title": "Spin Coherence and Echo Modulation of the Silicon Vacancy in 4H-SiC at Room Temperature",
+        "doi": "10.1103/PhysRevB.92.161202",
+        "year": "2015",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The silicon vacancy in silicon carbide is a strong emergent candidate for applications in quantum information processing and sensing. We perform room temperature optically-detected magnetic resonance and spin echo measurements on an ensemble of vacancies and find the properties depend strongly on ma"
+      }
+    ],
+    "WSe2 monolayer quantum emitter cavity room temperature Purcell": [
+      {
+        "title": "Room Temperature Ferroelectricity, Ferromagnetism, and Anomalous Hall Effect in Half-metallic Monolayer CrTe",
+        "doi": null,
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Two-dimensional materials hosting ferroelectricity and ferromagnetism are crucial for low-power and high-speed information processing technologies. However, intrinsic 2D multiferroics in the monolayer limit are rare. Here, we demonstrate that monolayer CrTe, obtained by cleaving the [002] surface, i"
+      },
+      {
+        "title": "Cqlib: A High-Performance Software Stack for Quantum Computing",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "This paper presents Cqlib, a high-performance software stack for quantum computing built around a unified quantum circuit model. Its native Rust core provides efficient implementations of circuit processing, quantum-state and operator computation, compilation, and optimization, while Python and C in"
+      },
+      {
+        "title": "Purcell modified Doppler cooling of quantum emitters inside optical cavities",
+        "doi": "10.1103/PhysRevA.110.013115",
+        "year": "2023",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevA.110.013115",
+        "source": "arxiv",
+        "abstract": "Standard cavity cooling of atoms or dielectric particles is based on the action of dispersive optical forces in high-finesse cavities. We investigate here a complementary regime characterized by large cavity losses, resembling the standard Doppler cooling technique. For a single two-level emitter a "
+      },
+      {
+        "title": "Room temperature Tamm-Plasmon Exciton-Polaritons with a WSe2 monolayer",
+        "doi": "10.1038/ncomms13328",
+        "year": "2016",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Solid state cavity quantum electrodynamics is a rapidly advancing field which explores the frontiers of light-matter coupling. Plasmonic approaches are of particular interest in this field, since they carry the potential to squeeze optical modes to spaces significantly below the diffraction limit1,2"
+      },
+      {
+        "title": "Imaging strain-localized exciton states in nanoscale bubbles in monolayer WSe2 at room temperature",
+        "doi": "10.1038/s41565-020-0730-5",
+        "year": "2020",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "In monolayer transition metal dichalcogenides, quantum emitters are associated with localized strain that can be deterministically applied to create designer nano-arrays of single photon sources. Despite an overwhelming empirical correlation with local strain, the nanoscale interplay between strain,"
+      }
+    ],
+    "CsPbBr3 perovskite nanocrystal single photon antibunching g2 room temperature": [
+      {
+        "title": "Room Temperature Continuous-wave Excited Biexciton Emission in CsPbBr3 Nanocrystals",
+        "doi": null,
+        "year": "2018",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Biexcitons are a manifestation of many-body excitonic interactions crucial for quantum information and quantum computation in the construction of coherent combinations of quantum states. However, due to their small binding energy and low transition efficiency, most biexcitons in conventional semicon"
+      },
+      {
+        "title": "Coherent Spin Precession and Lifetime-Limited Spin Dephasing in CsPbBr3 Perovskite Nanocrystals",
+        "doi": "10.1021/acs.nanolett.0c03329",
+        "year": "2020",
+        "verified": true,
+        "provenance": "crossref:10.1021/acs.nanolett.0c03329",
+        "source": "arxiv",
+        "abstract": "Carrier spins in semiconductor nanocrystals are promising candidates for quantum information processing. Using a combination of time-resolved Faraday rotation and photoluminescence spectroscopies, we demonstrate optical spin polarization and coherent spin precession in colloidal CsPbBr3 nanocrystals"
+      },
+      {
+        "title": "Biexcitons are bound in CsPbBr3 Perovskite Nanocrystals",
+        "doi": null,
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We study the energetics of quasi-particle excitations in CsPbBr3 perovskite nanocrystals using path integral molecular dynamics simulations. Employing detailed molecular models, we elucidate the interplay of anharmonic lattice degrees of freedom, dielectric confinement, and electronic correlation on"
+      },
+      {
+        "title": "Experimental study of perovskite nanocrystals as single photon sources for integrated quantum photonics",
+        "doi": null,
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "This thesis is devoted to the study of the coupling of single-photon emitters with photonic nanostructures by using the properties of the near field of a photonic structure in view of the realization of a compact integrated single-photon source for quantum applications. The first part of my thesis w"
+      },
+      {
+        "title": "Single Photon Emission from Single Perovskite Nanocrystals of Cesium Lead Bromide",
+        "doi": "10.1021/acsnano.5b05769",
+        "year": "2015",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The power conversion efficiency of photovoltaic devices based on semiconductor perovskites has reached ~20% after just several years of research efforts. With concomitant discoveries of other promising applications in lasers, light-emitting diodes and photodetectors, it is natural to anticipate what"
+      }
+    ],
+    "photon blockade g2 0.5 room temperature solid state emitter cavity 300 K": [
+      {
+        "title": "Measurement of the CKM angle $\u03b3$ in $B^{\\pm} \\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-})h^{\\pm}$ decays with a novel approach",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A measurement of the CKM angle $\u03b3$ and related strong-phase parameters is performed using a novel, model-independent approach in ${B^{\\pm}\\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-}) h^{\\pm}}$ decays, where $h^{(\\prime)} \\equiv \u03c0, K$. The analysis uses a joint data sample of elect"
+      },
+      {
+        "title": "Measurement of $K_S^0$ and $K^{*0}$ in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
+        "doi": "10.1103/PhysRevC.90.054905",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevC.90.054905",
+        "source": "arxiv",
+        "abstract": "The PHENIX experiment at the Relativistic Heavy Ion Collider has performed a systematic study of $K_S^0$ and $K^{*0}$ meson production at midrapidity in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The $K_S^0$ and $K^{*0}$ mesons are reconstructed via their $K_S^0 \\righ"
+      },
+      {
+        "title": "Measurement of decay-time dependent $CP$ violation in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ using 2019--2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report a measurement of decay-time dependent $CP$-violating parameters in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ decays. We use $(198.0 \\pm 3.0) \\times 10^6\\ B\\overline{B}$ pairs collected at the $\u03a5(4S)$ resonance with the Belle II detector at the SuperKEKB asymmetric-energy $e^+e^-$ collider. The o"
+      },
+      {
+        "title": "Measurements of the branching fractions for $B \\to K^{*}\u03b3$ decays at Belle II",
+        "doi": null,
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "This paper reports a study of $B \\to K^{*}\u03b3$ decays using $62.8\\pm 0.6$ fb$^{-1}$ of data collected during 2019--2020 by the Belle II experiment at the SuperKEKB $e^{+}e^{-}$ asymmetric-energy collider, corresponding to $(68.2 \\pm 0.8) \\times 10^6$ $B\\overline{B}$ events. We find $454 \\pm 28$, $50 \\"
+      },
+      {
+        "title": "Measurement of the branching fractions and $CP$ asymmetries of $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$ decays in 2019-2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We determine the branching fractions ${\\mathcal{B}}$ and $CP$ asymmetries ${\\mathcal{A}_{\\it CP}}$ of the decays $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$. The results are based on a data set containing 198 million bottom-antibottom meson pairs corresponding to an integrated luminosity"
+      }
+    ],
+    "isotopically enriched diamond 12C nuclear spin T2 decoherence Abobeih": [
+      {
+        "title": "The Frontiers of Nuclear Science, A Long Range Plan",
+        "doi": null,
+        "year": "2008",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "This is a copy of the 2007 report prepared by the DOE/NSF Nuclear Science Advisory Committee in response to the charge from DOE and NSF to \"conduct a study of the opportunities and priorities for U.S. nuclear physics research and recommend a long range plan that will provide a framework for coordina"
+      },
+      {
+        "title": "Ultra long spin decoherence times in graphene quantum dots with a small number of nuclear spins",
+        "doi": "10.1103/PhysRevB.88.245441",
+        "year": "2013",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevB.88.245441",
+        "source": "arxiv",
+        "abstract": "We study the dynamics of an electron spin in a graphene quantum dot, which is interacting with a bath of less than ten nuclear spins via the anisotropic hyperfine interaction. Due to substantial progress in the fabrication of graphene quantum dots, the consideration of such a small number of nuclear"
+      },
+      {
+        "title": "Electron spin decoherence in isotope-enriched silicon",
+        "doi": "10.1103/PhysRevLett.105.187602",
+        "year": "2010",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevLett.105.187602",
+        "source": "arxiv",
+        "abstract": "Silicon is promising for spin-based quantum computation because nuclear spins, a source of magnetic noise, may be eliminated through isotopic enrichment. Long spin decoherence times, $T_2$, have been measured in isotope-enriched silicon but come far short of the $T_2 = 2 T_1$ limit. The effect of nu"
+      },
+      {
+        "title": "Nuclear Symmetry Energy Extracted from Laboratory Experiments",
+        "doi": "10.1080/10619127.2017.1388681",
+        "year": "2017",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Some recent progress and open questions in extracting and understanding the new physics underlying the density dependence of nuclear symmetry energy from laboratory experiments are discussed."
+      },
+      {
+        "title": "Comparison of nuclear data uncertainty propagation methodologies for PWR burn-up simulations",
+        "doi": "10.1016/j.anucene.2014.10.022",
+        "year": "2014",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Several methodologies using different levels of approximations have been developed for propagating nuclear data uncertainties in nuclear burn-up simulations. Most methods fall into the two broad classes of Monte Carlo approaches, which are exact apart from statistical uncertainties but require addit"
+      }
+    ],
+    "hBN 15N isotope nuclear spin coherence boron vacancy": [
+      {
+        "title": "The Frontiers of Nuclear Science, A Long Range Plan",
+        "doi": null,
+        "year": "2008",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "This is a copy of the 2007 report prepared by the DOE/NSF Nuclear Science Advisory Committee in response to the charge from DOE and NSF to \"conduct a study of the opportunities and priorities for U.S. nuclear physics research and recommend a long range plan that will provide a framework for coordina"
+      },
+      {
+        "title": "Nitrogen isotope effects on boron vacancy quantum sensors in hexagonal boron nitride",
+        "doi": "10.35848/1882-0786/acf7aa",
+        "year": "2023",
+        "verified": true,
+        "provenance": "crossref:10.35848/1882-0786/acf7aa",
+        "source": "arxiv",
+        "abstract": "There has been growing interest in studying hexagonal boron nitride (hBN) for quantum technologies. Here, we investigate nitrogen isotope effects on boron vacancy (V$_\\text{B}$) defects, one of the candidates for quantum sensors, in $^{15}$N isotopically enriched hBN synthesized using a metathesis r"
+      },
+      {
+        "title": "Tuning Boron-Vacancy Qubit Coherence through Layer Number in hBN",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The negatively charged boron vacancy ($\\VB$) in hexagonal boron nitride (\\hBN{}) was the first optically addressable spin qubit identified inside a van der Waals crystal, allowing atomically defined placement relative to a target. Its coherence in bulk \\hBN{} is limited by the boron nuclei of the la"
+      },
+      {
+        "title": "Spin-coherence characterization of boron vacancy defects in hexagonal boron nitride with broadband microwave pulses",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Negatively charged boron vacancy (VB-) defects in hexagonal boron nitride (hBN) are promising for nanoscale-proximity quantum sensing. To evaluate their performance, it is important to characterize the spin coherence times T2* and T2. In this study, we realized sub-GHz Rabi oscillations of VB- using"
+      },
+      {
+        "title": "Electron-nuclear coherent coupling and nuclear spin readout through optically polarized VB- spin states in hBN",
+        "doi": "10.1021/acs.nanolett.1c04610",
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Coherent coupling of defect spins with surrounding nuclei along with the endowment to read out the latter, are basic requirements for an application in quantum technologies. We show that negatively charged boron vacancies (VB-) in electron-irradiated hexagonal boron nitride (hBN) meet these prerequi"
+      }
+    ],
+    "spectral diffusion quantum emitter ALD Al2O3 HfO2 coating room temperature": [
+      {
+        "title": "Cqlib: A High-Performance Software Stack for Quantum Computing",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "This paper presents Cqlib, a high-performance software stack for quantum computing built around a unified quantum circuit model. Its native Rust core provides efficient implementations of circuit processing, quantum-state and operator computation, compilation, and optimization, while Python and C in"
+      },
+      {
+        "title": "Nanolaminated Al2O3/HfO2 dielectrics for silicon carbide based devices",
+        "doi": "10.1116/1.5134662",
+        "year": "2020",
+        "verified": true,
+        "provenance": "crossref:10.1116/1.5134662",
+        "source": "arxiv",
+        "abstract": "Nanolaminated Al2O3/HfO2 thin films as well as single Al2O3 and HfO2 layers have been grown as gate dielectrics by Plasma Enhanced Atomic Layer Deposition (PEALD) technique on silicon carbide (4H-SiC) substrates. All the three dielectric films have been deposited at temperature as low as 250\u00b0C, with"
+      },
+      {
+        "title": "Optical diode effect in the room-temperature multiferroic BiFeO$_3",
+        "doi": "10.1103/PhysRevLett.115.127203",
+        "year": "2015",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevLett.115.127203",
+        "source": "arxiv",
+        "abstract": "Multiferroics permit the magnetic control of the electric polarization and electric control of the magnetization. These static magnetoelectric (ME) effects are of enormous interest: The ability to read and write a magnetic state current-free by an electric voltage would provide a huge technological "
+      },
+      {
+        "title": "Hunting for Room Temperature Superconductors",
+        "doi": "10.59717/j.xinn-mater.2024.100119",
+        "year": "2025",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Room temperature superconductivity, as one of the famous jewels on the crown of physics, has attracted continuous attention and unremitting efforts from numerous scientists. In recent years, more and more reports on room temperature superconductivity evoke many anticipations, but results remain cont"
+      },
+      {
+        "title": "A streamlined approach to particle ALD coating of spherical beads",
+        "doi": null,
+        "year": "2016",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Conformal Atomic Layer Deposition (ALD) of nanoparticles is an now an established nanofabrication concept employed by many researchers for applications such as creating diffusion barriers, tuning catalysis, or masking a toxic particle core with a biocompatible shell. To conformally coat many grams o"
+      }
+    ],
+    "boron vacancy hBN creation electron irradiation annealing dose temperature": [
+      {
+        "title": "Creation of single vacancies in hBN with electron irradiation",
+        "doi": "10.1002/smll.202301926",
+        "year": "2023",
+        "verified": true,
+        "provenance": "crossref:10.1002/smll.202301926",
+        "source": "arxiv",
+        "abstract": "Understanding electron irradiation effects is vital not only for reliable transmission electron microscopy characterization, but increasingly also for the controlled manipulation of two-dimensional materials. The displacement cross sections of monolayer hBN are measured using aberration-corrected sc"
+      },
+      {
+        "title": "Quantifying the creation of negatively charged boron vacancies in He-ion irradiated hexagonal boron nitride",
+        "doi": "10.1103/PhysRevMaterials.9.056203",
+        "year": "2025",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevMaterials.9.056203",
+        "source": "arxiv",
+        "abstract": "Hexagonal boron nitride (hBN) hosts luminescent defects possessing spin qualities compatible with quantum sensing protocols at room temperature. Vacancies, in particular, are readily obtained via exposure to high-energy ion beams. While the defect creation mechanism via such irradiation is well unde"
+      },
+      {
+        "title": "Competition between vacancy creation and filling in defect-engineering of hBN",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Hexagonal boron nitride (hBN) has recently become the focus of intense research as a material that can host quantum emitters. It is known that such emission is related to point defects, but in order to conclusively correlate specific defects to their spectra, having control over the defect creation "
+      },
+      {
+        "title": "Optimisation of electron irradiation for creating spin ensembles in hexagonal boron nitride",
+        "doi": "10.1088/2633-4356/ad65ae",
+        "year": "2024",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Boron vacancy centre ($V_{\\rm B}^-$) ensembles in hexagonal boron nitride (hBN) have attracted recent interest for their potential as two-dimensional solid-state quantum sensors. Irradiation is necessary for $V_{\\rm B}^-$ creation, however, to date only limited attention has been given to optimising"
+      },
+      {
+        "title": "High Magnetoresistance Ratio on hBN Boron-Vacancy/Graphene Magnetic Tunnel Junction",
+        "doi": "10.1039/D4CP00218K",
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We presents a new strategy to create a van der Waals-based magnetic tunnel junction (MTJ) that consists of a three-atom layer thickness of graphene (Gr) sandwiched with hexagonal boron nitride (hBN) by introducing a monoatomic Boron vacancy in both hBN layers. The magnetic properties and electronic "
+      }
+    ],
+    "nitrogen vacancy diamond creation irradiation annealing recipe CVD": [
+      {
+        "title": "Circularly polarized microwaves for magnetic resonance study in the GHz range: application to nitrogen-vacancy in diamonds",
+        "doi": null,
+        "year": "2015",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The ability to create time-dependent magnetic fields of controlled polarization is essential for many experiments with magnetic resonance. We describe a microstrip circuit that allows us to generate strong magnetic field at microwave frequencies with arbitrary adjusted polarization. The circuit perf"
+      },
+      {
+        "title": "Nanoscale Sensing Using Point Defects in Single-Crystal Diamond: Recent Progress on Nitrogen Vacancy Center-Based Sensors",
+        "doi": "10.3390/cryst7050124",
+        "year": "2017",
+        "verified": true,
+        "provenance": "crossref:10.3390/cryst7050124",
+        "source": "arxiv",
+        "abstract": "Individual, luminescent point defects in solids so called color centers are atomic-sized quantum systems enabling sensing and imaging with nanoscale spatial resolution. In this overview, we introduce nanoscale sensing based on individual nitrogen vacancy (NV) centers in diamond. We discuss two centr"
+      },
+      {
+        "title": "Efficient Conversion of Nitrogen to Nitrogen-Vacancy Centers in Diamond Particles with High-Temperature Electron Irradiation",
+        "doi": "10.1016/j.carbon.2020.07.077",
+        "year": "2020",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.carbon.2020.07.077",
+        "source": "arxiv",
+        "abstract": "Fluorescent nanodiamonds containing negatively-charged nitrogen-vacancy (NV$^-$) centers are promising for a wide range of applications, such as for sensing, as fluorescence biomarkers, or to hyperpolarize nuclear spins. NV$^-$ centers are formed from substitutional nitrogen (P1 centers) defects and"
+      },
+      {
+        "title": "200 keV energy electron irradiation of single crystal diamond: Quantification of vacancy and nitrogen-vacancy production",
+        "doi": null,
+        "year": "2025",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Electron irradiation and annealing treatments are a method of colour centre/defect creation in diamond. The depth profile of defects created by low energy 200 keV electrons in single crystal high purity (type II) electronic grade diamond grown via chemical vapour deposition has been investigated. Th"
+      },
+      {
+        "title": "Towards optimized surface $\u03b4$-profiles of nitrogen-vacancy centers activated by helium irradiation in diamond",
+        "doi": "10.1021/acs.nanolett.5b04511",
+        "year": "2016",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The negatively-charged nitrogen-vacancy (NV) center in diamond has been shown recently as an excellent sensor for external spins. Nevertheless, their optimum engineering in the near-surface region still requires quantitative knowledge in regard to their activation by vacancy capture during thermal a"
+      }
+    ],
+    "surface quenching quantum emitter near nanocavity surface spacer layer": [
+      {
+        "title": "Incomplete melting of the Si(100) surface from molecular-dynamics simulations using the Effective-Medium Tight-Binding model",
+        "doi": null,
+        "year": "1996",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We present molecular-dynamics simulations of the Si(100) surface in the temperature range 1100-1750K. To describe the total energy and forces we use the Effective-Medium Tight-Binding model. The defect-free surface is found to melt at the bulk melting point, which we determine to be 1650 K, but for "
+      },
+      {
+        "title": "Fermi surfaces of single layer dielectrics on transition metals",
+        "doi": "10.1016/j.susc.2008.08.043",
+        "year": "2008",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.susc.2008.08.043",
+        "source": "arxiv",
+        "abstract": "Single sheets of hexagonal boron nitride on transition metals provide a model system for single layer dielectrics. The progress in the understanding of h-BN layers on transition metals of the last 10 years are shortly reviewed. Particular emphasis lies on the boron nitride nanomesh on Rh(111), which"
+      },
+      {
+        "title": "Applicability of the Broken-Bond Rule to the Surface Energy of the fcc Metals",
+        "doi": "10.1016/S0039-6028(02)01547-9",
+        "year": "2001",
+        "verified": true,
+        "provenance": "crossref:10.1016/S0039-6028(02)01547-9",
+        "source": "arxiv",
+        "abstract": "We apply the Green's function based full-potential screened Korringa-Kohn-Rostoker method in conjunction with the local density approximation to study the surface energies of the noble and the fcc transition and $sp$ metals. The orientation dependence of the transition metal surface energies can be "
+      },
+      {
+        "title": "Clusters of interstitial carbon atoms near the graphite surface as a possible origin of dome-like features observed by STM",
+        "doi": "10.1016/S0039-6028(99)00893-6",
+        "year": "1999",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Formation of clusters of interstitial carbon atoms between the surface and second atomic layers of graphite is demonstrated by means of molecular dynamics simulations. It is shown that interstitial clusters result in the dome-like surface features that may be associated with some of the hillocks obs"
+      },
+      {
+        "title": "Surface States and Resonances in Field Emission from Low Index Facets of Clean Tungsten",
+        "doi": "10.1016/S0079-6816(01)00032-6",
+        "year": "2001",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The energies, widths, and shapes of features observed in the total energy distributions in field emission from W(100) and W(111) are compared with the results of a full-potential LAPW calculation of the surface density of states based on a supercell model of the crystal structure at the metal-vacuum"
+      }
+    ]
+  }
+}

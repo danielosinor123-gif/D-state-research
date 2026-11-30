@@ -1,0 +1,730 @@
+{
+  "cards": [
+    {
+      "rank": 1,
+      "host": "diamond",
+      "defect": "NV- (in 12C-enriched diamond)",
+      "create": "CVD 12C diamond with N; electron irradiate 2 MeV ~1e17 e/cm2; anneal 800-1000 C vacuum 2 h",
+      "surface": "ALD Al2O3 ~5-10 nm or HfO2; H-termination; avoid O-termination near defect",
+      "place": "deterministic nanodiamond transfer into SiN/diamond L3 cavity, or shallow implant 5-10 nm + anneal",
+      "lam_nm": 637,
+      "n": 2.4,
+      "mu_D": 3.9,
+      "gamma_300K_MHz": 1000,
+      "gives": "spin memory T1 ~ ms at 300 K (maps to surface-code memory row); optical gamma ~ GHz limits gate rate",
+      "payoff": {
+        "g_2pi_MHz": 11227.4,
+        "kappa_2pi_MHz": 47.06,
+        "g_over_kappa": 238.6,
+        "g_over_gamma": 11.23,
+        "blockade_gk3": true,
+        "est_gate_time_ns": 0.1,
+        "provenance": "physics-calc from seed mu/gamma (verify vs mined refs)"
+      }
+    },
+    {
+      "rank": 2,
+      "host": "diamond",
+      "defect": "SiV- / SnV- / GeV- (group-IV)",
+      "create": "CVD diamond with Si/Sn/Ge dopant; no irradiation needed (metal-vacancy forms in situ); anneal 1000-1200 C",
+      "surface": "ALD Al2O3/HfO2 low-loss coating; O-termination typical",
+      "place": "in-situ in diamond photonic crystal cavity (best g)",
+      "lam_nm": 738,
+      "n": 2.4,
+      "mu_D": 2.9,
+      "gamma_300K_MHz": 3000,
+      "gives": "largest demonstrated g in cavities (strong coupling already shown); optical-first qubit, weaker spin memory",
+      "payoff": {
+        "g_2pi_MHz": 6219.8,
+        "kappa_2pi_MHz": 40.62,
+        "g_over_kappa": 153.1,
+        "g_over_gamma": 2.07,
+        "blockade_gk3": true,
+        "est_gate_time_ns": 0.2,
+        "provenance": "physics-calc from seed mu/gamma (verify vs mined refs)"
+      }
+    },
+    {
+      "rank": 3,
+      "host": "SiC (4H)",
+      "defect": "V_Si (silicon vacancy)",
+      "create": "electron irradiate 2 MeV ~1e16-1e17 e/cm2; anneal 1400-1600 C inert gas",
+      "surface": "SiO2 native / ALD Al2O3; SiC surface more benign than diamond",
+      "place": "SiC photonic crystal or microring (telecom-adjacent ~738 nm / divac ~1100 nm)",
+      "lam_nm": 738,
+      "n": 2.65,
+      "mu_D": 3.0,
+      "gamma_300K_MHz": 2000,
+      "gives": "long spin coherence + telecom option; g smaller but g/kappa still >> 3 at Q=1e7",
+      "payoff": {
+        "g_2pi_MHz": 6761.1,
+        "kappa_2pi_MHz": 40.62,
+        "g_over_kappa": 166.4,
+        "g_over_gamma": 3.38,
+        "blockade_gk3": true,
+        "est_gate_time_ns": 0.1,
+        "provenance": "physics-calc from seed mu/gamma (verify vs mined refs)"
+      }
+    }
+  ],
+  "refs_by_query": {
+    "nitrogen vacancy diamond creation electron irradiation annealing 800 1200 C vacuum recipe dose": [
+      {
+        "title": "Reconstruction of interactions in the ProtoDUNE-SP detector with Pandora",
+        "doi": "10.1140/epjc/s10052-023-11733-2",
+        "year": "2022",
+        "verified": true,
+        "provenance": "crossref:10.1140/epjc/s10052-023-11733-2",
+        "source": "arxiv",
+        "abstract": "The Pandora Software Development Kit and algorithm libraries provide pattern-recognition logic essential to the reconstruction of particle interactions in liquid argon time projection chamber detectors. Pandora is the primary event reconstruction software used at ProtoDUNE-SP, a prototype for the De"
+      },
+      {
+        "title": "The Physics of the B Factories",
+        "doi": "10.1140/epjc/s10052-014-3026-9",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1140/epjc/s10052-014-3026-9",
+        "source": "arxiv",
+        "abstract": "This work is on the Physics of the B Factories. Part A of this book contains a brief description of the SLAC and KEK B Factories as well as their detectors, BaBar and Belle, and data taking related issues. Part B discusses tools and methods used by the experiments in order to obtain results. The res"
+      },
+      {
+        "title": "Observation of the $T_{c\\bar{c}1}(4430)^-$ state in $B^0\\to D^{*-}D^0K^+$ decays",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A study of resonant structures in $B^0 \\to D^{*-}D^0K^+$ decays is presented. The analysis uses proton-proton collision data collected by the LHCb experiment at center-of-mass energies of $\\sqrt{s} = 7$, 8, and 13 TeV, corresponding to an integrated luminosity of 9 fb$^{-1}$. The analysis demonstrat"
+      },
+      {
+        "title": "Stringent limits on $C\\!PT$- and Lorentz-invariance violation from $B_s^0$ meson decays",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Tests of fundamental symmetries, such as $C\\!PT$ and Lorentz invariance, provide sensitive probes of physics beyond the standard quantum-field-theory framework. Possible violations of these symmetries are investigated through interference effects in decays of $B_s^0$ mesons to $D_s^-\u03c0^{+}$ states. T"
+      },
+      {
+        "title": "Measurement of $\u039e_{c}^{+}$ production in $p$Pb collisions at $\\sqrt{s_{NN}}=8.16$ TeV at LHCb",
+        "doi": "10.1103/PhysRevC.109.044901",
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A study of prompt $\u039e_{c}^{+}$ production in proton-lead collisions is performed with the LHCb experiment at a centre-of-mass energy per nucleon pair of 8.16 TeV in 2016 in $p$Pb and Pb$p$ collisions with an estimated integrated luminosity of approximately 12.5 and 17.4 nb$^{-1}$, respectively. The $"
+      }
+    ],
+    "shallow NV center near diamond surface nanobeam 300 K linewidth quenching": [
+      {
+        "title": "Measurement of the CKM angle $\u03b3$ in $B^{\\pm} \\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-})h^{\\pm}$ decays with a novel approach",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A measurement of the CKM angle $\u03b3$ and related strong-phase parameters is performed using a novel, model-independent approach in ${B^{\\pm}\\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-}) h^{\\pm}}$ decays, where $h^{(\\prime)} \\equiv \u03c0, K$. The analysis uses a joint data sample of elect"
+      },
+      {
+        "title": "Measurement of $K_S^0$ and $K^{*0}$ in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
+        "doi": "10.1103/PhysRevC.90.054905",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevC.90.054905",
+        "source": "arxiv",
+        "abstract": "The PHENIX experiment at the Relativistic Heavy Ion Collider has performed a systematic study of $K_S^0$ and $K^{*0}$ meson production at midrapidity in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The $K_S^0$ and $K^{*0}$ mesons are reconstructed via their $K_S^0 \\righ"
+      },
+      {
+        "title": "Measurement of decay-time dependent $CP$ violation in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ using 2019--2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report a measurement of decay-time dependent $CP$-violating parameters in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ decays. We use $(198.0 \\pm 3.0) \\times 10^6\\ B\\overline{B}$ pairs collected at the $\u03a5(4S)$ resonance with the Belle II detector at the SuperKEKB asymmetric-energy $e^+e^-$ collider. The o"
+      },
+      {
+        "title": "Measurement of the branching fractions and $CP$ asymmetries of $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$ decays in 2019-2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We determine the branching fractions ${\\mathcal{B}}$ and $CP$ asymmetries ${\\mathcal{A}_{\\it CP}}$ of the decays $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$. The results are based on a data set containing 198 million bottom-antibottom meson pairs corresponding to an integrated luminosity"
+      },
+      {
+        "title": "Measurement of the branching fraction for the decay $B \\to K^{\\ast}(892)\\ell^+\\ell^-$ at Belle II",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report a measurement of the branching fraction of $B \\to K^{\\ast}(892)\\ell^+\\ell^-$ decays, where $\\ell^+\\ell^- = \u03bc^+\u03bc^-$ or $e^+e^-$, using electron-positron collisions recorded at an energy at or near the $\u03a5(4S)$ mass and corresponding to an integrated luminosity of $189$ fb$^{-1}$. The data wa"
+      }
+    ],
+    "SnV center diamond room temperature linewidth 300 K cavity strong coupling": [
+      {
+        "title": "Measurement of the CKM angle $\u03b3$ in $B^{\\pm} \\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-})h^{\\pm}$ decays with a novel approach",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A measurement of the CKM angle $\u03b3$ and related strong-phase parameters is performed using a novel, model-independent approach in ${B^{\\pm}\\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-}) h^{\\pm}}$ decays, where $h^{(\\prime)} \\equiv \u03c0, K$. The analysis uses a joint data sample of elect"
+      },
+      {
+        "title": "Measurement of $K_S^0$ and $K^{*0}$ in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
+        "doi": "10.1103/PhysRevC.90.054905",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevC.90.054905",
+        "source": "arxiv",
+        "abstract": "The PHENIX experiment at the Relativistic Heavy Ion Collider has performed a systematic study of $K_S^0$ and $K^{*0}$ meson production at midrapidity in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The $K_S^0$ and $K^{*0}$ mesons are reconstructed via their $K_S^0 \\righ"
+      },
+      {
+        "title": "Measurement of decay-time dependent $CP$ violation in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ using 2019--2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report a measurement of decay-time dependent $CP$-violating parameters in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ decays. We use $(198.0 \\pm 3.0) \\times 10^6\\ B\\overline{B}$ pairs collected at the $\u03a5(4S)$ resonance with the Belle II detector at the SuperKEKB asymmetric-energy $e^+e^-$ collider. The o"
+      },
+      {
+        "title": "Measurement of the branching fractions and $CP$ asymmetries of $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$ decays in 2019-2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We determine the branching fractions ${\\mathcal{B}}$ and $CP$ asymmetries ${\\mathcal{A}_{\\it CP}}$ of the decays $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$. The results are based on a data set containing 198 million bottom-antibottom meson pairs corresponding to an integrated luminosity"
+      },
+      {
+        "title": "Measurements of the branching fractions for $B \\to K^{*}\u03b3$ decays at Belle II",
+        "doi": null,
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "This paper reports a study of $B \\to K^{*}\u03b3$ decays using $62.8\\pm 0.6$ fb$^{-1}$ of data collected during 2019--2020 by the Belle II experiment at the SuperKEKB $e^{+}e^{-}$ asymmetric-energy collider, corresponding to $(68.2 \\pm 0.8) \\times 10^6$ $B\\overline{B}$ events. We find $454 \\pm 28$, $50 \\"
+      }
+    ],
+    "GeV center diamond nanocavity room temperature ZPL linewidth": [
+      {
+        "title": "Optical diode effect in the room-temperature multiferroic BiFeO$_3",
+        "doi": "10.1103/PhysRevLett.115.127203",
+        "year": "2015",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevLett.115.127203",
+        "source": "arxiv",
+        "abstract": "Multiferroics permit the magnetic control of the electric polarization and electric control of the magnetization. These static magnetoelectric (ME) effects are of enormous interest: The ability to read and write a magnetic state current-free by an electric voltage would provide a huge technological "
+      },
+      {
+        "title": "Hybrid nanocavities for resonant enhancement of color center emission in diamond",
+        "doi": "10.1103/PhysRevX.1.011007",
+        "year": "2011",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevX.1.011007",
+        "source": "arxiv",
+        "abstract": "Resonantly enhanced emission from the zero phonon line of a diamond nitrogen-vacancy (NV) center in single crystal diamond is demonstrated experimentally using a hybrid whispering gallery mode nanocavity. A 900 nm diameter ring nanocavity formed from gallium phosphide, whose sidewalls extend into a "
+      },
+      {
+        "title": "Hunting for Room Temperature Superconductors",
+        "doi": "10.59717/j.xinn-mater.2024.100119",
+        "year": "2025",
+        "verified": true,
+        "provenance": "crossref:10.59717/j.xinn-mater.2024.100119",
+        "source": "arxiv",
+        "abstract": "Room temperature superconductivity, as one of the famous jewels on the crown of physics, has attracted continuous attention and unremitting efforts from numerous scientists. In recent years, more and more reports on room temperature superconductivity evoke many anticipations, but results remain cont"
+      },
+      {
+        "title": "Charge-Carrier Mobility in Diamond: Review, Data Compilation, and Modelling for Detector Simulations",
+        "doi": "10.1016/j.diamond.2026.113558",
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Reported electron and hole mobilities and saturation velocities in diamond vary widely across the literature. We provide a consolidated review of first-principles predicted and experimentally measured mobility and saturation-velocity values in diamond, alongside a focused assessment of the semi-empi"
+      },
+      {
+        "title": "Diamond nano-pyramids with narrow linewidth SiV centers for quantum technologies",
+        "doi": null,
+        "year": "2018",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Color centers in diamond are versatile solid state atomic-like systems suitable for quantum technological applications. In particular, the negatively charged silicon vacancy center (SiV) can exhibit a narrow photoluminescence (PL) line and lifetime-limited linewidth in bulk diamonds at cryogenic tem"
+      }
+    ],
+    "SiV center 300 K linewidth phonon broadening excited state lifetime": [
+      {
+        "title": "Measurement of the CKM angle $\u03b3$ in $B^{\\pm} \\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-})h^{\\pm}$ decays with a novel approach",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A measurement of the CKM angle $\u03b3$ and related strong-phase parameters is performed using a novel, model-independent approach in ${B^{\\pm}\\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-}) h^{\\pm}}$ decays, where $h^{(\\prime)} \\equiv \u03c0, K$. The analysis uses a joint data sample of elect"
+      },
+      {
+        "title": "Measurement of $K_S^0$ and $K^{*0}$ in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
+        "doi": "10.1103/PhysRevC.90.054905",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevC.90.054905",
+        "source": "arxiv",
+        "abstract": "The PHENIX experiment at the Relativistic Heavy Ion Collider has performed a systematic study of $K_S^0$ and $K^{*0}$ meson production at midrapidity in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The $K_S^0$ and $K^{*0}$ mesons are reconstructed via their $K_S^0 \\righ"
+      },
+      {
+        "title": "Measurement of decay-time dependent $CP$ violation in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ using 2019--2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report a measurement of decay-time dependent $CP$-violating parameters in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ decays. We use $(198.0 \\pm 3.0) \\times 10^6\\ B\\overline{B}$ pairs collected at the $\u03a5(4S)$ resonance with the Belle II detector at the SuperKEKB asymmetric-energy $e^+e^-$ collider. The o"
+      },
+      {
+        "title": "Measurement of the branching fractions and $CP$ asymmetries of $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$ decays in 2019-2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We determine the branching fractions ${\\mathcal{B}}$ and $CP$ asymmetries ${\\mathcal{A}_{\\it CP}}$ of the decays $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$. The results are based on a data set containing 198 million bottom-antibottom meson pairs corresponding to an integrated luminosity"
+      },
+      {
+        "title": "Measurement of the branching fractions of $B\\to\u03b7' K$ decays using 2019/2020 Belle II data",
+        "doi": null,
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "This note describes the rediscovery of $B\\to\u03b7' K$ decays in Belle II data, both in the charged and neutral final state: $B_0\\to\u03b7' K_S$ and $B^\\pm\\to\u03b7' K^\\pm$. The $\u03b7'$ is searched for in two decay modes: $\u03b7'\\to\u03b7\u03c0^+\u03c0^-$ with $\u03b7\\to\u03b3\u03b3$, and $\u03b7'\\to\u03c1\u03b3$. The analysis uses data collected in 2019 and 2020 a"
+      }
+    ],
+    "silicon vacancy SiC creation irradiation annealing recipe 1400 1600 C": [
+      {
+        "title": "Reconstruction of interactions in the ProtoDUNE-SP detector with Pandora",
+        "doi": "10.1140/epjc/s10052-023-11733-2",
+        "year": "2022",
+        "verified": true,
+        "provenance": "crossref:10.1140/epjc/s10052-023-11733-2",
+        "source": "arxiv",
+        "abstract": "The Pandora Software Development Kit and algorithm libraries provide pattern-recognition logic essential to the reconstruction of particle interactions in liquid argon time projection chamber detectors. Pandora is the primary event reconstruction software used at ProtoDUNE-SP, a prototype for the De"
+      },
+      {
+        "title": "The Physics of the B Factories",
+        "doi": "10.1140/epjc/s10052-014-3026-9",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1140/epjc/s10052-014-3026-9",
+        "source": "arxiv",
+        "abstract": "This work is on the Physics of the B Factories. Part A of this book contains a brief description of the SLAC and KEK B Factories as well as their detectors, BaBar and Belle, and data taking related issues. Part B discusses tools and methods used by the experiments in order to obtain results. The res"
+      },
+      {
+        "title": "Observation of the $T_{c\\bar{c}1}(4430)^-$ state in $B^0\\to D^{*-}D^0K^+$ decays",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A study of resonant structures in $B^0 \\to D^{*-}D^0K^+$ decays is presented. The analysis uses proton-proton collision data collected by the LHCb experiment at center-of-mass energies of $\\sqrt{s} = 7$, 8, and 13 TeV, corresponding to an integrated luminosity of 9 fb$^{-1}$. The analysis demonstrat"
+      },
+      {
+        "title": "Stringent limits on $C\\!PT$- and Lorentz-invariance violation from $B_s^0$ meson decays",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Tests of fundamental symmetries, such as $C\\!PT$ and Lorentz invariance, provide sensitive probes of physics beyond the standard quantum-field-theory framework. Possible violations of these symmetries are investigated through interference effects in decays of $B_s^0$ mesons to $D_s^-\u03c0^{+}$ states. T"
+      },
+      {
+        "title": "Measurement of $\u039e_{c}^{+}$ production in $p$Pb collisions at $\\sqrt{s_{NN}}=8.16$ TeV at LHCb",
+        "doi": "10.1103/PhysRevC.109.044901",
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A study of prompt $\u039e_{c}^{+}$ production in proton-lead collisions is performed with the LHCb experiment at a centre-of-mass energy per nucleon pair of 8.16 TeV in 2016 in $p$Pb and Pb$p$ collisions with an estimated integrated luminosity of approximately 12.5 and 17.4 nb$^{-1}$, respectively. The $"
+      }
+    ],
+    "V_Si SiC microring cavity room temperature single photon g2": [
+      {
+        "title": "Photon pair generation in a lossy microring resonator. I. Theory",
+        "doi": "10.1103/PhysRevA.96.033847",
+        "year": "2017",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevA.96.033847",
+        "source": "arxiv",
+        "abstract": "We investigate entangled photon pair generation in a lossy microring resonator using an input-output formalism based on the work of Raymer and McKinstrie (Phys. Rev. A 88, 043819 (2013)) and Alsing, et al. (Phys. Rev. A 95, 053828 (2017)) that incorporates circulation factors that account for the mu"
+      },
+      {
+        "title": "Optical diode effect in the room-temperature multiferroic BiFeO$_3",
+        "doi": "10.1103/PhysRevLett.115.127203",
+        "year": "2015",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevLett.115.127203",
+        "source": "arxiv",
+        "abstract": "Multiferroics permit the magnetic control of the electric polarization and electric control of the magnetization. These static magnetoelectric (ME) effects are of enormous interest: The ability to read and write a magnetic state current-free by an electric voltage would provide a huge technological "
+      },
+      {
+        "title": "Single-photon generation at room temperature using molecular optomechanics in a hybrid photonic-plasmonic cavity",
+        "doi": null,
+        "year": "2023",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We propose a novel integrated structure for single photon generation at room temperature based on a molecular optomechanics system in a hybrid photonic-plasmonic cavity. The proposed structure comprises a single molecule within a plasmonic cavity, coupled to a 2D photonic crystal resonator. In this "
+      },
+      {
+        "title": "Hunting for Room Temperature Superconductors",
+        "doi": "10.59717/j.xinn-mater.2024.100119",
+        "year": "2025",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Room temperature superconductivity, as one of the famous jewels on the crown of physics, has attracted continuous attention and unremitting efforts from numerous scientists. In recent years, more and more reports on room temperature superconductivity evoke many anticipations, but results remain cont"
+      },
+      {
+        "title": "Point defects in SiC as a promising basis for single-defect, single-photon spectroscopy with room temperature controllable quantum states",
+        "doi": null,
+        "year": "2013",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The unique quantum properties of the nitrogen-vacancy (NV) center in diamond have motivated efforts to find defects with similar properties in silicon carbide (SiC), which can extend the functionality of such systems not available to the diamond. Electron paramagnetic resonance (EPR) and optically d"
+      }
+    ],
+    "Al2O3 ALD atomic layer deposition coating NV center spectral diffusion suppression": [
+      {
+        "title": "Atomic layer deposition of high-k oxides on graphene",
+        "doi": null,
+        "year": "2011",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Atomic layer deposition of high-k oxides on graphene."
+      },
+      {
+        "title": "Surface coating with oxide layers to enhance the spin properties of shallow NV centers in diamond",
+        "doi": null,
+        "year": "2019",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We present an enhancement of spin properties of the shallow (<5nm) NV centers by using ALD to deposit titanium oxide layer on the diamond surface. With the oxide layer of an appropriate thickness, increases about 2 up to 3.5 times of both relaxation time and evolution time were achieved and the shal"
+      },
+      {
+        "title": "Probing the Nucleation of Al2O3 in Atomic Layer Deposition on Aluminum for Ultrathin Tunneling Barriers in Josephson Junctions",
+        "doi": "10.1109/TASC.2013.2247452",
+        "year": "2013",
+        "verified": true,
+        "provenance": "crossref:10.1109/TASC.2013.2247452",
+        "source": "arxiv",
+        "abstract": "Ultrathin dielectric tunneling barriers are critical to Josephson junction (JJ) based superconducting quantum bits (qubits). However, the prevailing technique of thermally oxidizing aluminum via oxygen diffusion produces problematic defects, such as oxygen vacancies, which are believed to be a prima"
+      },
+      {
+        "title": "Protective coatings for front surface silver mirrors by atomic layer deposition",
+        "doi": "10.1364/OE.388546",
+        "year": "2019",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Silver is a metal which provides the highest reflectivity in the very broad wavelength range as well as the lowest polarization splitting. However, it is not very stable chemically and silver mirrors are easily damaged in a corrosive or oxidizing environment, leading first to the drastic drop in ref"
+      },
+      {
+        "title": "Tunnel spin injection into graphene using Al2O3 barrier grown by atomic layer deposition on functionalized graphene surface",
+        "doi": "10.1016/j.jmmm.2011.09.031",
+        "year": "2011",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We demonstrate electrical tunnel spin injection from a ferromagnet to graphene through a high-quality Al2O3 grown by atomic layer deposition (ALD). The graphene surface is functionalized with a self-assembled monolayer of 3,4,9,10-perylene tetracarboxylic acid (PTCA) to promote adhesion and growth o"
+      }
+    ],
+    "HfO2 ALD hBN single photon emitter spectral diffusion room temperature": [
+      {
+        "title": "Room-temperature giant Stark effect of single photon emitter in van der Waals material",
+        "doi": "10.1021/acs.nanolett.9b02640",
+        "year": "2019",
+        "verified": true,
+        "provenance": "crossref:10.1021/acs.nanolett.9b02640",
+        "source": "arxiv",
+        "abstract": "Single photon emitters (SPEs) are critical building blocks needed for quantum science and technology. For practical applications, large-scale room-temperature solid-state platforms are required. Color centers in layered hexagonal boron nitride (hBN) have recently been found to be ultra-bright and st"
+      },
+      {
+        "title": "Optical diode effect in the room-temperature multiferroic BiFeO$_3",
+        "doi": "10.1103/PhysRevLett.115.127203",
+        "year": "2015",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevLett.115.127203",
+        "source": "arxiv",
+        "abstract": "Multiferroics permit the magnetic control of the electric polarization and electric control of the magnetization. These static magnetoelectric (ME) effects are of enormous interest: The ability to read and write a magnetic state current-free by an electric voltage would provide a huge technological "
+      },
+      {
+        "title": "Room-temperature strong coupling in a single photon emitter-dielectric metasurface system",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Single-photon sources with high brightness and long coherence time are promising qubit candidates for quantum technology. To this end, interfacing emitters with high-finesse cavities is required, especially in the strong coupling regime, which so far has only been limited to cryogenic temperatures. "
+      },
+      {
+        "title": "Characterization of single photon sources for radiometry applications at room temperature",
+        "doi": "10.1109/TIM.2023.3289550",
+        "year": "2020",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A single photon source with high repeatability and low uncertainties is the key element for few-photon metrology based on photon numbers. While low photon number fluctuations and high repeatability are important figures for qualification as a standard light source, these characteristics are limited "
+      },
+      {
+        "title": "Hunting for Room Temperature Superconductors",
+        "doi": "10.59717/j.xinn-mater.2024.100119",
+        "year": "2025",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Room temperature superconductivity, as one of the famous jewels on the crown of physics, has attracted continuous attention and unremitting efforts from numerous scientists. In recent years, more and more reports on room temperature superconductivity evoke many anticipations, but results remain cont"
+      }
+    ],
+    "photon blockade g2 0 less than 0.5 room temperature 300 K cavity demonstration": [
+      {
+        "title": "Measurement of the CKM angle $\u03b3$ in $B^{\\pm} \\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-})h^{\\pm}$ decays with a novel approach",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A measurement of the CKM angle $\u03b3$ and related strong-phase parameters is performed using a novel, model-independent approach in ${B^{\\pm}\\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-}) h^{\\pm}}$ decays, where $h^{(\\prime)} \\equiv \u03c0, K$. The analysis uses a joint data sample of elect"
+      },
+      {
+        "title": "Measurement of $K_S^0$ and $K^{*0}$ in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV",
+        "doi": "10.1103/PhysRevC.90.054905",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevC.90.054905",
+        "source": "arxiv",
+        "abstract": "The PHENIX experiment at the Relativistic Heavy Ion Collider has performed a systematic study of $K_S^0$ and $K^{*0}$ meson production at midrapidity in $p$$+$$p$, $d$$+$Au, and Cu$+$Cu collisions at $\\sqrt{s_{_{NN}}}=200$ GeV. The $K_S^0$ and $K^{*0}$ mesons are reconstructed via their $K_S^0 \\righ"
+      },
+      {
+        "title": "Measurement of the branching fractions and $CP$ asymmetries of $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$ decays in 2019-2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We determine the branching fractions ${\\mathcal{B}}$ and $CP$ asymmetries ${\\mathcal{A}_{\\it CP}}$ of the decays $B^+ \\rightarrow \u03c0^+ \u03c0^0$ and $B^+ \\rightarrow K^+ \u03c0^0$. The results are based on a data set containing 198 million bottom-antibottom meson pairs corresponding to an integrated luminosity"
+      },
+      {
+        "title": "Measurement of decay-time dependent $CP$ violation in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ using 2019--2021 Belle II data",
+        "doi": null,
+        "year": "2022",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report a measurement of decay-time dependent $CP$-violating parameters in $B^0 \\rightarrow K^0_S K^0_S K^0_S$ decays. We use $(198.0 \\pm 3.0) \\times 10^6\\ B\\overline{B}$ pairs collected at the $\u03a5(4S)$ resonance with the Belle II detector at the SuperKEKB asymmetric-energy $e^+e^-$ collider. The o"
+      },
+      {
+        "title": "First search for direct $CP$-violating asymmetry in $B^0 \\to K^0 \u03c0^0$ decays at Belle II",
+        "doi": null,
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report on the first measurement of the direct $CP$-violating asymmetry ($\\mathcal{A}$) in the charmless decay $B^0 \\to K^0\u03c0^0$ at Belle II and an updated measurement of its branching fraction ($\\mathcal{B}$). We use a sample of electron-positron collisions collected in 2019 and 2020 at the $\u03a5(4S)"
+      }
+    ],
+    "SiN L3 photonic crystal cavity Q 1e7 design 300 K": [
+      {
+        "title": "Measurement of the CKM angle $\u03b3$ in $B^{\\pm} \\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-})h^{\\pm}$ decays with a novel approach",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "A measurement of the CKM angle $\u03b3$ and related strong-phase parameters is performed using a novel, model-independent approach in ${B^{\\pm}\\rightarrow D(\\rightarrow K^{0}_{\\rm S} h^{\\prime+}h^{\\prime-}) h^{\\pm}}$ decays, where $h^{(\\prime)} \\equiv \u03c0, K$. The analysis uses a joint data sample of elect"
+      },
+      {
+        "title": "First Measurement of the $D_s^+\\rightarrow K^0\u03bc^+\u03bd_\u03bc$ Decay",
+        "doi": "10.1103/bk2n-lgps",
+        "year": "2025",
+        "verified": true,
+        "provenance": "crossref:10.1103/bk2n-lgps",
+        "source": "arxiv",
+        "abstract": "We report the first measurement of the semileptonic decay $D^+_s \\rightarrow K^0\u03bc^+\u03bd_\u03bc$, using a sample of $e^+e^-$ annihilation data corresponding to an integrated luminosity of $7.33~\\mathrm{fb}^{-1}$ collected at center-of-mass energies between 4.128 to 4.226~GeV with the BESIII detector at the B"
+      },
+      {
+        "title": "Precise measurement of the form factors in $D^0\\rightarrow K^*(892)^-\u03bc^+\u03bd_\u03bc$ and test of lepton universality with $D^0\\rightarrow K^*(892)^-\\ell^+\u03bd_{\\ell}$ decays",
+        "doi": "10.1103/zfxr-dlzg",
+        "year": "2025",
+        "verified": true,
+        "provenance": "crossref:10.1103/zfxr-dlzg",
+        "source": "arxiv",
+        "abstract": "We report a study of the semileptonic decay $D^0 \\rightarrow \\bar{K}^0\u03c0^-\u03bc^+\u03bd_\u03bc$ based on a sample of $7.9~\\mathrm{fb}^{-1}$ of $e^+e^-$ annihilation data collected at a center-of-mass energy of 3.773~GeV with the BESIII detector at the BEPCII collider. The branching fraction of the decay is measure"
+      },
+      {
+        "title": "First Measurement of the $D_s^+\\rightarrow K^{*}(892)^0\u03bc^+\u03bd_\u03bc$ Decay, Study of Dynamics and Test of Lepton Universality with $D_s^+\\rightarrow K^{*}(892)^0\\ell^+\u03bd_{\\ell}$ Decays",
+        "doi": "10.1103/flqh-zxzr",
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report the first measurement of the semileptonic decay $D^+_s \\rightarrow K^*(892)^0\u03bc^+\u03bd_\u03bc$ and an improved measurement of the decay $D^+_s \\rightarrow K^*(892)^0 e^+\u03bd_{e}$ using a sample of $7.33~\\mathrm{fb}^{-1}$ of $e^+e^-$ annihilation data collected at center-of-mass energies between 4.128 t"
+      },
+      {
+        "title": "Precise measurement of the form factors in $D^0\\rightarrow K^*(892)^-\\ell^+\u03bd_{\\ell}$ and observation of $D^0\\rightarrow K_2^*(1430)^-\\ell^+\u03bd_{\\ell}$",
+        "doi": "10.1103/9mzg-5jvr",
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We report a study of the semileptonic decays $D^0 \\rightarrow \\bar{K}^0\u03c0^-\\ell^+\u03bd_{\\ell}$ (where $\\ell=e,~\u03bc$) based on a sample of $20.3~\\mathrm{fb}^{-1}$ of $e^+e^-$ annihilation data collected at a center-of-mass energy of 3.773~GeV with the BESIII detector at the BEPCII collider. Based on an inve"
+      }
+    ],
+    "surface quenching emitter 100 nm nanocavity surface hBN spacer mitigation": [
+      {
+        "title": "Incomplete melting of the Si(100) surface from molecular-dynamics simulations using the Effective-Medium Tight-Binding model",
+        "doi": null,
+        "year": "1996",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We present molecular-dynamics simulations of the Si(100) surface in the temperature range 1100-1750K. To describe the total energy and forces we use the Effective-Medium Tight-Binding model. The defect-free surface is found to melt at the bulk melting point, which we determine to be 1650 K, but for "
+      },
+      {
+        "title": "Applicability of the Broken-Bond Rule to the Surface Energy of the fcc Metals",
+        "doi": "10.1016/S0039-6028(02)01547-9",
+        "year": "2001",
+        "verified": true,
+        "provenance": "crossref:10.1016/S0039-6028(02)01547-9",
+        "source": "arxiv",
+        "abstract": "We apply the Green's function based full-potential screened Korringa-Kohn-Rostoker method in conjunction with the local density approximation to study the surface energies of the noble and the fcc transition and $sp$ metals. The orientation dependence of the transition metal surface energies can be "
+      },
+      {
+        "title": "Surface States and Resonances in Field Emission from Low Index Facets of Clean Tungsten",
+        "doi": "10.1016/S0079-6816(01)00032-6",
+        "year": "2001",
+        "verified": true,
+        "provenance": "crossref:10.1016/S0079-6816(01)00032-6",
+        "source": "arxiv",
+        "abstract": "The energies, widths, and shapes of features observed in the total energy distributions in field emission from W(100) and W(111) are compared with the results of a full-potential LAPW calculation of the surface density of states based on a supercell model of the crystal structure at the metal-vacuum"
+      },
+      {
+        "title": "Ewald methods for polarizable surfaces with application to hydroxylation and hydrogen bonding on the (012) and (001) surfaces of alpha-Fe2O3",
+        "doi": "10.1016/S0039-6028(97)00144-1",
+        "year": "1997",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We present a clear and rigorous derivation of the Ewald-like method for calculation of the electrostatic energy of the systems infinitely periodic in two-dimensions and of finite size in the third dimension (slabs) which is significantly faster than existing methods. Molecular dynamics simulations u"
+      },
+      {
+        "title": "Dynamical Casimir-Polder atom-surface interaction",
+        "doi": "10.1016/j.susc.2011.08.019",
+        "year": "2011",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We have calculated dynamical Casimir-Polder interaction force between a moving ground state atom and a flat polarizable surface. The velocity of an atom can be close to the velocity of light. The material properties are taken into account using a single oscillator model of the atomic dynamic polariz"
+      }
+    ],
+    "nanodiamond transfer photonic crystal cavity site placement deterministic": [
+      {
+        "title": "Microwave-to-optical conversion with a gallium phosphide photonic crystal cavity",
+        "doi": "10.1038/s41467-022-28670-5",
+        "year": "2021",
+        "verified": true,
+        "provenance": "crossref:10.1038/s41467-022-28670-5",
+        "source": "arxiv",
+        "abstract": "Electrically actuated optomechanical resonators provide a route to quantum-coherent, bidirectional conversion of microwave and optical photons. Such devices could enable optical interconnection of quantum computers based on qubits operating at microwave frequencies. Here we present a novel platform "
+      },
+      {
+        "title": "Enhancement of the Zero Phonon Line emission from a Single NV-Center in a Nanodiamond via Coupling to a Photonic Crystal Cavity",
+        "doi": "10.1063/1.3499300",
+        "year": "2010",
+        "verified": true,
+        "provenance": "crossref:10.1063/1.3499300",
+        "source": "arxiv",
+        "abstract": "Using a nanomanipulation technique a nanodiamond with a single nitrogen vacancy center is placed directly on the surface of a gallium phosphide photonic crystal cavity. A Purcell-enhancement of the fluorescence emission at the zero phonon line (ZPL) by a factor of 12.1 is observed. The ZPL coupling "
+      },
+      {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) \u00c5 and c = 18.1657(5) \u00c5. The structure is an eight-layered"
+      },
+      {
+        "title": "Deterministic integrated tuning of multi-cavity resonances and phase for slow-light in coupled photonic crystal cavities",
+        "doi": "10.1063/1.3571283",
+        "year": "2010",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We present the integrated chip-scale tuning of multiple photonic crystal cavities. The optimized implementation allows effective and precise tuning of multiple cavity resonances (up to ~1.60 nm/mW) and inter-cavity phase (~ 0.038 pi/mW) by direct local temperature tuning on silicon nanomembranes. Th"
+      },
+      {
+        "title": "Deterministic coupling of delta-doped NV centers to a nanobeam photonic crystal cavity",
+        "doi": "10.1063/1.4904909",
+        "year": "2014",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "The negatively-charged nitrogen vacancy center (NV) in diamond has generated significant interest as a platform for quantum information processing and sensing in the solid state. For most applications, high quality optical cavities are required to enhance the NV zero-phonon line (ZPL) emission. An o"
+      }
+    ],
+    "isotopically purified 12C diamond CVD growth T2 spin coherence": [
+      {
+        "title": "Long coherence time of spin qubits in $^{12}$C enriched polycrystalline CVD diamond",
+        "doi": "10.1063/1.4731778",
+        "year": "2012",
+        "verified": true,
+        "provenance": "crossref:10.1063/1.4731778",
+        "source": "arxiv",
+        "abstract": "Single defects in diamond and especially negatively charged nitrogen vacancy (NV) centers are very promising quantum systems with wide applications in physics and biology. It was shown that their coherence properties can be strongly improved by growing ultrapure diamond with low concentration of par"
+      },
+      {
+        "title": "Three-dimensional localization of spins in diamond using 12C implantation",
+        "doi": "10.1063/1.4890613",
+        "year": "2014",
+        "verified": true,
+        "provenance": "crossref:10.1063/1.4890613",
+        "source": "arxiv",
+        "abstract": "We demonstrate three-dimensional localization of a single nitrogen-vacancy (NV) center in diamond by combining nitrogen doping during growth with a post-growth 12C implantation technique that facilitates vacancy formation in the crystal. We show that the NV density can be controlled by the implantat"
+      },
+      {
+        "title": "Spin-Cooling of the Motion of a Trapped Diamond",
+        "doi": "10.1038/s41586-020-2133-z",
+        "year": "2019",
+        "verified": true,
+        "provenance": "crossref:10.1038/s41586-020-2133-z",
+        "source": "arxiv",
+        "abstract": "Observing and controlling macroscopic quantum systems has long been a driving force in research on quantum physics. In this endeavor, strong coupling between individual quantum systems and mechanical oscillators is being actively pursued. While both read-out of mechanical motion using coherent contr"
+      },
+      {
+        "title": "Ten-Second Electron-Spin Coherence in Isotopically Engineered Diamond",
+        "doi": null,
+        "year": "2026",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "Solid-state spin defects are a promising platform for quantum networks. A key requirement is to combine long ground-state spin-coherence times with a coherent optical transition for spin-photon entanglement. Here, we investigate the spin and optical coherence of single nitrogen-vacancy (NV) centres "
+      },
+      {
+        "title": "High harmonic generation from bulk diamond driven by intense femtosecond laser pulse",
+        "doi": "10.1016/j.diamond.2017.12.013",
+        "year": "2016",
+        "verified": false,
+        "provenance": "arxiv (unverified)",
+        "source": "arxiv",
+        "abstract": "We present theoretical results on the high-harmonic generation (HHG) in bulk diamond induced by intense laser pulse of wavelength 800 nm and duration 15 fs. For laser intensity in the range $1 \\le I \\le 50 $ TW/cm$^2$ above bandgap harmonics are generated after the pulse peak. We find that the inten"
+      }
+    ]
+  }
+}
