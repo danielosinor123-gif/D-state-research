@@ -27,213 +27,27 @@ SHORTLIST = [
   {
     "id": "AMDE-0023",
     "formula": "SiS2",
-    "cif": "# generated using pymatgen
-data_SiS2
-_symmetry_space_group_name_H-M   'P 1'
-_cell_length_a   4.59000000
-_cell_length_b   4.59000000
-_cell_length_c   2.96000000
-_cell_angle_alpha   90.00000000
-_cell_angle_beta   90.00000000
-_cell_angle_gamma   90.00000000
-_symmetry_Int_Tables_number   1
-_chemical_formula_structural   SiS2
-_chemical_formula_sum   'Si2 S4'
-_cell_volume   62.36157600
-_cell_formula_units_Z   2
-loop_
- _symmetry_equiv_pos_site_id
- _symmetry_equiv_pos_as_xyz
-  1  'x, y, z'
-loop_
- _atom_site_type_symbol
- _atom_site_label
- _atom_site_symmetry_multiplicity
- _atom_site_fract_x
- _atom_site_fract_y
- _atom_site_fract_z
- _atom_site_occupancy
-  Si  Si0  1  0.00000000  0.00000000  0.00000000  1
-  Si  Si1  1  0.50000000  0.50000000  0.50000000  1
-  S  S2  1  0.30000000  0.30000000  0.00000000  1
-  S  S3  1  0.70000000  0.70000000  0.00000000  1
-  S  S4  1  0.80000000  0.20000000  0.50000000  1
-  S  S5  1  0.20000000  0.80000000  0.50000000  1
-"
+    "cif": "# generated using pymatgen\ndata_SiS2\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.59000000\n_cell_length_b   4.59000000\n_cell_length_c   2.96000000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiS2\n_chemical_formula_sum   'Si2 S4'\n_cell_volume   62.36157600\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.00000000  0.00000000  0.00000000  1\n  Si  Si1  1  0.50000000  0.50000000  0.50000000  1\n  S  S2  1  0.30000000  0.30000000  0.00000000  1\n  S  S3  1  0.70000000  0.70000000  0.00000000  1\n  S  S4  1  0.80000000  0.20000000  0.50000000  1\n  S  S5  1  0.20000000  0.80000000  0.50000000  1\n"
   },
   {
     "id": "AMDE-0000",
     "formula": "MgO",
-    "cif": "# generated using pymatgen
-data_MgO
-_symmetry_space_group_name_H-M   'P 1'
-_cell_length_a   4.20000000
-_cell_length_b   4.20000000
-_cell_length_c   4.20000000
-_cell_angle_alpha   90.00000000
-_cell_angle_beta   90.00000000
-_cell_angle_gamma   90.00000000
-_symmetry_Int_Tables_number   1
-_chemical_formula_structural   MgO
-_chemical_formula_sum   'Mg4 O4'
-_cell_volume   74.08800000
-_cell_formula_units_Z   4
-loop_
- _symmetry_equiv_pos_site_id
- _symmetry_equiv_pos_as_xyz
-  1  'x, y, z'
-loop_
- _atom_site_type_symbol
- _atom_site_label
- _atom_site_symmetry_multiplicity
- _atom_site_fract_x
- _atom_site_fract_y
- _atom_site_fract_z
- _atom_site_occupancy
-  Mg  Mg0  1  0.00000000  0.00000000  0.00000000  1
-  O  O1  1  0.50000000  0.00000000  0.00000000  1
-  Mg  Mg2  1  0.00000000  0.50000000  0.50000000  1
-  O  O3  1  0.50000000  0.50000000  0.50000000  1
-  Mg  Mg4  1  0.50000000  0.00000000  0.50000000  1
-  O  O5  1  0.00000000  0.00000000  0.50000000  1
-  Mg  Mg6  1  0.50000000  0.50000000  0.00000000  1
-  O  O7  1  0.00000000  0.50000000  0.00000000  1
-"
+    "cif": "# generated using pymatgen\ndata_MgO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.20000000\n_cell_length_b   4.20000000\n_cell_length_c   4.20000000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   MgO\n_chemical_formula_sum   'Mg4 O4'\n_cell_volume   74.08800000\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Mg  Mg0  1  0.00000000  0.00000000  0.00000000  1\n  O  O1  1  0.50000000  0.00000000  0.00000000  1\n  Mg  Mg2  1  0.00000000  0.50000000  0.50000000  1\n  O  O3  1  0.50000000  0.50000000  0.50000000  1\n  Mg  Mg4  1  0.50000000  0.00000000  0.50000000  1\n  O  O5  1  0.00000000  0.00000000  0.50000000  1\n  Mg  Mg6  1  0.50000000  0.50000000  0.00000000  1\n  O  O7  1  0.00000000  0.50000000  0.00000000  1\n"
   },
   {
     "id": "AMDE-0016",
     "formula": "Al2O3",
-    "cif": "# generated using pymatgen
-data_Al2O3
-_symmetry_space_group_name_H-M   'P 1'
-_cell_length_a   4.76000000
-_cell_length_b   4.76000000
-_cell_length_c   12.99000000
-_cell_angle_alpha   90.00000000
-_cell_angle_beta   90.00000000
-_cell_angle_gamma   120.00000000
-_symmetry_Int_Tables_number   1
-_chemical_formula_structural   Al2O3
-_chemical_formula_sum   'Al12 O18'
-_cell_volume   254.89052288
-_cell_formula_units_Z   6
-loop_
- _symmetry_equiv_pos_site_id
- _symmetry_equiv_pos_as_xyz
-  1  'x, y, z'
-loop_
- _atom_site_type_symbol
- _atom_site_label
- _atom_site_symmetry_multiplicity
- _atom_site_fract_x
- _atom_site_fract_y
- _atom_site_fract_z
- _atom_site_occupancy
-  Al  Al0  1  0.33333333  0.66666667  0.51866667  1
-  Al  Al1  1  0.00000000  0.00000000  0.85200000  1
-  Al  Al2  1  0.66666667  0.33333333  0.68533333  1
-  Al  Al3  1  0.00000000  0.00000000  0.14800000  1
-  Al  Al4  1  0.00000000  0.00000000  0.35200000  1
-  Al  Al5  1  0.00000000  0.00000000  0.64800000  1
-  Al  Al6  1  0.33333333  0.66666667  0.31466667  1
-  Al  Al7  1  0.66666667  0.33333333  0.48133333  1
-  Al  Al8  1  0.66666667  0.33333333  0.98133333  1
-  Al  Al9  1  0.66666667  0.33333333  0.18533333  1
-  Al  Al10  1  0.33333333  0.66666667  0.01866667  1
-  Al  Al11  1  0.33333333  0.66666667  0.81466667  1
-  O  O12  1  0.02733333  0.66666667  0.41666667  1
-  O  O13  1  0.30600000  0.30600000  0.75000000  1
-  O  O14  1  0.69400000  0.00000000  0.75000000  1
-  O  O15  1  0.97266667  0.33333333  0.58333333  1
-  O  O16  1  0.00000000  0.30600000  0.25000000  1
-  O  O17  1  0.69400000  0.69400000  0.25000000  1
-  O  O18  1  0.30600000  0.00000000  0.25000000  1
-  O  O19  1  0.33333333  0.36066667  0.41666667  1
-  O  O20  1  0.63933333  0.97266667  0.41666667  1
-  O  O21  1  0.00000000  0.69400000  0.75000000  1
-  O  O22  1  0.66666667  0.63933333  0.58333333  1
-  O  O23  1  0.36066667  0.02733333  0.58333333  1
-  O  O24  1  0.36066667  0.33333333  0.08333333  1
-  O  O25  1  0.66666667  0.02733333  0.08333333  1
-  O  O26  1  0.97266667  0.63933333  0.08333333  1
-  O  O27  1  0.63933333  0.66666667  0.91666667  1
-  O  O28  1  0.33333333  0.97266667  0.91666667  1
-  O  O29  1  0.02733333  0.36066667  0.91666667  1
-"
+    "cif": "# generated using pymatgen\ndata_Al2O3\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.76000000\n_cell_length_b   4.76000000\n_cell_length_c   12.99000000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   120.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Al2O3\n_chemical_formula_sum   'Al12 O18'\n_cell_volume   254.89052288\n_cell_formula_units_Z   6\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  0.33333333  0.66666667  0.51866667  1\n  Al  Al1  1  0.00000000  0.00000000  0.85200000  1\n  Al  Al2  1  0.66666667  0.33333333  0.68533333  1\n  Al  Al3  1  0.00000000  0.00000000  0.14800000  1\n  Al  Al4  1  0.00000000  0.00000000  0.35200000  1\n  Al  Al5  1  0.00000000  0.00000000  0.64800000  1\n  Al  Al6  1  0.33333333  0.66666667  0.31466667  1\n  Al  Al7  1  0.66666667  0.33333333  0.48133333  1\n  Al  Al8  1  0.66666667  0.33333333  0.98133333  1\n  Al  Al9  1  0.66666667  0.33333333  0.18533333  1\n  Al  Al10  1  0.33333333  0.66666667  0.01866667  1\n  Al  Al11  1  0.33333333  0.66666667  0.81466667  1\n  O  O12  1  0.02733333  0.66666667  0.41666667  1\n  O  O13  1  0.30600000  0.30600000  0.75000000  1\n  O  O14  1  0.69400000  0.00000000  0.75000000  1\n  O  O15  1  0.97266667  0.33333333  0.58333333  1\n  O  O16  1  0.00000000  0.30600000  0.25000000  1\n  O  O17  1  0.69400000  0.69400000  0.25000000  1\n  O  O18  1  0.30600000  0.00000000  0.25000000  1\n  O  O19  1  0.33333333  0.36066667  0.41666667  1\n  O  O20  1  0.63933333  0.97266667  0.41666667  1\n  O  O21  1  0.00000000  0.69400000  0.75000000  1\n  O  O22  1  0.66666667  0.63933333  0.58333333  1\n  O  O23  1  0.36066667  0.02733333  0.58333333  1\n  O  O24  1  0.36066667  0.33333333  0.08333333  1\n  O  O25  1  0.66666667  0.02733333  0.08333333  1\n  O  O26  1  0.97266667  0.63933333  0.08333333  1\n  O  O27  1  0.63933333  0.66666667  0.91666667  1\n  O  O28  1  0.33333333  0.97266667  0.91666667  1\n  O  O29  1  0.02733333  0.36066667  0.91666667  1\n"
   },
   {
     "id": "AMDE-0011",
     "formula": "AlN",
-    "cif": "# generated using pymatgen
-data_AlN
-_symmetry_space_group_name_H-M   'P 1'
-_cell_length_a   3.20000000
-_cell_length_b   3.20000000
-_cell_length_c   5.20000000
-_cell_angle_alpha   90.00000000
-_cell_angle_beta   90.00000000
-_cell_angle_gamma   120.00000000
-_symmetry_Int_Tables_number   1
-_chemical_formula_structural   AlN
-_chemical_formula_sum   'Al2 N2'
-_cell_volume   46.11412070
-_cell_formula_units_Z   2
-loop_
- _symmetry_equiv_pos_site_id
- _symmetry_equiv_pos_as_xyz
-  1  'x, y, z'
-loop_
- _atom_site_type_symbol
- _atom_site_label
- _atom_site_symmetry_multiplicity
- _atom_site_fract_x
- _atom_site_fract_y
- _atom_site_fract_z
- _atom_site_occupancy
-  Al  Al0  1  0.00000000  0.00000000  0.00000000  1
-  N  N1  1  0.33333333  0.66666667  0.12376726  1
-  Al  Al2  1  0.33333333  0.66666667  0.50000000  1
-  N  N3  1  0.00000000  0.00000000  0.62376726  1
-"
+    "cif": "# generated using pymatgen\ndata_AlN\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.20000000\n_cell_length_b   3.20000000\n_cell_length_c   5.20000000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   120.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   AlN\n_chemical_formula_sum   'Al2 N2'\n_cell_volume   46.11412070\n_cell_formula_units_Z   2\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Al  Al0  1  0.00000000  0.00000000  0.00000000  1\n  N  N1  1  0.33333333  0.66666667  0.12376726  1\n  Al  Al2  1  0.33333333  0.66666667  0.50000000  1\n  N  N3  1  0.00000000  0.00000000  0.62376726  1\n"
   },
   {
     "id": "AMDE-0008",
     "formula": "SiC",
-    "cif": "# generated using pymatgen
-data_SiC
-_symmetry_space_group_name_H-M   'P 1'
-_cell_length_a   4.50000000
-_cell_length_b   4.50000000
-_cell_length_c   4.50000000
-_cell_angle_alpha   90.00000000
-_cell_angle_beta   90.00000000
-_cell_angle_gamma   90.00000000
-_symmetry_Int_Tables_number   1
-_chemical_formula_structural   SiC
-_chemical_formula_sum   'Si4 C4'
-_cell_volume   91.12500000
-_cell_formula_units_Z   4
-loop_
- _symmetry_equiv_pos_site_id
- _symmetry_equiv_pos_as_xyz
-  1  'x, y, z'
-loop_
- _atom_site_type_symbol
- _atom_site_label
- _atom_site_symmetry_multiplicity
- _atom_site_fract_x
- _atom_site_fract_y
- _atom_site_fract_z
- _atom_site_occupancy
-  Si  Si0  1  0.00000000  0.00000000  0.00000000  1
-  C  C1  1  0.25000000  0.25000000  0.25000000  1
-  Si  Si2  1  0.00000000  0.50000000  0.50000000  1
-  C  C3  1  0.25000000  0.75000000  0.75000000  1
-  Si  Si4  1  0.50000000  0.00000000  0.50000000  1
-  C  C5  1  0.75000000  0.25000000  0.75000000  1
-  Si  Si6  1  0.50000000  0.50000000  0.00000000  1
-  C  C7  1  0.75000000  0.75000000  0.25000000  1
-"
+    "cif": "# generated using pymatgen\ndata_SiC\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   4.50000000\n_cell_length_b   4.50000000\n_cell_length_c   4.50000000\n_cell_angle_alpha   90.00000000\n_cell_angle_beta   90.00000000\n_cell_angle_gamma   90.00000000\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   SiC\n_chemical_formula_sum   'Si4 C4'\n_cell_volume   91.12500000\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Si  Si0  1  0.00000000  0.00000000  0.00000000  1\n  C  C1  1  0.25000000  0.25000000  0.25000000  1\n  Si  Si2  1  0.00000000  0.50000000  0.50000000  1\n  C  C3  1  0.25000000  0.75000000  0.75000000  1\n  Si  Si4  1  0.50000000  0.00000000  0.50000000  1\n  C  C5  1  0.75000000  0.25000000  0.75000000  1\n  Si  Si6  1  0.50000000  0.50000000  0.00000000  1\n  C  C7  1  0.75000000  0.75000000  0.25000000  1\n"
   }
 ]
 

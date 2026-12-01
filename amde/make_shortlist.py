@@ -35,7 +35,10 @@ def main(top_n: int = 6, campaign: str = "reports/amde_campaign.json"):
     # inject into kaggle kernel
     kern = open("kaggle/amde_shortlist.py", encoding="utf-8").read()
     block = "SHORTLIST = " + json.dumps(cifs, indent=2)
-    kern = re.sub(r"SHORTLIST = \[\].*?\n", block + "\n", kern, count=1, flags=re.S)
+    block_full = "SHORTLIST = " + json.dumps(cifs, indent=2)
+    kern = re.sub(r"SHORTLIST = \[.*?\n\]", lambda _m: block_full, kern, count=1, flags=re.S)
+    import ast
+    ast.parse(kern)  # fail loudly if injection broke syntax
     open("kaggle/amde_shortlist.py", "w", encoding="utf-8").write(kern)
     print(f"WROTE reports/shortlist/ ({len(cifs)} cifs) and injected into kaggle/amde_shortlist.py")
 
