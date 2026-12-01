@@ -1,0 +1,62 @@
+{
+  "model": "mlff:mace_mp-small",
+  "mae_eV_per_fu": 1.69,
+  "mae_eV_per_atom": 0.6728,
+  "rows": [
+    {
+      "material": "AlN",
+      "e_form_MLFF_eV_per_fu": -2.873,
+      "e_form_exp_eV_per_fu": -3.3,
+      "error_eV_per_fu": 0.427,
+      "error_eV_per_atom": 0.214,
+      "relax_s": 11.6,
+      "provenance": "mlff:mace_mp-small vs nist-janaf dHf"
+    },
+    {
+      "material": "hBN",
+      "e_form_MLFF_eV_per_fu": -4.128,
+      "e_form_exp_eV_per_fu": -2.63,
+      "error_eV_per_fu": -1.498,
+      "error_eV_per_atom": -0.749,
+      "relax_s": 0.4,
+      "provenance": "mlff:mace_mp-small vs nist-janaf dHf"
+    },
+    {
+      "material": "cBN",
+      "e_form_MLFF_eV_per_fu": 0.291,
+      "e_form_exp_eV_per_fu": -2.68,
+      "error_eV_per_fu": 2.971,
+      "error_eV_per_atom": 1.486,
+      "relax_s": 1.0,
+      "provenance": "mlff:mace_mp-small vs nist-janaf dHf"
+    },
+    {
+      "material": "Al2O3",
+      "e_form_MLFF_eV_per_fu": -15.146,
+      "e_form_exp_eV_per_fu": -17.37,
+      "error_eV_per_fu": 2.224,
+      "error_eV_per_atom": 0.445,
+      "relax_s": 7.1,
+      "provenance": "mlff:mace_mp-small vs nist-janaf dHf"
+    },
+    {
+      "material": "MgO",
+      "e_form_MLFF_eV_per_fu": -5.409,
+      "e_form_exp_eV_per_fu": -6.23,
+      "error_eV_per_fu": 0.821,
+      "error_eV_per_atom": 0.41,
+      "relax_s": 0.9,
+      "provenance": "mlff:mace_mp-small vs nist-janaf dHf"
+    },
+    {
+      "material": "SiO2",
+      "e_form_MLFF_eV_per_fu": -7.252,
+      "e_form_exp_eV_per_fu": -9.45,
+      "error_eV_per_fu": 2.198,
+      "error_eV_per_atom": 0.733,
+      "relax_s": 106.3,
+      "provenance": "mlff:mace_mp-small vs nist-janaf dHf"
+    }
+  ],
+  "note": "MLFF vs experiment on formation energies of known compounds; MAE < ~0.1 eV/atom = screening stage validated for ranking, not for absolute stability claims."
+}

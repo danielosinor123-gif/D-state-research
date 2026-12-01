@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/amde-shortlist-dft",
+  "title": "AMDE shortlist DFT",
+  "code_file": "amde_shortlist.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}
