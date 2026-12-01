@@ -70,11 +70,10 @@ def pbe_gap(atoms, kmesh=(3, 3, 3)):
     cell = gto.Cell()
     cell.atom = [[a.symbol, tuple(a.position)] for a in atoms]
     cell.a = atoms.cell.array
-    cell.basis = "sto-3g"
+    cell.basis = "gth-szv"
     cell.pseudo = "gth-pade"
     cell.build()
-    mf = scf.RKS(cell, xc="pbe")
-    mf.kpts = cell.make_kpts(kmesh)
+    mf = scf.RKS(cell, xc="pbe", kpts=cell.make_kpts(kmesh))
     mf.conv_tol = 1e-7
     mf.kernel()
     e, occ = mf.mo_energy, mf.mo_occ

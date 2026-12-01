@@ -65,7 +65,7 @@ class PySCFPBCBackend(CalcBackend):
         cell = gto.Cell()
         cell.atom = [[a.symbol, tuple(a.position)] for a in atoms]
         cell.a = atoms.cell.array
-        cell.basis = "sto-3g"  # cheap screening basis; NOTE: small basis underestimates gap further
+        cell.basis = "gth-szv"  # minimal GTH basis: cheap screening; small basis underestimates gap further
         cell.pseudo = "gth-pade"
         cell.build()
         return cell
@@ -73,20 +73,18 @@ class PySCFPBCBackend(CalcBackend):
     def energy(self, atoms: Atoms) -> float:
         from pyscf.pbc import scf
         cell = self._cell(atoms)
-        mf = scf.RKS(cell, xc="pbe")
-        mf.kpts = cell.make_kpts(self.kmesh)
+        mf = scf.RKS(cell, xc="pbe", kpts=cell.make_kpts(self.kmesh))
         mf.conv_tol = 1e-6
         return mf.kernel()
 
     def calculator(self, atoms: Atoms):
-        raise NotImplementedError("use band_structure() instead")
+        raise NotImplementedError("use band_gap() instead")
 
     def band_gap(self, atoms: Atoms) -> dict:
         """PBE band gap + band edges on the k-mesh. EXTRAPOLATED (PBE underestimates)."""
         from pyscf.pbc import scf
         cell = self._cell(atoms)
-        mf = scf.RKS(cell, xc="pbe")
-        mf.kpts = cell.make_kpts((4, 4, 4))
+        mf = scf.RKS(cell, xc="pbe", kpts=cell.make_kpts((4, 4, 4)))
         mf.conv_tol = 1e-7
         mf.kernel()
         mo = mf.mo_coeff
