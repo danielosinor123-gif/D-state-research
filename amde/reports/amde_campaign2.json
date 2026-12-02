@@ -1,0 +1,45 @@
+{
+  "stats": {
+    "generated": 18,
+    "relaxed": 18,
+    "failed_relax": 0,
+    "stable": 0,
+    "rejected_L3": 18,
+    "resumed": 0
+  },
+  "n_pareto": 0,
+  "elapsed_s": 1363.5937218666077,
+  "objectives": [
+    {
+      "name": "gap_eV",
+      "dir": 0,
+      "constraint": [
+        4.0,
+        6.0,
+        5.0
+      ]
+    },
+    {
+      "name": "eps_static",
+      "dir": 1
+    },
+    {
+      "name": "breakdown_MV_per_cm",
+      "dir": 1
+    },
+    {
+      "name": "n_550nm",
+      "dir": 1
+    },
+    {
+      "name": "k_ext_below_gap",
+      "dir": -1
+    },
+    {
+      "name": "kappa_W_mK",
+      "dir": 1
+    }
+  ],
+  "pareto": [],
+  "all": []
+}

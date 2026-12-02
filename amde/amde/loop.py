@@ -36,13 +36,13 @@ def _already_done(mem: Memory, cid: str) -> bool:
 def run_campaign(max_candidates: int = 80, model: str = "small", db: str = "amde.db",
                  out_dir: str = "reports", start: int = 0, relax_steps: int = 80,
                  md_steps: int = 40, eform_min: float = -0.2, hull_max: float = 0.15,
-                 lind_max: float = 0.15):
+                 lind_max: float = 0.15, gen=None, prefix: str = "amde_campaign"):
     os.makedirs(out_dir, exist_ok=True)
     mem = Memory(db)
     backend = MACEBackend(model=model)
     t0 = time.time()
 
-    cands = enumerate_candidates()
+    cands = (gen or enumerate_candidates)()
     cands = cands[start:max_candidates]
     stats = {"generated": len(cands), "relaxed": 0, "failed_relax": 0,
              "stable": 0, "rejected_L3": 0, "resumed": 0}
@@ -146,19 +146,20 @@ def run_campaign(max_candidates: int = 80, model: str = "small", db: str = "amde
                    for r in [results[i] for i in front]],
         "all": results,
     }
-    _persist_report(report, out_dir)
+    _persist_report(report, out_dir, prefix)
     mem.close()
-    print(f"DONE: {stats} pareto={len(front)} -> {out_dir}/amde_campaign.{{json,md}}", flush=True)
+    print(f"DONE: {stats} pareto={len(front)} -> {out_dir}/{prefix}.{{json,md}}", flush=True)
     return report
 
 
-def _persist_report(report, out_dir):
-    with open(os.path.join(out_dir, "amde_campaign.json"), "w", encoding="utf-8") as f:
+def _persist_report(report, out_dir, prefix: str = "amde_campaign"):
+    with open(os.path.join(out_dir, f"{prefix}.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2, default=str)
-    _write_md(report, os.path.join(out_dir, "amde_campaign.md"))
+    _write_md(report, os.path.join(out_dir, f"{prefix}.md"))
 
 
-def finalize_report(db: str = "amde.db", out_dir: str = "reports") -> dict:
+def finalize_report(db: str = "amde.db", out_dir: str = "reports",
+                    prefix: str = "amde_campaign") -> dict:
     """Rebuild the full campaign report from SQLite (all processed candidates)."""
     os.makedirs(out_dir, exist_ok=True)
     mem = Memory(db)
@@ -186,7 +187,7 @@ def finalize_report(db: str = "amde.db", out_dir: str = "reports") -> dict:
     report = {"stats": {"evaluated": len(results)}, "n_pareto": len(front),
               "objectives": OBJECTIVE_SPEC,
               "pareto": [results[i] for i in front], "all": results}
-    _persist_report(report, out_dir)
+    _persist_report(report, out_dir, prefix)
     mem.close()
     print(f"FINAL: {len(results)} evaluated, pareto={len(front)}", flush=True)
     return report

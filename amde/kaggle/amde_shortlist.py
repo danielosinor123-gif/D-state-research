@@ -65,8 +65,22 @@ def mace_energy(atoms):
     return atoms.get_potential_energy()
 
 
-def pbe_gap(atoms, kmesh=(3, 3, 3)):
+def to_primitive(atoms):
+    """Shrink to the primitive cell (pymatgen/spglib) to cut PBE/phonopy cost."""
+    try:
+        from pymatgen.io.ase import AseAtomsAdaptor as _Ad
+        sp = _Ad.get_structure(atoms).get_primitive_structure()
+        return _Ad.get_atoms(sp)
+    except Exception as ex:
+        print("primitive reduction failed, using input cell:", ex, flush=True)
+        return atoms
+
+
+def pbe_gap(atoms, kmesh=None):
     from pyscf.pbc import gto, scf
+    atoms = to_primitive(atoms)
+    if kmesh is None:
+        kmesh = (4, 4, 4) if len(atoms) <= 4 else (3, 3, 3)
     cell = gto.Cell()
     cell.atom = [[a.symbol, tuple(a.position)] for a in atoms]
     cell.a = atoms.cell.array
@@ -75,69 +89,103 @@ def pbe_gap(atoms, kmesh=(3, 3, 3)):
     cell.build()
     mf = scf.RKS(cell, xc="pbe", kpts=cell.make_kpts(kmesh))
     mf.conv_tol = 1e-7
+    mf.max_cycle = 120
+    try:
+        mf = mf.density_fit(auxbasis="weigend")  # much faster PBC SCF
+    except Exception:
+        pass
     mf.kernel()
     e, occ = mf.mo_energy, mf.mo_occ
     gaps = []
     for k in range(e.shape[0]):
         nocc = int(round(occ[k].sum() / 2))
-        if nocc < e.shape[1]:
-            gaps.append(e[k][nocc] - e[k][nocc - 1])
-    return float(min(gaps) * 27.2114) if gaps else None
+        if 0 < nocc < e.shape[1]:
+            gaps.append(float(e[k][nocc] - e[k][nocc - 1]))
+    gap = min(gaps) * 27.2114 if gaps else None
+    return {"gap_eV": round(gap, 3) if gap is not None else None,
+            "scf_eV_per_atom": round(mf.e_tot * 27.2114 / len(atoms), 4),
+            "converged": bool(mf.converged), "nkpts": int(e.shape[0]),
+            "natoms_cell": len(atoms), "kmesh": list(kmesh),
+            "provenance": "pyscf-pbc RKS/PBE, gth-szv + gth-pade, min gap over k-mesh "
+                          "(PBE systematically underestimates gaps; no HSE/GW here)"}
 
 
 def phonopy_kappa(atoms, supercell=(2, 2, 2)):
     from phonopy import Phonopy
     from phonopy.structure.atoms import PhonopyAtoms
-    from ase.optimize import BFGS
-    atoms.calc = calc
-    BFGS(atoms, logfile=None).run(fmax=0.02, steps=100)
+    # CIFs are already MACE-relaxed upstream; work on the primitive cell to cut cost.
+    atoms = to_primitive(atoms)
+    n_super = len(atoms) * supercell[0] * supercell[1] * supercell[2]
+    if n_super > 96:
+        supercell = (1, 1, 2) if len(atoms) > 8 else (2, 2, 1)
+        n_super = len(atoms) * supercell[0] * supercell[1] * supercell[2]
     pa = PhonopyAtoms(symbols=[a.symbol for a in atoms], cell=atoms.cell.array,
                       scaled_positions=atoms.get_scaled_positions())
     ph = Phonopy(pa, supercell_matrix=supercell)
     ph.generate_displacements(distance=0.02)
     forces = []
     for s in ph.supercells_with_displacements:
-        a = Atoms(symbols=[x.symbol for x in s], positions=s.positions, cell=s.cell, pbc=True)
+        # phonopy 4.x PhonopyAtoms is NOT iterable -> use .symbols (v5 bug fix)
+        a = Atoms(symbols=list(s.symbols), positions=s.positions, cell=s.cell, pbc=True)
         a.calc = calc
         forces.append(a.get_forces())
     ph.forces = forces
     ph.produce_force_constants()
-    ph.run_mesh([20, 20, 20])
+    ph.run_mesh([16, 16, 16])
     ph.run_thermal_properties(t_step=10, t_max=1000, t_min=10)
     tp = ph.thermal_properties
-    temps = tp.temperatures
-    kappas = tp.thermal_conductivity  # shape (n_temp, 3, 3) or (n_temp,)
+    temps = np.asarray(tp.temperatures)
+    kappas = np.asarray(tp.thermal_conductivity)
     i300 = int(np.argmin(abs(temps - 300)))
-    k = kappas[i300]
-    k_scalar = float(np.trace(k) / 3) if hasattr(k, "__len__") else float(k)
-    ph.run_total_dos()
-    return {"kappa_300K_W_mK": k_scalar, "debye_from_dos": True,
-            "provenance": "phonopy-4.x + mace_mp-medium force constants, RTA, 20^3 mesh"}
+    k = np.asarray(kappas[i300])
+    k_scalar = float(np.trace(k) / 3) if k.ndim == 2 else float(np.mean(k))
+    fmax = None
+    try:
+        fmax = round(float(np.max(np.asarray(ph.get_mesh_dict()["frequencies"]))), 3)
+    except Exception:
+        pass
+    return {"kappa_300K_W_mK": round(k_scalar, 2),
+            "kappa_300K_tensor": np.asarray(k).tolist(),
+            "max_phonon_THz": fmax, "supercell": list(supercell),
+            "natoms_primitive": len(atoms),
+            "provenance": "phonopy + mace_mp-medium force constants (2% displaced supercells), "
+                          "RTA lattice kappa, 16^3 q-mesh, 300 K"}
 
 
 def main():
     os.makedirs("/kaggle/working", exist_ok=True)
+    out_path = "/kaggle/working/amde_shortlist_results.json"
     out = []
     for c in SHORTLIST:
         from pymatgen.core import Structure
         s = Structure.from_str(c["cif"], fmt="cif")
         atoms = AseAtomsAdaptor.get_atoms(s)
+        rec = {"id": c["id"], "formula": c["formula"]}
+        # each stage independent: a phonopy failure must not discard MACE/PBE results (v5 bug fix)
         try:
             e = mace_energy(atoms.copy())
             comp = s.composition
-            e_ref = sum(comp.as_dict()[el] * JANAF[el] for el in comp.as_dict())
-            ef = (e - e_ref) / comp.num_atoms
-            gap = pbe_gap(atoms.copy())
-            ph = phonopy_kappa(atoms.copy())
-            rec = {"id": c["id"], "formula": c["formula"], "e_form_eV_per_atom": round(ef, 4),
-                   "pbe_gap_eV": gap, "phonons": ph,
-                   "provenance": "mace_mp-medium + pyscf-pbc:PBE(stp-3g) + phonopy RTA"}
+            d = comp.as_dict()
+            e_ref = sum(d[el] * JANAF[el] for el in d)
+            rec["e_form_eV_per_atom_vs_JANAF"] = round((e - e_ref) / comp.num_atoms, 4)
+            rec["mace_e_eV_per_atom"] = round(e / comp.num_atoms, 4)
         except Exception as ex:
-            rec = {"id": c["id"], "formula": c["formula"], "error": str(ex)}
-        print(rec, flush=True)
+            rec["mace_error"] = str(ex)
+        try:
+            rec["pbe"] = pbe_gap(atoms.copy())
+        except Exception as ex:
+            rec["pbe_error"] = str(ex)
+        try:
+            rec["phonons"] = phonopy_kappa(atoms.copy())
+        except Exception as ex:
+            rec["phonopy_error"] = str(ex)
+        rec["provenance"] = ("mace_mp-medium (GPU) formation energy vs JANAF refs; "
+                             "pyscf-pbc PBE gap; phonopy RTA kappa — all CALCULATED, "
+                             "not measured")
+        print(json.dumps(rec, default=str), flush=True)
         out.append(rec)
-    with open("/kaggle/working/amde_shortlist_results.json", "w") as f:
-        json.dump(out, f, indent=2, default=str)
+        with open(out_path, "w") as f:  # incremental write: survives a timeout kill
+            json.dump(out, f, indent=2, default=str)
     print("DONE", len(out))
 
 

@@ -1,0 +1,110 @@
+{
+  "source_kernel": "danielvking/amde-shortlist-dft v6",
+  "results": [
+    {
+      "id": "AMDE-0023",
+      "formula": "SiS2",
+      "e_form_eV_per_atom_vs_JANAF": -6.3024,
+      "mace_e_eV_per_atom": -2.8458,
+      "pbe": {
+        "gap_eV": 2.532,
+        "scf_eV_per_atom": -217.1981,
+        "converged": true,
+        "nkpts": 27,
+        "natoms_cell": 6,
+        "kmesh": [
+          3,
+          3,
+          3
+        ],
+        "provenance": "pyscf-pbc RKS/PBE, gth-szv + gth-pade, min gap over k-mesh (PBE systematically underestimates gaps; no HSE/GW here)"
+      },
+      "phonopy_error": "'ThermalProperties' object has no attribute 'thermal_conductivity'",
+      "provenance": "mace_mp-medium (GPU) formation energy vs JANAF refs; pyscf-pbc PBE gap; phonopy RTA kappa \u2014 all CALCULATED, not measured"
+    },
+    {
+      "id": "AMDE-0000",
+      "formula": "MgO",
+      "e_form_eV_per_atom_vs_JANAF": -8.0127,
+      "mace_e_eV_per_atom": -5.9677,
+      "pbe": {
+        "gap_eV": 2.916,
+        "scf_eV_per_atom": -1080.8428,
+        "converged": true,
+        "nkpts": 64,
+        "natoms_cell": 2,
+        "kmesh": [
+          4,
+          4,
+          4
+        ],
+        "provenance": "pyscf-pbc RKS/PBE, gth-szv + gth-pade, min gap over k-mesh (PBE systematically underestimates gaps; no HSE/GW here)"
+      },
+      "phonopy_error": "'ThermalProperties' object has no attribute 'thermal_conductivity'",
+      "provenance": "mace_mp-medium (GPU) formation energy vs JANAF refs; pyscf-pbc PBE gap; phonopy RTA kappa \u2014 all CALCULATED, not measured"
+    },
+    {
+      "id": "AMDE-0016",
+      "formula": "Al2O3",
+      "e_form_eV_per_atom_vs_JANAF": -10.3708,
+      "mace_e_eV_per_atom": -7.4668,
+      "pbe": {
+        "gap_eV": 6.073,
+        "scf_eV_per_atom": -286.0594,
+        "converged": true,
+        "nkpts": 27,
+        "natoms_cell": 10,
+        "kmesh": [
+          3,
+          3,
+          3
+        ],
+        "provenance": "pyscf-pbc RKS/PBE, gth-szv + gth-pade, min gap over k-mesh (PBE systematically underestimates gaps; no HSE/GW here)"
+      },
+      "phonopy_error": "'ThermalProperties' object has no attribute 'thermal_conductivity'",
+      "provenance": "mace_mp-medium (GPU) formation energy vs JANAF refs; pyscf-pbc PBE gap; phonopy RTA kappa \u2014 all CALCULATED, not measured"
+    },
+    {
+      "id": "AMDE-0011",
+      "formula": "AlN",
+      "e_form_eV_per_atom_vs_JANAF": -11.5515,
+      "mace_e_eV_per_atom": -7.3965,
+      "pbe": {
+        "gap_eV": 3.556,
+        "scf_eV_per_atom": -164.9883,
+        "converged": true,
+        "nkpts": 64,
+        "natoms_cell": 4,
+        "kmesh": [
+          4,
+          4,
+          4
+        ],
+        "provenance": "pyscf-pbc RKS/PBE, gth-szv + gth-pade, min gap over k-mesh (PBE systematically underestimates gaps; no HSE/GW here)"
+      },
+      "phonopy_error": "'ThermalProperties' object has no attribute 'thermal_conductivity'",
+      "provenance": "mace_mp-medium (GPU) formation energy vs JANAF refs; pyscf-pbc PBE gap; phonopy RTA kappa \u2014 all CALCULATED, not measured"
+    },
+    {
+      "id": "AMDE-0008",
+      "formula": "SiC",
+      "e_form_eV_per_atom_vs_JANAF": -13.4955,
+      "mace_e_eV_per_atom": -7.4955,
+      "pbe": {
+        "gap_eV": 5.62,
+        "scf_eV_per_atom": -131.018,
+        "converged": true,
+        "nkpts": 64,
+        "natoms_cell": 2,
+        "kmesh": [
+          4,
+          4,
+          4
+        ],
+        "provenance": "pyscf-pbc RKS/PBE, gth-szv + gth-pade, min gap over k-mesh (PBE systematically underestimates gaps; no HSE/GW here)"
+      },
+      "phonopy_error": "'ThermalProperties' object has no attribute 'thermal_conductivity'",
+      "provenance": "mace_mp-medium (GPU) formation energy vs JANAF refs; pyscf-pbc PBE gap; phonopy RTA kappa \u2014 all CALCULATED, not measured"
+    }
+  ]
+}
