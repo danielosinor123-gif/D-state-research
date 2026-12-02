@@ -34,10 +34,25 @@ def _already_done(mem: Memory, cid: str) -> bool:
 
 
 def run_campaign(max_candidates: int = 80, model: str = "small", db: str = "amde.db",
-                 out_dir: str = "reports", start: int = 0, relax_steps: int = 80,
-                 md_steps: int = 40, eform_min: float = -0.2, hull_max: float = 0.15,
-                 lind_max: float = 0.15, gen=None, prefix: str = "amde_campaign"):
+                 out_dir: str = "reports", start: int = 0, relax_steps: int | None = None,
+                 md_steps: int | None = None, md_T: float | None = None,
+                 eform_min: float | None = None, hull_max: float | None = None,
+                 lind_max: float | None = None, gen=None, prefix: str = "amde_campaign",
+                 config: dict | None = None):
+    """Additive extension: config (mission dict from amde/config.py) supplies
+    objectives + screen thresholds when explicit args are None. Rejections are
+    recorded per candidate (stage='L3_reject', status='REJECTED') for
+    amde/strategy.py pass-rate learning."""
     os.makedirs(out_dir, exist_ok=True)
+    from amde.config import objective_spec, screens
+    scr = screens(config) if config else {}
+    spec = objective_spec(config) if config else OBJECTIVE_SPEC
+    relax_steps = relax_steps if relax_steps is not None else scr.get("relax_steps", 80)
+    md_steps = md_steps if md_steps is not None else scr.get("md_steps", 40)
+    md_T = md_T if md_T is not None else scr.get("md_T", 800.0)
+    eform_min = eform_min if eform_min is not None else scr.get("eform_min", -0.2)
+    hull_max = hull_max if hull_max is not None else scr.get("hull_max", 0.15)
+    lind_max = lind_max if lind_max is not None else scr.get("lind_max", 0.15)
     mem = Memory(db)
     backend = MACEBackend(model=model)
     t0 = time.time()
@@ -63,7 +78,7 @@ def run_campaign(max_candidates: int = 80, model: str = "small", db: str = "amde
                 "SELECT output_json FROM calculations WHERE candidate_id=? AND stage='L3_hull'",
                 (cid,)).fetchone()
             hull = json.loads(hrow[0]) if hrow else {"e_above_hull_eV_per_atom": None}
-            vec = build_objective_vector(props, OBJECTIVE_SPEC)
+            vec = build_objective_vector(props, spec)
             results.append({"id": cid, "formula": c["formula"], "template": c["template"],
                             "props": {k: v[0] for k, v in props.items()}, "vec": vec,
                             "e_form": fe.get("e_form_eV_per_atom"),
@@ -87,15 +102,26 @@ def run_campaign(max_candidates: int = 80, model: str = "small", db: str = "amde
                          fe["provenance"], fe["mv"])
         if fe["e_form_eV_per_atom"] > eform_min:  # not bound vs elements -> reject early
             stats["rejected_L3"] += 1
+            mem.add_calc(cid, "L3_reject", backend.name, {"formula": c["formula"], "stage": "eform"},
+                         {"reason": f"e_form {fe['e_form_eV_per_atom']:+.3f} > eform_min {eform_min}"},
+                         0, "REJECTED", fe["provenance"])
             continue
         hull = ev.hull_energy(s, backend)
         mem.add_calc(cid, "L3_hull", backend.name, {"formula": c["formula"]}, hull, 0, "OK", hull["provenance"])
         mem.add_property(cid, "e_above_hull_eV_per_atom", hull["e_above_hull_eV_per_atom"], None,
                          "eV/atom", hull["provenance"], hull["mv"])
-        dyn = ev.dynamic_stability_md(s, backend, T=800, steps=md_steps)
+        dyn = ev.dynamic_stability_md(s, backend, T=md_T, steps=md_steps)
         mem.add_calc(cid, "L3_dynstab", backend.name, {"formula": c["formula"]}, dyn, 0, "OK", dyn["provenance"])
         if dyn["lindemann_ratio"] > lind_max or hull["e_above_hull_eV_per_atom"] > hull_max:
             stats["rejected_L3"] += 1
+            reason = (f"lindemann {dyn['lindemann_ratio']:.3f} > {lind_max}"
+                      if dyn["lindemann_ratio"] > lind_max else
+                      f"hull {hull['e_above_hull_eV_per_atom']:.3f} > hull_max {hull_max}")
+            mem.add_calc(cid, "L3_reject", backend.name,
+                         {"formula": c["formula"], "stage": "hull_lind", "reason": reason},
+                         {"reason": reason, "lindemann": dyn["lindemann_ratio"],
+                          "hull": hull["e_above_hull_eV_per_atom"]},
+                         0, "REJECTED", dyn["provenance"])
             continue
         stats["stable"] += 1
 
@@ -127,7 +153,7 @@ def run_campaign(max_candidates: int = 80, model: str = "small", db: str = "amde
                 mv = {"gap_eV": g, "n_550nm": o, "k_ext_below_gap": o, "eps_static": d,
                       "breakdown_MV_per_cm": d, "kappa_W_mK": th}[k]["mv"]
                 mem.add_property(cid, k, v, u, "", prov, mv)
-        vec = build_objective_vector(props, OBJECTIVE_SPEC)
+        vec = build_objective_vector(props, spec)
         results.append({"id": cid, "formula": c["formula"], "template": c["template"],
                         "props": {k: v[0] for k, v in props.items()}, "vec": vec,
                         "e_form": fe["e_form_eV_per_atom"], "hull": hull["e_above_hull_eV_per_atom"]})
@@ -159,9 +185,11 @@ def _persist_report(report, out_dir, prefix: str = "amde_campaign"):
 
 
 def finalize_report(db: str = "amde.db", out_dir: str = "reports",
-                    prefix: str = "amde_campaign") -> dict:
+                    prefix: str = "amde_campaign", config: dict | None = None) -> dict:
     """Rebuild the full campaign report from SQLite (all processed candidates)."""
     os.makedirs(out_dir, exist_ok=True)
+    from amde.config import objective_spec
+    spec = objective_spec(config) if config else OBJECTIVE_SPEC
     mem = Memory(db)
     results = []
     for cid, formula, template in mem.all_candidates():
@@ -178,7 +206,7 @@ def finalize_report(db: str = "amde.db", out_dir: str = "reports",
             "SELECT output_json FROM calculations WHERE candidate_id=? AND stage='L3_hull'",
             (cid,)).fetchone()
         hull = json.loads(hrow[0]) if hrow else {"e_above_hull_eV_per_atom": None}
-        vec = build_objective_vector(props, OBJECTIVE_SPEC)
+        vec = build_objective_vector(props, spec)
         results.append({"id": cid, "formula": formula, "template": template,
                         "props": {k: v[0] for k, v in props.items()}, "vec": vec,
                         "e_form": fe.get("e_form_eV_per_atom"),

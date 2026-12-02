@@ -1,0 +1,10 @@
+{
+  "job": "dstate-t4-emitter-sweep",
+  "accelerator": "T4 (enable_gpu)",
+  "quota_budget_hours": {"t4_weekly": 30, "tpu_weekly": 20, "planned_this_job_max": 0.5},
+  "stages": ["physics_sweep", "vacancy_screen_mace_gpu"],
+  "sweep_grid": {"lam_nm": [530, 575, 602, 619, 637, 738, 780, 852, 1100, 1550],
+                 "n": [2.1, 2.4, 2.65, 3.0], "mu_D": [2.0, 3.9, 7.0, 15.0],
+                 "Q": [1e6, 1e7, 1e8], "gamma_MHz": [10, 100, 1000, 1e4, 1e5, 1e6]},
+  "outputs": ["/kaggle/working/sweep.json", "/kaggle/working/vacancy_screen_gpu.json"]
+}

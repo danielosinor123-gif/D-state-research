@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/amde-kappa-v8",
+  "title": "AMDE kappa v8 (phono3py 3.31 API)",
+  "code_file": "amde_shortlist_kappa.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}

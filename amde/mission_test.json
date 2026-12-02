@@ -1,0 +1,17 @@
+{
+  "name": "smoke test (fast screens)",
+  "elements": ["B", "C", "N", "O", "Al", "Mg", "Ca", "Na", "Si", "P", "S", "Ti", "Fe", "Zn"],
+  "targets": {"gap_eV": {"min": 7.0, "unit": "eV"}},
+  "objectives": [
+    {"name": "gap_eV", "dir": 1, "constraint": [7.0, 12.0, 5.0]},
+    {"name": "eps_static", "dir": 1},
+    {"name": "breakdown_MV_per_cm", "dir": 1},
+    {"name": "n_550nm", "dir": 1},
+    {"name": "k_ext_below_gap", "dir": -1},
+    {"name": "kappa_W_mK", "dir": 1}
+  ],
+  "screens": {"eform_min": -0.05, "hull_max": 0.30, "lind_max": 0.25, "relax_steps": 40, "md_steps": 10, "md_T": 600.0},
+  "generation": {"max_per_generator": 2, "max_atoms": 12,
+                 "pyxtal_sgs": [1, 2, 14, 62, 148, 166, 225, 230],
+                 "n_elements_per_crystal": [2, 3]}
+}

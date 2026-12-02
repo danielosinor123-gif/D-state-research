@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/amde-kappa-v9",
+  "title": "AMDE kappa v9",
+  "code_file": "amde_shortlist_kappa.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}

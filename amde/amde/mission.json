@@ -1,0 +1,31 @@
+{
+  "name": "AMDE discovery mission v2 (directive 2026-12-02)",
+  "comment": "Aspirational screening targets per directive section 2 - NOT claims of physical feasibility. gap>=7 eV + mobility>=100 cm2/Vs cannot hold intrinsically; mobility is a doping-branch objective only (directive 5E).",
+  "elements": ["B", "C", "N", "O", "Al", "Mg", "Ca", "Na", "Si", "P", "S", "Ti", "Fe", "Zn"],
+  "targets": {
+    "gap_eV": {"min": 7.0, "unit": "eV", "aspirational": true},
+    "eps_static": {"min": 20.0, "unit": "-", "aspirational": true},
+    "breakdown_MV_per_cm": {"min": 10.0, "unit": "MV/cm", "aspirational": true},
+    "n_550nm": {"min": 2.5, "unit": "-", "aspirational": true},
+    "k_ext_below_gap": {"max": 0.0001, "unit": "extinction coefficient (aspirational)", "aspirational": true},
+    "mobility_cm2_Vs": {"min": 100.0, "unit": "cm^2/V/s", "aspirational": true, "doping_branch_only": true},
+    "kappa_W_mK": {"min": 100.0, "unit": "W/m/K", "aspirational": true}
+  },
+  "objectives": [
+    {"name": "gap_eV", "dir": 1, "constraint": [7.0, 12.0, 5.0]},
+    {"name": "eps_static", "dir": 1},
+    {"name": "breakdown_MV_per_cm", "dir": 1},
+    {"name": "n_550nm", "dir": 1},
+    {"name": "k_ext_below_gap", "dir": -1},
+    {"name": "kappa_W_mK", "dir": 1},
+    {"name": "mobility_cm2_Vs", "dir": 1, "optional": true}
+  ],
+  "benchmarks": ["AlN", "hBN", "cBN", "Al2O3", "MgO", "SiO2"],
+  "screens": {"eform_min": -0.05, "hull_max": 0.30, "lind_max": 0.25, "relax_steps": 200, "md_steps": 40, "md_T": 600.0},
+  "generation": {
+    "max_per_generator": 40,
+    "max_atoms": 16,
+    "pyxtal_sgs": [1, 2, 14, 15, 33, 55, 60, 62, 148, 160, 161, 166, 167, 176, 191, 194, 198, 206, 213, 215, 216, 225, 227, 228, 229, 230],
+    "n_elements_per_crystal": [2, 3, 4]
+  }
+}

@@ -1,0 +1,127 @@
+"""Novelty assessment (directive section 4): classify each candidate into
+  1 = known compound (DB match on composition AND structure)
+  2 = known composition, unexplored structure (composition match, no structure match)
+  3 = predicted compound not found in available databases
+  4 = potentially novel WITH supporting computational evidence (3 + stable hull + props)
+A database search returning no result is NOT proof of novelty - confidence is
+reported with the evidence list. All queries logged to query_log.jsonl."""
+from __future__ import annotations
+
+import json
+import os
+import time
+
+QUERY_LOG = "query_log.jsonl"
+
+
+def _log(kind: str, detail: dict):
+    try:
+        with open(QUERY_LOG, "a", encoding="utf-8") as fh:
+            fh.write(json.dumps({"ts": time.time(), "kind": kind, **detail}, default=str) + "\n")
+    except Exception:
+        pass
+
+
+def _mp_query_formula(formula: str, api_key: str | None):
+    """Materials Project summary search by exact reduced formula. None if no key/offline."""
+    if not api_key:
+        return None
+    try:
+        import requests
+        r = requests.get(
+            "https://api.materialsproject.org/materials/core/summary",
+            params={"formula": formula, "fields": "material_id,formula_pretty,structure"},
+            headers={"X-API-KEY": api_key}, timeout=30)
+        _log("mp_formula_query", {"formula": formula, "status": r.status_code})
+        if r.status_code == 200:
+            return r.json().get("data", [])
+        return None
+    except Exception as ex:
+        _log("mp_formula_query_error", {"formula": formula, "err": str(ex)[:200]})
+        return None
+
+
+def _cod_query_formula(formula: str):
+    """COD (Crystallography Open Database) REST - keyless. Returns entry count."""
+    try:
+        import requests
+        r = requests.get("http://www.crystallography.net/cod/result",
+                         params={"formula": formula, "format": "json", "d": "1"},
+                         timeout=30)
+        _log("cod_formula_query", {"formula": formula, "status": r.status_code})
+        if r.status_code == 200:
+            try:
+                return len(r.json())
+            except Exception:
+                return 0 if "no results" in r.text.lower() else None
+        return None
+    except Exception as ex:
+        _log("cod_formula_query_error", {"formula": formula, "err": str(ex)[:200]})
+        return None
+
+
+def _structure_match(struct_a, struct_b) -> bool:
+    from pymatgen.analysis.structure_matcher import StructureMatcher
+    try:
+        return StructureMatcher().fit(struct_a, struct_b)
+    except Exception:
+        return False
+
+
+def classify(structure, formula: str, known_formulas: set | None = None,
+             mp_api_key: str | None = None, hull_eV: float | None = None,
+             has_props: bool = False) -> dict:
+    """Return novelty classification dict with evidence. structure: pymatgen Structure."""
+    known_formulas = known_formulas or set()
+    evidence = []
+    cat = 3
+    confidence = "low"
+    # local known set (campaigns + benchmarks)
+    if formula in known_formulas:
+        cat = 1
+        evidence.append("formula in local known set (previous campaigns/benchmarks)")
+    # MP exact-formula search
+    mp_entries = _mp_query_formula(formula, mp_api_key or os.environ.get("MP_API_KEY"))
+    if mp_entries:
+        cat = min(cat, 2)
+        evidence.append(f"Materials Project has {len(mp_entries)} entries with this formula")
+        # structure-level check against up to 5 MP structures
+        if mp_api_key or os.environ.get("MP_API_KEY"):
+            try:
+                import requests
+                key = mp_api_key or os.environ["MP_API_KEY"]
+                for e in mp_entries[:5]:
+                    mid = e.get("material_id")
+                    r = requests.get(f"https://api.materialsproject.org/materials/core/structure/{mid}",
+                                     headers={"X-API-KEY": key}, timeout=30)
+                    if r.status_code == 200:
+                        from pymatgen.core import Structure
+                        s_mp = Structure.from_dict(r.json()["structure"])
+                        if _structure_match(structure, s_mp):
+                            cat = 1
+                            evidence.append(f"StructureMatcher match vs {mid}")
+                            break
+            except Exception as ex:
+                evidence.append("MP structure fetch failed: " + str(ex)[:100])
+    else:
+        evidence.append("no exact-formula entries in MP (or MP unreachable/no key)")
+    # COD keyless
+    cod_n = _cod_query_formula(formula)
+    if cod_n:
+        cat = min(cat, 2)
+        evidence.append(f"COD has {cod_n} entries with this formula")
+    elif cod_n == 0:
+        evidence.append("COD: 0 entries with this formula")
+    # category 4: novel + computational evidence
+    if cat == 3 and hull_eV is not None and hull_eV <= 0.10 and has_props:
+        cat = 4
+        confidence = "medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)"
+    elif cat == 3:
+        confidence = "low-medium (absence from searched DBs only; not proof of novelty)"
+    elif cat == 2:
+        confidence = "known composition; structure novelty needs structure-level DB check"
+    else:
+        confidence = "known material"
+    return {"formula": formula, "category": cat, "confidence": confidence,
+            "evidence": evidence,
+            "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"}
