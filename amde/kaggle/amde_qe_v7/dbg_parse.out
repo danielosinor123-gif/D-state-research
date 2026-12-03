@@ -1,0 +1,4 @@
+fermi find: <Element 'fermi_energy' at 0x000001FABD781C10>
+ks_energies found: 1
+  k tag=ks_energies ev=None
+parse_gap_xml -> {'gap_indirect_eV': 0.2, 'gap_direct_min_eV': 1.2, 'vbm_eV': 4.9, 'cbm_eV': 5.1, 'fermi_eV': 5.0, 'nk': 2, 'nbnd': 4}

@@ -1,0 +1,7 @@
+AMDE-0000 MgO nat=2 pseudo_ok=True pbe_lines=37 hse_lines=38
+AMDE-0016 Al2O3 nat=10 pseudo_ok=True pbe_lines=45 hse_lines=46
+AMDE-0011 AlN nat=4 pseudo_ok=True pbe_lines=39 hse_lines=40
+AMDE-0008 SiC nat=2 pseudo_ok=True pbe_lines=37 hse_lines=38
+AMDE-0023 SiS2 nat=6 pseudo_ok=True pbe_lines=41 hse_lines=42
+ph_input ok
+parse_gap synthetic: None (expect indirect 0.8, direct min 0.8)
