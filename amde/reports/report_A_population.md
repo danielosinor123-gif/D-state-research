@@ -174,3 +174,25 @@
 | AMDE-10169 | Si2S3 | template (vac-S-in-SiS2) | REJECTED | hull 1.177 > hull_max 0.3 |
 | AMDE-10170 | SiS4 | template (vac-Si-in-SiS2) | REJECTED | hull 1.486 > hull_max 0.3 |
 | AMDE-10171 | SiS4O | template (dop-O-on-Si-in-SiS2) | REJECTED | lindemann 1.440 > 0.25 |
+| AMDE-10172 | NaTi2N3 | template (pyxtal-sg191) | REJECTED | e_form +0.709 > eform_min -0.05 |
+| AMDE-10173 | Zn2FeN2 | template (pyxtal-sg1) | REJECTED | lindemann 165748679.544 > 0.25 |
+| AMDE-10174 | P2C2O | template (pyxtal-sg1) | REJECTED | lindemann 0.707 > 0.25 |
+| AMDE-10175 | Fe3PN | template (pyxtal-sg191) | REJECTED | lindemann 0.642 > 0.25 |
+| AMDE-10176 | Fe2SO | template (pyxtal-sg191) | REJECTED | e_form +1.587 > eform_min -0.05 |
+| AMDE-10177 | CaMgC | template (pyxtal-sg2) | REJECTED | e_form +3.932 > eform_min -0.05 |
+| AMDE-10178 | Mg3P2 | template (pyxtal-sg191) | REJECTED | lindemann 2.259 > 0.25 |
+| AMDE-10179 | Na2O | template (pyxtal-sg191) | REJECTED | e_form +0.148 > eform_min -0.05 |
+| AMDE-10180 | B3PS3 | template (pyxtal-sg191) | REJECTED | lindemann 1.200 > 0.25 |
+| AMDE-10181 | FeBS3 | template (pyxtal-sg2) | REJECTED | lindemann 0.463 > 0.25 |
+| AMDE-10182 | CaMg3SN2 | template (pyxtal-sg1) | REJECTED | lindemann 0.367 > 0.25 |
+| AMDE-10183 | B3PC3 | template (pyxtal-sg191) | REJECTED | lindemann 2.412 > 0.25 |
+| AMDE-10184 | SiSO | template (pyxtal-sg1) | REJECTED | lindemann 0.387 > 0.25 |
+| AMDE-10185 | Zn2SiN2O | template (pyxtal-sg2) | REJECTED | e_form +1.075 > eform_min -0.05 |
+| AMDE-10186 | P2S3 | template (pyxtal-sg191) | REJECTED | lindemann 1.886 > 0.25 |
+| AMDE-10187 | P2C2S | template (pyxtal-sg1) | REJECTED | hull 21.863 > hull_max 0.3 |
+| AMDE-10188 | Al3PS3 | template (pyxtal-sg1) | REJECTED | hull 9.536 > hull_max 0.3 |
+| AMDE-10189 | NaZnP | template (pyxtal-sg2) | REJECTED | lindemann 1.812 > 0.25 |
+| AMDE-10190 | Fe3CO | template (pyxtal-sg1) | REJECTED | e_form +1.272 > eform_min -0.05 |
+| AMDE-10191 | Na2TiS3 | template (pyxtal-sg2) | REJECTED | lindemann 0.764 > 0.25 |
+| AMDE-10192 | Al(FeN)3 | template (pyxtal-sg2) | REJECTED | e_form +0.825 > eform_min -0.05 |
+| AMDE-10193 | Al(ZnP)3 | template (pyxtal-sg2) | generated |  |

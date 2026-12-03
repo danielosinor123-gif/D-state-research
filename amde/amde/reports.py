@@ -145,6 +145,26 @@ def write_reports(db: str = "amde.db", out_dir: str = "reports", mission_path: s
     f.append("4. Doping branch (defect/dopant candidates) for the mobility objective - intrinsic wide-gap "
              "insulators cannot meet mobility>=100 cm2/Vs (directive 5E).")
     f.append("5. Weight next population by generator pass rates (amde/strategy.next_weights).")
+    f += ["", "## Physics feasibility of the all-six target set (2026-12-03 assessment)", "",
+          "Individually each target is achievable (known exemplars exist per property), but the joint set is "
+          "EMPTY among known materials - benchmark max is 2 of 6 (SiO2, diamond). Binding empirical tensions "
+          "(not fundamental laws):",
+          "",
+          "- gap>=7 & eps_static>=20: large ionic eps needs soft polar modes, which close the gap (anion-p VBM). "
+          "Boundary case HfO2 (eps~20-25, gap 5.8 eV). No known material crosses both.",
+          "- gap>=7 & n(550nm)>=2.5: Moss/Ravindra n^4*E_g needs ~273 eV; observed range for known wide-gap "
+          "materials is 41-189 eV (SiO2..diamond). ~45% above the best ever observed.",
+          "- gap>=7 & kappa>=100: plausible via stiff light-atom covalent networks (diamond/cBN/AlN trend), but "
+          "the one known gap>=7 & kappa>=100 material is BeO (gap 10.6, kappa ~250-370) - excluded by the cost "
+          "gate (no Be). Without Be the pair is empirically empty.",
+          "- gap>=7 & E_bd>=10 MV/cm: fine (E_bd scales with gap). gap>=7 & mobility>=100 (doped): fine in "
+          "principle (diamond mu~2000 at 5.5 eV).",
+          "",
+          "Conclusion: not forbidden by fundamental physics, but the all-six joint region is empty in the known "
+          "universe - so any candidate meeting it WOULD stand out. Targets stay aspirational (mission.json, "
+          "config-only); realistic near-term outcome is a known ultra-wide-gap host maximizing the Pareto "
+          "combination, unless generative phases hit something new. All benchmark numbers above are MEASURED "
+          "literature ranges (bench_props.py / gap_anchors.json)."]
     open(os.path.join(out_dir, "report_F_recommendations.md"), "w", encoding="utf-8").write("\n".join(f) + "\n")
 
     return {"n_candidates": len(cands), "n_evaluated": len(results), "n_pareto": len(front),
