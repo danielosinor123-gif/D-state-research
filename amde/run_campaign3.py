@@ -3,6 +3,7 @@
 with rejection learning and reports A-F. Resumable via amde.db."""
 import argparse
 import json
+import os
 import sys
 
 sys.path.insert(0, ".")
@@ -45,7 +46,10 @@ def main():
     rows = conn.execute("SELECT c.id, c.formula, c.cif FROM candidates c WHERE EXISTS ("
                         "SELECT 1 FROM calculations k WHERE k.candidate_id=c.id AND k.stage='L4_done' AND k.status='OK')").fetchall()
     conn.close()
-    known = {r[0] for r in sqlite3.connect("amde.db").execute("SELECT formula FROM candidates")}
+    # curated local known set (positive evidence only) - NOT the candidates table:
+    # a formula we generated is not thereby a known material
+    _kf = json.load(open(os.path.join("amde", "known_formulas.json"), encoding="utf-8"))
+    known = set(_kf["formulas"].keys())
 
     def classify(cid):
         import sqlite3

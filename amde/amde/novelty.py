@@ -41,17 +41,24 @@ def _mp_query_formula(formula: str, api_key: str | None):
         return None
 
 
+_COD_DEAD = {"n": 0}  # circuit breaker: after 3 consecutive unreachable errors, skip COD
+
+
 def _cod_query_formula(formula: str):
     """COD (Crystallography Open Database) REST - keyless. Returns entry count.
     Tries https then http (some networks block one of them); errors are logged,
-    never fatal - a dead COD simply contributes no evidence (absence != novelty)."""
+    never fatal - a dead COD simply contributes no evidence (absence != novelty).
+    Circuit breaker: after 3 consecutive connection failures the leg is skipped
+    for the rest of the process (logged once)."""
     import requests
+    if _COD_DEAD["n"] >= 3:
+        return None
     last_err = None
     for scheme in ("https", "http"):
         url = f"{scheme}://www.crystallography.net/cod/result"
         try:
             r = requests.get(url, params={"formula": formula, "format": "json", "d": "1"},
-                             timeout=20)
+                             timeout=12)
             _log("cod_formula_query", {"formula": formula, "url": url, "status": r.status_code})
             if r.status_code == 200:
                 try:
@@ -62,7 +69,12 @@ def _cod_query_formula(formula: str):
         except Exception as ex:
             last_err = f"{scheme}: {str(ex)[:120]}"
             _log("cod_formula_query_error", {"formula": formula, "url": url, "err": str(ex)[:200]})
-    _log("cod_formula_query_unreachable", {"formula": formula, "err": last_err})
+    _COD_DEAD["n"] += 1
+    if _COD_DEAD["n"] == 3:
+        _log("cod_leg_disabled", {"reason": "3 consecutive unreachable errors; skipping COD for this run",
+                                  "last_err": last_err})
+    else:
+        _log("cod_formula_query_unreachable", {"formula": formula, "err": last_err})
     return None
 
 
@@ -85,7 +97,8 @@ def classify(structure, formula: str, known_formulas: set | None = None,
     # local known set (campaigns + benchmarks)
     if formula in known_formulas:
         cat = 1
-        evidence.append("formula in local known set (previous campaigns/benchmarks)")
+        evidence.append("formula in curated local known set (cited anchors / benchmark materials / "
+                        "campaign-1 shortlist - amde/known_formulas.json)")
     # MP exact-formula search
     mp_entries = _mp_query_formula(formula, mp_api_key or os.environ.get("MP_API_KEY"))
     if mp_entries:

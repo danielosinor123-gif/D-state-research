@@ -1,0 +1,19 @@
+{
+ "_comment": "Curated local known-material set for the novelty gate (category 1 evidence). Only formulas with positive evidence (cited measured anchors, benchmark reference materials, campaign-1 shortlist). NOT the candidates table - generated formulas are not known. DB absence is not proof of novelty; MP/COD legs add evidence when reachable. Queries logged to query_log.jsonl.",
+ "formulas": {
+  "Al2O3": "gap_anchors.json: Al2O3 sapphire corundum band gap 8.8 eV experimental",
+  "AlN": "gap_anchors.json: AlN wurtzite experimental band gap 6 eV",
+  "CaO": "gap_anchors.json: CaO band gap 7 eV experimental",
+  "GaN": "gap_anchors.json: GaN band gap 3.4 eV",
+  "MgO": "gap_anchors.json: MgO rocksalt band gap 7.8 eV experimental",
+  "Si3N4": "gap_anchors.json: Si3N4 band gap 5 eV",
+  "SiC": "campaign-1 shortlist (Pareto front, evaluated)",
+  "SiO2": "gap_anchors.json: SiO2 quartz band gap 9 eV experimental",
+  "SiS2": "campaign-1 shortlist (Pareto front, evaluated)",
+  "TiO2": "gap_anchors.json: TiO2 rutile anatase band gap 3.0 3.2 eV",
+  "ZnO": "gap_anchors.json: ZnO band gap 3.3 3.4 eV",
+  "cBN": "bench_props.py benchmark (literature reference ranges)",
+  "diamond": "bench_props.py benchmark (literature reference ranges)",
+  "hBN": "bench_props.py benchmark (literature reference ranges)"
+ }
+}

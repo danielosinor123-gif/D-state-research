@@ -3,518 +3,356 @@
 Categories: 1 known compound, 2 known composition/unexplored structure, 3 predicted not in DBs, 4 = 3 + supporting computational evidence. DB absence is NOT proof of novelty; see evidence per candidate.
 
 - AMDE-0000 MgO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0001 MgS: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0001 MgS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0002 CaO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0003 CaS: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0003 CaS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0004 ZnO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0005 ZnS: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0005 ZnS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0006 FeO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0006 FeO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0007 FeS: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0007 FeS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0008 SiC: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0009 TiC: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0009 TiC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0010 AlP: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0010 AlP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0011 AlN: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0012 BP: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0012 BP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0013 BN: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0013 BN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0014 FeP: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0014 FeP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0015 FeN: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0015 FeN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0016 Al2O3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0017 Al2S3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0017 Al2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0018 B2O3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0018 B2O3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0019 B2S3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0019 B2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0020 Fe2O3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0020 Fe2O3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0021 Fe2S3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0021 Fe2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0022 SiO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0023 SiS2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0024 TiO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0025 TiS2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0025 TiS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0026 MgSiO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0026 MgSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0027 MgSiS3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0027 MgSiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0028 MgTiO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0028 MgTiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0029 MgTiS3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0029 MgTiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0030 CaSiO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0030 CaSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0031 CaSiS3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0031 CaSiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0032 CaTiO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0032 CaTiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0033 CaTiS3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0033 CaTiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0034 ZnSiO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0034 ZnSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0035 ZnSiS3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0035 ZnSiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0036 TiZnO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0036 TiZnO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0037 TiZnS3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0037 TiZnS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0038 FeSiO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0038 FeSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0039 FeSiS3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0039 FeSiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0040 TiFeO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0040 TiFeO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0041 TiFeS3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0041 TiFeS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0042 MgAl2O4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0042 MgAl2O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0043 Mg(AlS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0043 Mg(AlS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0044 Mg(BO2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0044 Mg(BO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0045 Mg(BS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0045 Mg(BS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0046 Mg(FeO2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0046 Mg(FeO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0047 Mg(FeS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0047 Mg(FeS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0048 CaAl2O4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0048 CaAl2O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0049 Ca(AlS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0049 Ca(AlS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0050 Ca(BO2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0050 Ca(BO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0051 Ca(BS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0051 Ca(BS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0052 Ca(FeO2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0052 Ca(FeO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0053 Ca(FeS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0053 Ca(FeS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0054 Al2ZnO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0054 Al2ZnO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0055 Al2ZnS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0055 Al2ZnS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0056 Zn(BO2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0056 Zn(BO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0057 Zn(BS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0057 Zn(BS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0058 Zn(FeO2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0058 Zn(FeO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0059 Zn(FeS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0059 Zn(FeS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0060 Al2FeO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0060 Al2FeO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0061 Al2FeS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0061 Al2FeS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0062 Fe(BO2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0062 Fe(BO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0063 Fe(BS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0063 Fe(BS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0064 Fe3O4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0064 Fe3O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0065 Fe3S4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-0065 Fe3S4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10066 AlPO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10066 AlPO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10067 BPO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10067 BPO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10068 FePO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10068 FePO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10069 TiSiO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10069 TiSiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10070 AlBO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10070 AlBO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10071 AlFeO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10071 AlFeO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10072 FeBO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10072 FeBO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10073 NaAlO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10073 NaAlO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10074 NaBO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10074 NaBO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10075 NaFeO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10075 NaFeO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10076 Mg2SiO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10076 Mg2SiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10077 Mg2TiO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10077 Mg2TiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10078 Ca2SiO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10078 Ca2SiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10079 Ca2TiO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10079 Ca2TiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10080 Zn2SiO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10080 Zn2SiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10081 TiZn2O4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10081 TiZn2O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10082 Fe2SiO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10082 Fe2SiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10083 Ti(FeO2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10083 Ti(FeO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10084 Na2S: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10084 Na2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10085 Ca3ZnP2S: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10085 Ca3ZnP2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10086 MgFeO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10086 MgFeO2: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10087 MgAlO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10087 MgAlO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10088 MgBO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10088 MgBO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10089 MgSiO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10089 MgSiO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10090 MgTiO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10090 MgTiO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10091 MgSiC2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10091 MgSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10092 B4C3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10092 B4C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10093 Fe2PS3N: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10093 Fe2PS3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10094 Ca3P2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10094 Ca3P2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10095 ZnP2(CS)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10095 ZnP2(CS)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10096 Fe2C: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10096 Fe2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10097 P3C3N: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10097 P3C3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10098 Ca(PC)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10098 Ca(PC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10099 Mg3CO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10099 Mg3CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10100 Na3FeN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10100 Na3FeN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10101 Ca(PS2)2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10101 Ca(PS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10102 Mg3BP2N: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10102 Mg3BP2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10103 SiBPO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10103 SiBPO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10104 Mg2SO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10104 Mg2SO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10105 Ti4CN4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10105 Ti4CN4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10106 Al3NO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10106 Al3NO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10107 Fe4C3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10107 Fe4C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10108 Si3P4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10108 Si3P4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10109 Si2N2O: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10109 Si2N2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10110 Ca2ZnN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10110 Ca2ZnN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10111 Na4C: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10111 Na4C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10112 TiZnCO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10112 TiZnCO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10113 Zn3CO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10113 Zn3CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10114 Fe3N2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10114 Fe3N2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10115 Ca2C: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10115 Ca2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10116 Si2P2S: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10116 Si2P2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10117 Fe4P2S: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10117 Fe4P2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10118 Si2SN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10118 Si2SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10119 TiSiS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10119 TiSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10120 PN: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10120 PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10121 CaSiN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10121 CaSiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10122 Ti2CO2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10122 Ti2CO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10123 Ca3AlPN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10123 Ca3AlPN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10124 Ti3BPN4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10124 Ti3BPN4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10125 C2SN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10125 C2SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10126 Na3P: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10126 Na3P: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10127 MgBNO: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10127 MgBNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10128 Na4SiC2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10128 Na4SiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10129 NaZn3CN: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10129 NaZn3CN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10130 TiZn2P2O: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10130 TiZn2P2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10131 Si3N4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+    - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10132 CaSiC2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10132 CaSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10133 ZnSiC2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10133 ZnSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10134 FeSiC2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10134 FeSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10135 AlSiC2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10135 AlSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10136 SiBC2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10136 SiBC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10137 MgAlN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10137 MgAlN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10138 CaAlN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10138 CaAlN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10139 AlZnN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10139 AlZnN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10140 AlSiN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10140 AlSiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10141 TiAlN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10141 TiAlN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10142 MgAlO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10142 MgAlO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10143 CaAlO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10143 CaAlO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10144 AlZnO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10144 AlZnO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10145 AlSiO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10145 AlSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10146 TiAlO3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10146 TiAlO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10147 MgSiS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10147 MgSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10148 CaSiS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10148 CaSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10149 ZnSiS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10149 ZnSiS4: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10150 FeSiS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10150 FeSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10151 AlSiS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10151 AlSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10152 SiBS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10152 SiBS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10153 Mg4O3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10153 Mg4O3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10154 Mg3O4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10154 Mg3O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10155 Mg3AlO4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10155 Mg3AlO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10156 CaMg3O4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10156 CaMg3O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10157 Si4C3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10157 Si4C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10158 Si3C4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10158 Si3C4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10159 Si3C4N: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10159 Si3C4N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10160 Si3BC4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10160 Si3BC4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10161 AlSi3C4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10161 AlSi3C4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10162 Al2N: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10162 Al2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10163 AlN2: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10163 AlN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10164 AlN2O: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10164 AlN2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10165 Al12O17: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10165 Al12O17: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10166 Al11O18: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10166 Al11O18: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10167 MgAl11O18: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10167 MgAl11O18: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10168 Al11SiO18: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10168 Al11SiO18: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10169 Si2S3: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10169 Si2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10170 SiS4: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10170 SiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10171 SiS4O: **category 1** - known material
-    - formula in local known set (previous campaigns/benchmarks)
+- AMDE-10171 SiS4O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
