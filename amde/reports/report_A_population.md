@@ -94,3 +94,83 @@
 | AMDE-10089 | MgSiO2 | template (alloy-on-MgO) | REJECTED | hull 0.935 > hull_max 0.3 |
 | AMDE-10090 | MgTiO2 | template (alloy-on-MgO) | REJECTED | hull 2.330 > hull_max 0.3 |
 | AMDE-10091 | MgSiC2 | template (alloy-on-SiC) | REJECTED | e_form +0.520 > eform_min -0.05 |
+| AMDE-10092 | B4C3 | template (pyxtal-sg215) | REJECTED | e_form +4.160 > eform_min -0.05 |
+| AMDE-10093 | Fe2PS3N | template (pyxtal-sg191) | REJECTED | lindemann 1.305 > 0.25 |
+| AMDE-10094 | Ca3P2 | template (pyxtal-sg2) | REJECTED | hull 22.951 > hull_max 0.3 |
+| AMDE-10095 | ZnP2(CS)2 | template (pyxtal-sg1) | REJECTED | lindemann 0.258 > 0.25 |
+| AMDE-10096 | Fe2C | template (pyxtal-sg191) | REJECTED | e_form +3.818 > eform_min -0.05 |
+| AMDE-10097 | P3C3N | template (pyxtal-sg2) | REJECTED | lindemann 0.311 > 0.25 |
+| AMDE-10098 | Ca(PC)2 | template (pyxtal-sg2) | REJECTED | lindemann 0.476 > 0.25 |
+| AMDE-10099 | Mg3CO | template (pyxtal-sg191) | REJECTED | e_form +1.254 > eform_min -0.05 |
+| AMDE-10100 | Na3FeN2 | template (pyxtal-sg191) | REJECTED | e_form +2.665 > eform_min -0.05 |
+| AMDE-10101 | Ca(PS2)2 | template (pyxtal-sg2) | REJECTED | lindemann 0.755 > 0.25 |
+| AMDE-10102 | Mg3BP2N | template (pyxtal-sg1) | REJECTED | hull 16.131 > hull_max 0.3 |
+| AMDE-10103 | SiBPO2 | template (pyxtal-sg1) | REJECTED | hull 12.550 > hull_max 0.3 |
+| AMDE-10104 | Mg2SO | template (pyxtal-sg1) | REJECTED | hull 2.429 > hull_max 0.3 |
+| AMDE-10105 | Ti4CN4 | template (pyxtal-sg215) | REJECTED | e_form +0.976 > eform_min -0.05 |
+| AMDE-10106 | Al3NO3 | template (pyxtal-sg2) | REJECTED | lindemann 0.503 > 0.25 |
+| AMDE-10107 | Fe4C3 | template (pyxtal-sg2) | REJECTED | e_form +0.690 > eform_min -0.05 |
+| AMDE-10108 | Si3P4 | template (pyxtal-sg1) | REJECTED | hull 31.947 > hull_max 0.3 |
+| AMDE-10109 | Si2N2O | template (pyxtal-sg191) | REJECTED | e_form +1.556 > eform_min -0.05 |
+| AMDE-10110 | Ca2ZnN2 | template (pyxtal-sg1) | PASSED L3 (evaluated) |  |
+| AMDE-10111 | Na4C | template (pyxtal-sg215) | REJECTED | e_form +1.539 > eform_min -0.05 |
+| AMDE-10112 | TiZnCO | template (pyxtal-sg1) | REJECTED | hull 0.392 > hull_max 0.3 |
+| AMDE-10113 | Zn3CO | template (pyxtal-sg191) | REJECTED | e_form +24.224 > eform_min -0.05 |
+| AMDE-10114 | Fe3N2 | template (pyxtal-sg191) | REJECTED | e_form +2.623 > eform_min -0.05 |
+| AMDE-10115 | Ca2C | template (pyxtal-sg191) | REJECTED | e_form +2.342 > eform_min -0.05 |
+| AMDE-10116 | Si2P2S | template (pyxtal-sg1) | REJECTED | hull 22.643 > hull_max 0.3 |
+| AMDE-10117 | Fe4P2S | template (pyxtal-sg191) | REJECTED | lindemann 0.993 > 0.25 |
+| AMDE-10118 | Si2SN2 | template (pyxtal-sg1) | REJECTED | lindemann 0.298 > 0.25 |
+| AMDE-10119 | TiSiS4 | template (pyxtal-sg1) | REJECTED | hull 2.712 > hull_max 0.3 |
+| AMDE-10120 | PN | template (pyxtal-sg215) | REJECTED | lindemann 0.397 > 0.25 |
+| AMDE-10121 | CaSiN2 | template (pyxtal-sg1) | REJECTED | e_form +0.186 > eform_min -0.05 |
+| AMDE-10122 | Ti2CO2 | template (pyxtal-sg191) | REJECTED | e_form +7.409 > eform_min -0.05 |
+| AMDE-10123 | Ca3AlPN2 | template (pyxtal-sg191) | REJECTED | lindemann 1.381 > 0.25 |
+| AMDE-10124 | Ti3BPN4 | template (pyxtal-sg215) | REJECTED | lindemann 0.453 > 0.25 |
+| AMDE-10125 | C2SN2 | template (pyxtal-sg191) | REJECTED | e_form +0.623 > eform_min -0.05 |
+| AMDE-10126 | Na3P | template (pyxtal-sg215) | REJECTED | hull 14.252 > hull_max 0.3 |
+| AMDE-10127 | MgBNO | template (pyxtal-sg2) | REJECTED | e_form +1.451 > eform_min -0.05 |
+| AMDE-10128 | Na4SiC2 | template (pyxtal-sg1) | REJECTED | e_form +0.078 > eform_min -0.05 |
+| AMDE-10129 | NaZn3CN | template (pyxtal-sg1) | REJECTED | e_form +0.235 > eform_min -0.05 |
+| AMDE-10130 | TiZn2P2O | template (pyxtal-sg1) | REJECTED | lindemann 0.317 > 0.25 |
+| AMDE-10131 | Si3N4 | template (pyxtal-sg1) | REJECTED | lindemann 254667141596.934 > 0.25 |
+| AMDE-10132 | CaSiC2 | template (alloy-on-SiC) | REJECTED | e_form +0.852 > eform_min -0.05 |
+| AMDE-10133 | ZnSiC2 | template (alloy-on-SiC) | REJECTED | e_form +0.691 > eform_min -0.05 |
+| AMDE-10134 | FeSiC2 | template (alloy-on-SiC) | REJECTED | e_form +0.627 > eform_min -0.05 |
+| AMDE-10135 | AlSiC2 | template (alloy-on-SiC) | REJECTED | e_form +0.040 > eform_min -0.05 |
+| AMDE-10136 | SiBC2 | template (alloy-on-SiC) | REJECTED | e_form +0.227 > eform_min -0.05 |
+| AMDE-10137 | MgAlN2 | template (alloy-on-AlN) | REJECTED | hull 0.745 > hull_max 0.3 |
+| AMDE-10138 | CaAlN2 | template (alloy-on-AlN) | REJECTED | hull 0.398 > hull_max 0.3 |
+| AMDE-10139 | AlZnN2 | template (alloy-on-AlN) | PASSED L3 (evaluated) |  |
+| AMDE-10140 | AlSiN2 | template (alloy-on-AlN) | REJECTED | hull 0.811 > hull_max 0.3 |
+| AMDE-10141 | TiAlN2 | template (alloy-on-AlN) | REJECTED | hull 1.359 > hull_max 0.3 |
+| AMDE-10142 | MgAlO3 | template (alloy-on-Al2O3) | REJECTED | lindemann 0.258 > 0.25 |
+| AMDE-10143 | CaAlO3 | template (alloy-on-Al2O3) | REJECTED | hull 2.066 > hull_max 0.3 |
+| AMDE-10144 | AlZnO3 | template (alloy-on-Al2O3) | REJECTED | hull 1.763 > hull_max 0.3 |
+| AMDE-10145 | AlSiO3 | template (alloy-on-Al2O3) | REJECTED | lindemann 0.352 > 0.25 |
+| AMDE-10146 | TiAlO3 | template (alloy-on-Al2O3) | REJECTED | hull 2.771 > hull_max 0.3 |
+| AMDE-10147 | MgSiS4 | template (alloy-on-SiS2) | REJECTED | lindemann 0.373 > 0.25 |
+| AMDE-10148 | CaSiS4 | template (alloy-on-SiS2) | REJECTED | e_form +0.932 > eform_min -0.05 |
+| AMDE-10149 | ZnSiS4 | template (alloy-on-SiS2) | REJECTED | lindemann 0.355 > 0.25 |
+| AMDE-10150 | FeSiS4 | template (alloy-on-SiS2) | REJECTED | lindemann 0.274 > 0.25 |
+| AMDE-10151 | AlSiS4 | template (alloy-on-SiS2) | REJECTED | lindemann 0.566 > 0.25 |
+| AMDE-10152 | SiBS4 | template (alloy-on-SiS2) | REJECTED | lindemann 1.123 > 0.25 |
+| AMDE-10153 | Mg4O3 | template (vac-O-in-MgO) | PASSED L3 (evaluated) |  |
+| AMDE-10154 | Mg3O4 | template (vac-Mg-in-MgO) | REJECTED | hull 0.331 > hull_max 0.3 |
+| AMDE-10155 | Mg3AlO4 | template (dop-Al-on-Mg-in-MgO) | REJECTED | hull 0.336 > hull_max 0.3 |
+| AMDE-10156 | CaMg3O4 | template (dop-Ca-on-Mg-in-MgO) | REJECTED | hull 2.496 > hull_max 0.3 |
+| AMDE-10157 | Si4C3 | template (vac-C-in-SiC) | REJECTED | e_form +0.268 > eform_min -0.05 |
+| AMDE-10158 | Si3C4 | template (vac-Si-in-SiC) | REJECTED | e_form +0.721 > eform_min -0.05 |
+| AMDE-10159 | Si3C4N | template (dop-N-on-Si-in-SiC) | REJECTED | e_form +0.773 > eform_min -0.05 |
+| AMDE-10160 | Si3BC4 | template (dop-B-on-Si-in-SiC) | REJECTED | e_form -0.025 > eform_min -0.05 |
+| AMDE-10161 | AlSi3C4 | template (dop-Al-on-Si-in-SiC) | PASSED L3 (evaluated) |  |
+| AMDE-10162 | Al2N | template (vac-N-in-AlN) | REJECTED | hull 0.420 > hull_max 0.3 |
+| AMDE-10163 | AlN2 | template (vac-Al-in-AlN) | REJECTED | e_form +0.928 > eform_min -0.05 |
+| AMDE-10164 | AlN2O | template (dop-O-on-Al-in-AlN) | REJECTED | e_form +0.688 > eform_min -0.05 |
+| AMDE-10165 | Al12O17 | template (vac-O-in-Al2O3) | PASSED L3 (evaluated) |  |
+| AMDE-10166 | Al11O18 | template (vac-Al-in-Al2O3) | PASSED L3 (evaluated) |  |
+| AMDE-10167 | MgAl11O18 | template (dop-Mg-on-Al-in-Al2O3) | PASSED L3 (evaluated) |  |
+| AMDE-10168 | Al11SiO18 | template (dop-Si-on-Al-in-Al2O3) | REJECTED | hull 2.968 > hull_max 0.3 |
+| AMDE-10169 | Si2S3 | template (vac-S-in-SiS2) | REJECTED | hull 1.177 > hull_max 0.3 |
+| AMDE-10170 | SiS4 | template (vac-Si-in-SiS2) | REJECTED | hull 1.486 > hull_max 0.3 |
+| AMDE-10171 | SiS4O | template (dop-O-on-Si-in-SiS2) | REJECTED | lindemann 1.440 > 0.25 |

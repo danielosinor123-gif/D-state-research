@@ -42,22 +42,28 @@ def _mp_query_formula(formula: str, api_key: str | None):
 
 
 def _cod_query_formula(formula: str):
-    """COD (Crystallography Open Database) REST - keyless. Returns entry count."""
-    try:
-        import requests
-        r = requests.get("http://www.crystallography.net/cod/result",
-                         params={"formula": formula, "format": "json", "d": "1"},
-                         timeout=30)
-        _log("cod_formula_query", {"formula": formula, "status": r.status_code})
-        if r.status_code == 200:
-            try:
-                return len(r.json())
-            except Exception:
-                return 0 if "no results" in r.text.lower() else None
-        return None
-    except Exception as ex:
-        _log("cod_formula_query_error", {"formula": formula, "err": str(ex)[:200]})
-        return None
+    """COD (Crystallography Open Database) REST - keyless. Returns entry count.
+    Tries https then http (some networks block one of them); errors are logged,
+    never fatal - a dead COD simply contributes no evidence (absence != novelty)."""
+    import requests
+    last_err = None
+    for scheme in ("https", "http"):
+        url = f"{scheme}://www.crystallography.net/cod/result"
+        try:
+            r = requests.get(url, params={"formula": formula, "format": "json", "d": "1"},
+                             timeout=20)
+            _log("cod_formula_query", {"formula": formula, "url": url, "status": r.status_code})
+            if r.status_code == 200:
+                try:
+                    return len(r.json())
+                except Exception:
+                    return 0 if "no results" in r.text.lower() else None
+            return None
+        except Exception as ex:
+            last_err = f"{scheme}: {str(ex)[:120]}"
+            _log("cod_formula_query_error", {"formula": formula, "url": url, "err": str(ex)[:200]})
+    _log("cod_formula_query_unreachable", {"formula": formula, "err": last_err})
+    return None
 
 
 def _structure_match(struct_a, struct_b) -> bool:

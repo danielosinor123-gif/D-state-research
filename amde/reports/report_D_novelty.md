@@ -278,3 +278,243 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
 - AMDE-10091 MgSiC2: **category 1** - known material
     - formula in local known set (previous campaigns/benchmarks)
     - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10092 B4C3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10093 Fe2PS3N: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10094 Ca3P2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10095 ZnP2(CS)2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10096 Fe2C: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10097 P3C3N: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10098 Ca(PC)2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10099 Mg3CO: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10100 Na3FeN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10101 Ca(PS2)2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10102 Mg3BP2N: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10103 SiBPO2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10104 Mg2SO: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10105 Ti4CN4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10106 Al3NO3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10107 Fe4C3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10108 Si3P4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10109 Si2N2O: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10110 Ca2ZnN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10111 Na4C: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10112 TiZnCO: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10113 Zn3CO: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10114 Fe3N2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10115 Ca2C: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10116 Si2P2S: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10117 Fe4P2S: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10118 Si2SN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10119 TiSiS4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10120 PN: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10121 CaSiN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10122 Ti2CO2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10123 Ca3AlPN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10124 Ti3BPN4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10125 C2SN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10126 Na3P: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10127 MgBNO: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10128 Na4SiC2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10129 NaZn3CN: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10130 TiZn2P2O: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10131 Si3N4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10132 CaSiC2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10133 ZnSiC2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10134 FeSiC2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10135 AlSiC2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10136 SiBC2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10137 MgAlN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10138 CaAlN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10139 AlZnN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10140 AlSiN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10141 TiAlN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10142 MgAlO3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10143 CaAlO3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10144 AlZnO3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10145 AlSiO3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10146 TiAlO3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10147 MgSiS4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10148 CaSiS4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10149 ZnSiS4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10150 FeSiS4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10151 AlSiS4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10152 SiBS4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10153 Mg4O3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10154 Mg3O4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10155 Mg3AlO4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10156 CaMg3O4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10157 Si4C3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10158 Si3C4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10159 Si3C4N: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10160 Si3BC4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10161 AlSi3C4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10162 Al2N: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10163 AlN2: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10164 AlN2O: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10165 Al12O17: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10166 Al11O18: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10167 MgAl11O18: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10168 Al11SiO18: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10169 Si2S3: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10170 SiS4: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10171 SiS4O: **category 1** - known material
+    - formula in local known set (previous campaigns/benchmarks)
+    - no exact-formula entries in MP (or MP unreachable/no key)
