@@ -20,6 +20,9 @@ import subprocess
 import sys
 import time
 
+# pymatgen is not in the Kaggle base image
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pymatgen"], check=False)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORK = "/kaggle/working"
 os.makedirs(WORK, exist_ok=True)
