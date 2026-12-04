@@ -1,6 +1,6 @@
 # AMDE initial campaign report
 
-stats: {'evaluated': 24} | pareto candidates: 13 | elapsed 0s
+stats: {'evaluated': 25} | pareto candidates: 14 | elapsed 0s
 
 Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, n; minimize k_ext; maximize kappa. All property values are SURROGATE/EXTRAPOLATED unless noted; see provenance in amde.db / amde_campaign.json.
 
@@ -9,6 +9,7 @@ Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, 
 | AMDE-10110 | Ca2ZnN2 | pyxtal-sg1 | -0.00 | 6.07 | 45.1 | -0.0 | 0.50 | 0.0 | -0.293 | 0.293 |
 | AMDE-10139 | AlZnN2 | alloy-on-AlN | 1.14 | 4.53 | 23.0 | 1.7 | 0.50 | 0.0 | -0.457 | 0.261 |
 | AMDE-10086 | MgFeO2 | alloy-on-MgO | 0.24 | 2.41 | 14.3 | 0.4 | 0.50 | 0.0 | -1.270 | 0.082 |
+| AMDE-11054 | NaSi3CN3 | pyxtal-sg2 | 0.46 | 1.94 | 12.2 | 0.7 | 0.50 | 0.0 | -0.137 | 0.137 |
 | AMDE-0011 | AlN | wurtzite AB | 0.13 | 2.29 | 11.0 | 0.2 | 0.50 | 0.0 | -1.436 | 0.000 |
 | AMDE-10161 | AlSi3C4 | dop-Al-on-Si-in-SiC | 0.06 | 2.68 | 10.9 | 0.1 | 0.50 | 0.0 | -0.120 | 0.120 |
 | AMDE-0008 | SiC | zincblende AB | 0.07 | 2.68 | 9.8 | 0.1 | 0.50 | 0.0 | -0.212 | 0.212 |

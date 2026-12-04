@@ -1,6 +1,6 @@
 # Report C - Multifunctional Pareto front
 
-13 non-dominated of 24 evaluated. Objectives: gap_eV(dir=1); eps_static(dir=1); breakdown_MV_per_cm(dir=1); n_550nm(dir=1); k_ext_below_gap(dir=-1); kappa_W_mK(dir=1); mobility_cm2_Vs(dir=1)
+14 non-dominated of 25 evaluated. Objectives: gap_eV(dir=1); eps_static(dir=1); breakdown_MV_per_cm(dir=1); n_550nm(dir=1); k_ext_below_gap(dir=-1); kappa_W_mK(dir=1); mobility_cm2_Vs(dir=1)
 
 | id | formula | gap_eV | eps_static | breakdown_MV_per_cm | n_550nm | k_ext_below_gap | kappa_W_mK | mobility_cm2_Vs |
 |---|---|---|---|---|---|---|---|---||
@@ -17,3 +17,4 @@
 | AMDE-10167 | MgAl11O18 | 0.7888 | 8.53 | 1.183 | 1.769 | 0.5 | 2.66e-05 | n/a |
 | AMDE-10578 | Mg3FeN3 | 4.05 | 8.348 | 5.603 | 2.724 | 0 | 1.386e-05 | n/a |
 | AMDE-10800 | MgCSO2 | 0.7775 | 9.562 | 1.166 | 2.021 | 0.5 | 1.867e-05 | n/a |
+| AMDE-11054 | NaSi3CN3 | 0.4559 | 12.2 | 0.6838 | 1.94 | 0.5 | 2.051e-05 | n/a |
