@@ -1,6 +1,6 @@
 # AMDE initial campaign report
 
-stats: {'evaluated': 22} | pareto candidates: 12 | elapsed 0s
+stats: {'evaluated': 23} | pareto candidates: 13 | elapsed 0s
 
 Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, n; minimize k_ext; maximize kappa. All property values are SURROGATE/EXTRAPOLATED unless noted; see provenance in amde.db / amde_campaign.json.
 
@@ -12,6 +12,7 @@ Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, 
 | AMDE-0011 | AlN | wurtzite AB | 0.13 | 2.29 | 11.0 | 0.2 | 0.50 | 0.0 | -1.436 | 0.000 |
 | AMDE-10161 | AlSi3C4 | dop-Al-on-Si-in-SiC | 0.06 | 2.68 | 10.9 | 0.1 | 0.50 | 0.0 | -0.120 | 0.120 |
 | AMDE-0008 | SiC | zincblende AB | 0.07 | 2.68 | 9.8 | 0.1 | 0.50 | 0.0 | -0.212 | 0.212 |
+| AMDE-10800 | MgCSO2 | pyxtal-sg1 | 0.78 | 2.02 | 9.6 | 1.2 | 0.50 | 0.0 | -0.938 | 0.144 |
 | AMDE-0000 | MgO | rocksalt AB | 0.73 | 1.77 | 9.0 | 1.1 | 0.50 | 0.0 | -2.705 | 0.000 |
 | AMDE-10167 | MgAl11O18 | dop-Mg-on-Al-in-Al2O3 | 0.79 | 1.77 | 8.5 | 1.2 | 0.50 | 0.0 | -2.932 | 0.025 |
 | AMDE-10578 | Mg3FeN3 | pyxtal-sg2 | 4.05 | 2.72 | 8.3 | 5.6 | 0.00 | 0.0 | -0.065 | 0.065 |
