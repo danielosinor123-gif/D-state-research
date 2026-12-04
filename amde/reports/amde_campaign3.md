@@ -1,6 +1,6 @@
 # AMDE initial campaign report
 
-stats: {'evaluated': 23} | pareto candidates: 13 | elapsed 0s
+stats: {'evaluated': 24} | pareto candidates: 13 | elapsed 0s
 
 Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, n; minimize k_ext; maximize kappa. All property values are SURROGATE/EXTRAPOLATED unless noted; see provenance in amde.db / amde_campaign.json.
 
