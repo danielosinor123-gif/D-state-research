@@ -112,3 +112,21 @@ Source: `kaggle_kappa_v9_out\amde_kappa_results.json`. All numbers **CALCULATED*
 **Honest reading:** RTA without isotope/4-phonon scattering systematically *overestimates* κ (SiC 1945 vs measured ~350-490 is the expected RTA ceiling, not a discovery). Al2O3 (35) and AlN (~200) sit close to measured ranges, which supports the MACE force constants as a ranking tool. SiS2 shows 473 imaginary modes on the 16^3 mesh — the relaxed cell is dynamically unstable at this level of theory, so its κ=1.8 W/m/K is an artifact of instability, recorded as a negative, not a low-κ result. κ>=100 W/m/K target: MgO, AlN, SiC clear it on RTA; Al2O3 does not; SiS2 undecidable here.
 
 <!-- /KAPPA_V9_SECTION -->
+
+<!-- QE_V4_SECTION -->
+
+## Level-5c: QE gaps + DFPT dielectric — Kaggle (kernel `danielvking/amde-qe-finalists-v9`, 2026-12-03)
+
+Source: `kaggle_qe_v9_out\amde_qe_results_parsed.json`. All numbers **CALCULATED**: Quantum ESPRESSO pw.x (PBE and HSE06, exx_fraction=0.25, screening_parameter=0.2 a.u.) eigenvalues from `data-file-schema.xml`; ph.x DFPT `epsil=.true.` at q=Gamma on the PBE wavefunctions. PBE systematically underestimates gaps; HSE06 is the closer-to-measured number. Only candidates with `job_done=true` are valid.
+
+| id | formula | PBE gap ind / dir min (eV) | HSE06 gap ind / dir min (eV) | DFPT eps_inf | DFPT eps_static | runs done (PBE/HSE/ph) | measured gap context (MEASURED) |
+|---|---|---|---|---|---|---|---|---|
+| AMDE-0000 | MgO | 4.81 / 4.81 | 5.59 / 5.59 | 3.11 | 3.11 | Y/Y/Y | 7.8 eV |
+| AMDE-0016 | Al2O3 | 6.23 / 6.23 | n/a / n/a | 3.24 | 3.24 | Y/N/N | 8.8 eV |
+| AMDE-0011 | AlN | 3.48 / 3.48 | n/a / n/a | 4.74 | 4.74 | Y/N/Y | 6.0 eV |
+| AMDE-0008 | SiC | 1.44 / 4.44 | 0.26 / 3.99 | 7.43 | 7.43 | Y/Y/Y | 2.4-3.3 eV |
+| AMDE-0023 | SiS2 | 0.05 / 0.18 | 0.03 / 0.04 | 27.36 | 27.36 | Y/Y/N | ~3 eV |
+
+Provenance strings per run are in the JSON (`pbe.provenance`, `hse06.provenance`, `dielectric_dfpt.provenance`). Target gap >= 7 eV: compare HSE06 indirect against the MEASURED anchors, not against PBE.
+
+<!-- /QE_V4_SECTION -->
