@@ -8,7 +8,6 @@ Per finalist (Pareto front): which Level-5 calculations exist in the DB/kernel o
 | AMDE-0008 | SiC | pending | pending | pending | pending | pending |
 | AMDE-0011 | AlN | pending | pending | pending | pending | pending |
 | AMDE-0016 | Al2O3 | pending | pending | pending | pending | pending |
-| AMDE-0023 | SiS2 | pending | pending | pending | pending | pending |
 | AMDE-10086 | MgFeO2 | pending | pending | pending | pending | pending |
 | AMDE-10110 | Ca2ZnN2 | pending | pending | pending | pending | pending |
 | AMDE-10139 | AlZnN2 | pending | pending | pending | pending | pending |
@@ -16,3 +15,4 @@ Per finalist (Pareto front): which Level-5 calculations exist in the DB/kernel o
 | AMDE-10161 | AlSi3C4 | pending | pending | pending | pending | pending |
 | AMDE-10166 | Al11O18 | pending | pending | pending | pending | pending |
 | AMDE-10167 | MgAl11O18 | pending | pending | pending | pending | pending |
+| AMDE-10578 | Mg3FeN3 | pending | pending | pending | pending | pending |

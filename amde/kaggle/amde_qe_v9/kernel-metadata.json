@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/amde-qe-finalists-v9",
+  "title": "AMDE qe finalists v9",
+  "code_file": "amde_qe_finalists.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}
