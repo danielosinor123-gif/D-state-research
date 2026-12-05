@@ -1,5 +1,5 @@
 {
-  "source_kernel": "danielvking/amde-qe-finalists-v10",
+  "source_kernel": "danielvking/amde-qe-finalists-v10+v13-merged",
   "results": [
     {
       "id": "AMDE-0000",
@@ -150,6 +150,14 @@
         "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [6, 6, 2], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}, eigenvalues from data-file-schema.xml"
       },
       "hse06": {
+        "gap_indirect_eV": 6.8637,
+        "gap_direct_min_eV": 6.8637,
+        "vbm_eV": 22.4439,
+        "cbm_eV": 29.3076,
+        "fermi_eV": 22.4439,
+        "nk": 4,
+        "nbnd": 28,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
           2,
           2,
@@ -158,8 +166,8 @@
         "ecutwfc": 30.0,
         "run": {
           "rc": 0,
-          "secs": 26.0,
-          "job_done": false,
+          "secs": 2283.1,
+          "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0016/hse.out"
         },
@@ -196,7 +204,8 @@
           "version": null
         },
         "provenance": "CALCULATED: ph.x None, epsil=.true., q=Gamma, tr2_ph=1e-12, PBE wavefunctions from the pbe scf above, fildyn=matdyn"
-      }
+      },
+      "hse06_source_kernel": "danielvking/amde-qe-finalists-v13"
     },
     {
       "id": "AMDE-0011",

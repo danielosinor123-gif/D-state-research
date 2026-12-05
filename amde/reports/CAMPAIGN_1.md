@@ -115,24 +115,24 @@ Source: `kaggle_kappa_v9_out\amde_kappa_results.json`. All numbers **CALCULATED*
 
 <!-- QE_V4_SECTION -->
 
-## Level-5c: QE gaps + DFPT dielectric — Kaggle (kernel `danielvking/amde-qe-finalists-v10`, 2026-12-05)
+## Level-5c: QE gaps + DFPT dielectric — Kaggle (kernel `danielvking/amde-qe-finalists-v10+v13-merged`, 2026-12-05)
 
-Source: `kaggle_qe_v10_out\amde_qe_results.json`. All numbers **CALCULATED**: Quantum ESPRESSO pw.x (PBE and HSE06, exx_fraction=0.25, screening_parameter=0.2 a.u.) eigenvalues from `data-file-schema.xml`; ph.x DFPT `epsil=.true.` at q=Gamma on the PBE wavefunctions. PBE systematically underestimates gaps; HSE06 is the closer-to-measured number. Only candidates with `job_done=true` are valid.
+Source: `reports\amde_shortlist_qe_merged.json`. All numbers **CALCULATED**: Quantum ESPRESSO pw.x (PBE and HSE06, exx_fraction=0.25, screening_parameter=0.2 a.u.) eigenvalues from `data-file-schema.xml`; ph.x DFPT `epsil=.true.` at q=Gamma on the PBE wavefunctions. PBE systematically underestimates gaps; HSE06 is the closer-to-measured number. Only candidates with `job_done=true` are valid.
 
 | id | formula | PBE gap ind / dir min (eV) | HSE06 gap ind / dir min (eV) | DFPT eps_inf | DFPT eps_static | runs done (PBE/HSE/ph) | measured gap context (MEASURED) |
 |---|---|---|---|---|---|---|---|---|
 | AMDE-0000 | MgO | 4.81 / 4.81 | 5.63 / 5.63 | 3.11 | 3.11 | Y/Y/Y | 7.8 eV |
-| AMDE-0016 | Al2O3 | 6.23 / 6.23 | n/a / n/a | 3.24 | 3.24 | Y/N/N | 8.8 eV |
+| AMDE-0016 | Al2O3 | 6.23 / 6.23 | 6.86 / 6.86 | 3.24 | 3.24 | Y/Y/N | 8.8 eV |
 | AMDE-0011 | AlN | 3.48 / 3.48 | 3.07 / 3.07 | 4.74 | 4.74 | Y/Y/Y | 6.0 eV |
 | AMDE-0008 | SiC | 1.44 / 4.44 | 0.35 / 4.04 | 7.43 | 7.43 | Y/Y/Y | 2.4-3.3 eV |
 | AMDE-0023 | SiS2 | 0.05 / 0.18 | n/a / n/a | 27.36 | 27.36 | Y/N/Y | ~3 eV |
 
 Provenance strings per run are in the JSON (`pbe.provenance`, `hse06.provenance`, `dielectric_dfpt.provenance`). Target gap >= 7 eV: compare HSE06 indirect against the MEASURED anchors, not against PBE.
 
+> v11 (2026-12-05): HSE-only retry, all runs failed (dense-mesh timeouts; Al2O3 aborted on electron_maxstep in &SYSTEM). No new numbers.
 
-> v11 (danielvking/amde-qe-finalists-v11, 2026-12-05): HSE-only retry produced no valid gaps (meshes too dense -> 5400+2700 s timeouts; Al2O3 input aborted on an invalid &SYSTEM line). The table above (v10) remains the latest valid QE evidence. See `qe_runs` in `amde_shortlist_dft.json` for the v11 failure record.
+> v12 (2026-12-05): HSE06 reproduced MgO 5.63 eV, AlN 3.06 eV, SiC ind 0.26 / dir 3.99 eV (SiC indirect = 8-k-point mesh artifact). Al2O3 aborted in 36 s: scale_sym_ops 'incompatible FFT grid' on the hexagonal cell at ecut 30.
 
-
-> v12 (danielvking/amde-qe-finalists-v12, 2026-12-05): HSE06 reproduced MgO 5.63 eV, AlN 3.06 eV, SiC ind 0.26 / dir 1.00 eV (SiC indirect is an 8-k-point mesh artifact). Al2O3 HSE aborted in 36 s (no JOB DONE) - still missing; see `qe_runs` in `amde_shortlist_dft.json`.
+> v13 (2026-12-05): Al2O3 HSE06 with nosym=.true. -> **6.86 eV** (ind=dir, [2,2,1]/ecut30, job_done, 2283 s, nk=4; coarse mesh, HSE06 below the 8.8 eV measured anchor as expected). This is the missing CALCULATED gap for the widest-gap host.
 
 <!-- /QE_V4_SECTION -->
