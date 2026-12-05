@@ -3914,6 +3914,208 @@
           }
         }
       ]
+    },
+    "danielvking/amde-qe-finalists-v11": {
+      "source_kernel": "danielvking/amde-qe-finalists-v11",
+      "pulled": "2026-12-05",
+      "note": "v11 HSE-only retry: ALL HSE runs failed (MgO/AlN/SiC HSE timed out at 5400+2700 s on too-dense meshes; Al2O3 aborted in 1.7 s - electron_maxstep was placed in &SYSTEM, invalid namelist line in QE 7.6). No new numbers; v10 remains the latest with valid HSE gaps.",
+      "results": [
+        {
+          "id": "AMDE-0000",
+          "formula": "MgO",
+          "natoms_primitive": 2,
+          "formula_primitive": "MgO",
+          "pseudos": {
+            "Mg": "Mg.pbe-n-kjpaw_psl.0.3.0.UPF",
+            "O": "O.pbe-n-kjpaw_psl.0.1.UPF"
+          },
+          "nelec": 8.0,
+          "nbnd": 8,
+          "pbe": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "run": {
+              "job_done": false
+            }
+          },
+          "hse06": {
+            "kmesh": [
+              8,
+              8,
+              8
+            ],
+            "ecutwfc": 60.0,
+            "run": {
+              "rc": "timeout",
+              "secs": 2700.0,
+              "job_done": false,
+              "version": "7.6",
+              "out": "/kaggle/working/qe_AMDE-0000/hse.out"
+            },
+            "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=60 Ry, k-mesh [8, 8, 8], UPF pseudos {'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}"
+          },
+          "dielectric_dfpt": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "blocks": [],
+            "run": {
+              "job_done": false
+            }
+          }
+        },
+        {
+          "id": "AMDE-0016",
+          "formula": "Al2O3",
+          "natoms_primitive": 10,
+          "formula_primitive": "Al2O3",
+          "pseudos": {
+            "Al": "Al.pbe-n-kjpaw_psl.1.0.0.UPF",
+            "O": "O.pbe-n-kjpaw_psl.0.1.UPF"
+          },
+          "nelec": 48.0,
+          "nbnd": 28,
+          "pbe": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "run": {
+              "job_done": false
+            }
+          },
+          "hse06": {
+            "kmesh": [
+              2,
+              2,
+              1
+            ],
+            "ecutwfc": 30.0,
+            "run": {
+              "rc": 0,
+              "secs": 1.7,
+              "job_done": false,
+              "version": "7.6",
+              "out": "/kaggle/working/qe_AMDE-0016/hse.out"
+            },
+            "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 1], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}"
+          },
+          "dielectric_dfpt": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "blocks": [],
+            "run": {
+              "job_done": false
+            }
+          }
+        },
+        {
+          "id": "AMDE-0011",
+          "formula": "AlN",
+          "natoms_primitive": 4,
+          "formula_primitive": "AlN",
+          "pseudos": {
+            "Al": "Al.pbe-n-kjpaw_psl.1.0.0.UPF",
+            "N": "N.pbe-n-radius_5.UPF"
+          },
+          "nelec": 16.0,
+          "nbnd": 12,
+          "pbe": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "run": {
+              "job_done": false
+            }
+          },
+          "hse06": {
+            "kmesh": [
+              6,
+              6,
+              3
+            ],
+            "ecutwfc": 50.0,
+            "run": {
+              "rc": "timeout",
+              "secs": 2700.0,
+              "job_done": false,
+              "version": "7.6",
+              "out": "/kaggle/working/qe_AMDE-0011/hse.out"
+            },
+            "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=50 Ry, k-mesh [6, 6, 3], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}"
+          },
+          "dielectric_dfpt": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "blocks": [],
+            "run": {
+              "job_done": false
+            }
+          }
+        },
+        {
+          "id": "AMDE-0008",
+          "formula": "SiC",
+          "natoms_primitive": 2,
+          "formula_primitive": "SiC",
+          "pseudos": {
+            "C": "C.pbe-n-kjpaw_psl.1.0.0.UPF",
+            "Si": "Si.pbe-n-rrkjus_psl.1.0.0.UPF"
+          },
+          "nelec": 8.0,
+          "nbnd": 8,
+          "pbe": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "run": {
+              "job_done": false
+            }
+          },
+          "hse06": {
+            "kmesh": [
+              6,
+              6,
+              6
+            ],
+            "ecutwfc": 60.0,
+            "run": {
+              "rc": "timeout",
+              "secs": 2700.0,
+              "job_done": false,
+              "version": "7.6",
+              "out": "/kaggle/working/qe_AMDE-0008/hse.out"
+            },
+            "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=60 Ry, k-mesh [6, 6, 6], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'}"
+          },
+          "dielectric_dfpt": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "blocks": [],
+            "run": {
+              "job_done": false
+            }
+          }
+        },
+        {
+          "id": "AMDE-0023",
+          "formula": "SiS2",
+          "natoms_primitive": 6,
+          "formula_primitive": "SiS2",
+          "pseudos": {
+            "S": "s_pbe_v1.4.uspp.F.UPF",
+            "Si": "Si.pbe-n-rrkjus_psl.1.0.0.UPF"
+          },
+          "nelec": 72.0,
+          "nbnd": 40,
+          "pbe": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "run": {
+              "job_done": false
+            }
+          },
+          "hse06": {
+            "note": "skipped (do_hse=False)",
+            "run": {
+              "job_done": false
+            }
+          },
+          "dielectric_dfpt": {
+            "note": "skipped in v11; see v9/v10 blocks",
+            "blocks": [],
+            "run": {
+              "job_done": false
+            }
+          }
+        }
+      ]
     }
   }
 }

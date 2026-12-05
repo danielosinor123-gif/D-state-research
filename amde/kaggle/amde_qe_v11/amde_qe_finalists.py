@@ -304,8 +304,8 @@ def qe_input(s, pseudo_map, kmesh, hse, ecut, prefix, outdir, nbnd=None, hse_opt
               "    exx_fraction=0.25",
               "    screening_parameter=0.2",
               "    occupations='fixed'"]
-        if hse_opts.get("hse_maxstep"):
-            L.append("    electron_maxstep=%d" % hse_opts["hse_maxstep"])
+        # electron_maxstep belongs to &ELECTRONS in QE 7.x, NOT &system (v11 bug: Al2O3
+        # aborted in 1.7 s with 'bad line in namelist &system')
     else:
         L += ["    input_dft='pbe'",
               "    occupations='fixed'"]
@@ -314,8 +314,10 @@ def qe_input(s, pseudo_map, kmesh, hse, ecut, prefix, outdir, nbnd=None, hse_opt
         # bands -> no gap (v8 bug). Force extra empty bands.
         L.append("    nbnd=%d" % nbnd)
     L += ["/", "&ELECTRONS",
-          "    conv_thr=1.0d-8",
-          "    mixing_beta=%.2f" % (hse_opts.get("hse_beta", 0.2) if hse else 0.3),
+          "    conv_thr=1.0d-8"]
+    if hse and hse_opts.get("hse_maxstep"):
+        L.append("    electron_maxstep=%d" % hse_opts["hse_maxstep"])  # &ELECTRONS, not &system (v11 bug)
+    L += ["    mixing_beta=%.2f" % (hse_opts.get("hse_beta", 0.2) if hse else 0.3),
           "    diagonalization='%s'" % (hse_opts.get("hse_diag", "david") if hse else "david"),
           "/",
           "ATOMIC_SPECIES"]

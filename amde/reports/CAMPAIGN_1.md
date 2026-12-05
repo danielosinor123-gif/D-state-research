@@ -129,4 +129,7 @@ Source: `kaggle_qe_v10_out\amde_qe_results.json`. All numbers **CALCULATED**: Qu
 
 Provenance strings per run are in the JSON (`pbe.provenance`, `hse06.provenance`, `dielectric_dfpt.provenance`). Target gap >= 7 eV: compare HSE06 indirect against the MEASURED anchors, not against PBE.
 
+
+> v11 (danielvking/amde-qe-finalists-v11, 2026-12-05): HSE-only retry produced no valid gaps (meshes too dense -> 5400+2700 s timeouts; Al2O3 input aborted on an invalid &SYSTEM line). The table above (v10) remains the latest valid QE evidence. See `qe_runs` in `amde_shortlist_dft.json` for the v11 failure record.
+
 <!-- /QE_V4_SECTION -->
