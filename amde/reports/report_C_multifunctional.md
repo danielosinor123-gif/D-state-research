@@ -1,6 +1,6 @@
 # Report C - Multifunctional Pareto front
 
-14 non-dominated of 25 evaluated. Objectives: gap_eV(dir=1); eps_static(dir=1); breakdown_MV_per_cm(dir=1); n_550nm(dir=1); k_ext_below_gap(dir=-1); kappa_W_mK(dir=1); mobility_cm2_Vs(dir=1)
+14 non-dominated of 26 evaluated. Objectives: gap_eV(dir=1); eps_static(dir=1); breakdown_MV_per_cm(dir=1); n_550nm(dir=1); k_ext_below_gap(dir=-1); kappa_W_mK(dir=1); mobility_cm2_Vs(dir=1)
 
 | id | formula | gap_eV | eps_static | breakdown_MV_per_cm | n_550nm | k_ext_below_gap | kappa_W_mK | mobility_cm2_Vs |
 |---|---|---|---|---|---|---|---|---||
