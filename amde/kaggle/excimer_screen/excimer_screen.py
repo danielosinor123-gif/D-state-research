@@ -68,7 +68,7 @@ def scan(name, rg, x, is_control):
             mf.kernel()
             mc = mcscf.CASSCF(mf, 2, 2)
             mc.fcisolver.nroots = 2
-            mc.state_average_([1.0, 1.0])
+            mc.state_average_([0.5, 0.5])
             mc.verbose = 0
             try:
                 mc.kernel()
