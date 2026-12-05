@@ -1,5 +1,5 @@
 {
-  "source_kernel": "danielvking/amde-qe-finalists-v9",
+  "source_kernel": "danielvking/amde-qe-finalists-v10",
   "results": [
     {
       "id": "AMDE-0000",
@@ -11,15 +11,16 @@
         "O": "O.pbe-n-kjpaw_psl.0.1.UPF"
       },
       "nelec": 8.0,
-      "nbnd": 12,
+      "nbnd": 8,
       "pbe": {
-        "gap_indirect_eV": 4.8068,
-        "gap_direct_min_eV": 4.8068,
-        "vbm_eV": 5.7156,
+        "gap_indirect_eV": 4.8067,
+        "gap_direct_min_eV": 4.8067,
+        "vbm_eV": 5.7158,
         "cbm_eV": 10.5224,
-        "fermi_eV": 5.7156,
+        "fermi_eV": 5.7158,
         "nk": 29,
-        "nbnd": 12,
+        "nbnd": 8,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
           8,
           8,
@@ -28,42 +29,36 @@
         "ecutwfc": 60.0,
         "run": {
           "rc": 0,
-          "secs": 8.5,
+          "secs": 7.4,
           "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0000/pbe.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [8, 8, 8], UPF pseudos {'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}, eigenvalues from data-file-schema.xml | gaps parsed locally from pulled kernel XML, Hartree->eV",
-        "energy_unit_note": "converted from QE-XML Hartree x 27.211386"
+        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [8, 8, 8], UPF pseudos {'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}, eigenvalues from data-file-schema.xml"
       },
       "hse06": {
-        "gap_indirect_eV": 5.5863,
-        "gap_direct_min_eV": 5.5863,
-        "vbm_eV": 19.2636,
-        "cbm_eV": 24.85,
-        "fermi_eV": 19.2636,
-        "nk": 8,
-        "nbnd": 12,
+        "gap_indirect_eV": 5.6324,
+        "gap_direct_min_eV": 5.6324,
+        "vbm_eV": 19.2233,
+        "cbm_eV": 24.8557,
+        "fermi_eV": 19.2233,
+        "nk": 16,
+        "nbnd": 8,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
-          4,
-          4,
-          4
+          6,
+          6,
+          6
         ],
-        "nq": [
-          2,
-          2,
-          2
-        ],
-        "ecutwfc": 40.0,
+        "ecutwfc": 50.0,
         "run": {
           "rc": 0,
-          "secs": 501.0,
+          "secs": 1676.4,
           "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0000/hse.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u., nq=[2, 2, 2]), ecutwfc=40 Ry, k-mesh [4, 4, 4], UPF pseudos {'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'} | gaps parsed locally from pulled kernel XML, Hartree->eV",
-        "energy_unit_note": "converted from QE-XML Hartree x 27.211386"
+        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=50 Ry, k-mesh [6, 6, 6], UPF pseudos {'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}"
       },
       "dielectric_dfpt": {
         "blocks": [
@@ -71,19 +66,19 @@
             "label": "Dielectric constant in cartesian axis",
             "matrix": [
               [
-                3.111476874,
-                -0.0,
+                3.111603332,
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                3.111603332,
                 -0.0
               ],
               [
                 -0.0,
-                3.111476874,
-                -0.0
-              ],
-              [
                 -0.0,
-                -0.0,
-                3.111476874
+                3.111603332
               ]
             ],
             "source": "ph.out"
@@ -92,19 +87,19 @@
             "label": "Dielectric constant in cartesian axis",
             "matrix": [
               [
-                3.111476874,
-                -0.0,
+                3.111603332,
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                3.111603332,
                 -0.0
               ],
               [
                 -0.0,
-                3.111476874,
-                -0.0
-              ],
-              [
                 -0.0,
-                -0.0,
-                3.111476874
+                3.111603332
               ]
             ],
             "source": "ph.out"
@@ -112,7 +107,7 @@
         ],
         "run": {
           "rc": 0,
-          "secs": 57.5,
+          "secs": 56.4,
           "job_done": true,
           "version": null
         },
@@ -129,15 +124,16 @@
         "O": "O.pbe-n-kjpaw_psl.0.1.UPF"
       },
       "nelec": 48.0,
-      "nbnd": 32,
+      "nbnd": 28,
       "pbe": {
-        "gap_indirect_eV": 6.2313,
-        "gap_direct_min_eV": 6.2313,
-        "vbm_eV": 7.7307,
+        "gap_indirect_eV": 6.2312,
+        "gap_direct_min_eV": 6.2312,
+        "vbm_eV": 7.7308,
         "cbm_eV": 13.962,
-        "fermi_eV": 7.7307,
+        "fermi_eV": 7.7308,
         "nk": 22,
-        "nbnd": 32,
+        "nbnd": 28,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
           6,
           6,
@@ -146,34 +142,28 @@
         "ecutwfc": 60.0,
         "run": {
           "rc": 0,
-          "secs": 86.2,
+          "secs": 72.9,
           "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0016/pbe.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [6, 6, 2], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}, eigenvalues from data-file-schema.xml | gaps parsed locally from pulled kernel XML, Hartree->eV",
-        "energy_unit_note": "converted from QE-XML Hartree x 27.211386"
+        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [6, 6, 2], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}, eigenvalues from data-file-schema.xml"
       },
       "hse06": {
         "kmesh": [
-          3,
-          3,
-          2
-        ],
-        "nq": [
           2,
           2,
           1
         ],
-        "ecutwfc": 40.0,
+        "ecutwfc": 30.0,
         "run": {
-          "rc": "timeout",
-          "secs": 7200.0,
+          "rc": 0,
+          "secs": 26.0,
           "job_done": false,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0016/hse.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u., nq=[2, 2, 1]), ecutwfc=40 Ry, k-mesh [3, 3, 2], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}"
+        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 1], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF'}"
       },
       "dielectric_dfpt": {
         "blocks": [
@@ -181,19 +171,19 @@
             "label": "Dielectric constant in cartesian axis",
             "matrix": [
               [
-                3.249127828,
+                3.249183465,
                 0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.249183465,
                 -0.0
               ],
               [
                 0.0,
-                3.249127828,
-                -0.0
-              ],
-              [
                 -0.0,
-                -0.0,
-                3.233120656
+                3.233176153
               ]
             ],
             "source": "ph.out"
@@ -201,7 +191,7 @@
         ],
         "run": {
           "rc": "timeout",
-          "secs": 1800.0,
+          "secs": 3600.0,
           "job_done": false,
           "version": null
         },
@@ -218,15 +208,16 @@
         "N": "N.pbe-n-radius_5.UPF"
       },
       "nelec": 16.0,
-      "nbnd": 16,
+      "nbnd": 12,
       "pbe": {
-        "gap_indirect_eV": 3.4766,
-        "gap_direct_min_eV": 3.4766,
-        "vbm_eV": 5.9843,
-        "cbm_eV": 9.4609,
-        "fermi_eV": 5.9843,
+        "gap_indirect_eV": 3.4764,
+        "gap_direct_min_eV": 3.4764,
+        "vbm_eV": 5.9846,
+        "cbm_eV": 9.4611,
+        "fermi_eV": 5.9846,
         "nk": 30,
-        "nbnd": 16,
+        "nbnd": 12,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
           8,
           8,
@@ -235,34 +226,36 @@
         "ecutwfc": 60.0,
         "run": {
           "rc": 0,
-          "secs": 21.8,
+          "secs": 21.9,
           "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0011/pbe.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [8, 8, 4], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}, eigenvalues from data-file-schema.xml | gaps parsed locally from pulled kernel XML, Hartree->eV",
-        "energy_unit_note": "converted from QE-XML Hartree x 27.211386"
+        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [8, 8, 4], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}, eigenvalues from data-file-schema.xml"
       },
       "hse06": {
+        "gap_indirect_eV": 3.0717,
+        "gap_direct_min_eV": 3.0717,
+        "vbm_eV": 18.5924,
+        "cbm_eV": 21.664,
+        "fermi_eV": 18.5924,
+        "nk": 8,
+        "nbnd": 12,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
           4,
           4,
-          3
-        ],
-        "nq": [
-          2,
-          2,
           2
         ],
         "ecutwfc": 40.0,
         "run": {
-          "rc": "timeout",
-          "secs": 7200.0,
-          "job_done": false,
+          "rc": 0,
+          "secs": 3261.5,
+          "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0011/hse.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u., nq=[2, 2, 2]), ecutwfc=40 Ry, k-mesh [4, 4, 3], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}"
+        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=40 Ry, k-mesh [4, 4, 2], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}"
       },
       "dielectric_dfpt": {
         "blocks": [
@@ -270,19 +263,19 @@
             "label": "Dielectric constant in cartesian axis",
             "matrix": [
               [
-                4.675867009,
+                4.676420524,
                 -0.0,
-                0.0
+                -0.0
               ],
               [
-                0.0,
-                4.675867009,
+                -0.0,
+                4.676420524,
                 -0.0
               ],
               [
                 0.0,
                 -0.0,
-                4.879682133
+                4.880276722
               ]
             ],
             "source": "ph.out"
@@ -291,19 +284,19 @@
             "label": "Dielectric constant in cartesian axis",
             "matrix": [
               [
-                4.675867009,
+                4.676420524,
                 -0.0,
-                0.0
+                -0.0
               ],
               [
-                0.0,
-                4.675867009,
+                -0.0,
+                4.676420524,
                 -0.0
               ],
               [
                 0.0,
                 -0.0,
-                4.879682133
+                4.880276722
               ]
             ],
             "source": "ph.out"
@@ -311,7 +304,7 @@
         ],
         "run": {
           "rc": 0,
-          "secs": 407.4,
+          "secs": 416.9,
           "job_done": true,
           "version": null
         },
@@ -328,7 +321,7 @@
         "Si": "Si.pbe-n-rrkjus_psl.1.0.0.UPF"
       },
       "nelec": 8.0,
-      "nbnd": 12,
+      "nbnd": 8,
       "pbe": {
         "gap_indirect_eV": 1.4377,
         "gap_direct_min_eV": 4.4388,
@@ -336,7 +329,8 @@
         "cbm_eV": 9.7408,
         "fermi_eV": 8.3031,
         "nk": 29,
-        "nbnd": 12,
+        "nbnd": 8,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
           8,
           8,
@@ -345,42 +339,36 @@
         "ecutwfc": 60.0,
         "run": {
           "rc": 0,
-          "secs": 9.0,
+          "secs": 9.6,
           "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0008/pbe.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [8, 8, 8], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'}, eigenvalues from data-file-schema.xml | gaps parsed locally from pulled kernel XML, Hartree->eV",
-        "energy_unit_note": "converted from QE-XML Hartree x 27.211386"
+        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [8, 8, 8], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'}, eigenvalues from data-file-schema.xml"
       },
       "hse06": {
-        "gap_indirect_eV": 0.2607,
-        "gap_direct_min_eV": 3.9923,
-        "vbm_eV": 21.048,
-        "cbm_eV": 21.3087,
-        "fermi_eV": 21.048,
-        "nk": 8,
-        "nbnd": 12,
+        "gap_indirect_eV": 0.3457,
+        "gap_direct_min_eV": 4.0407,
+        "vbm_eV": 20.9751,
+        "cbm_eV": 21.3209,
+        "fermi_eV": 20.9751,
+        "nk": 16,
+        "nbnd": 8,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
-          4,
-          4,
-          4
+          6,
+          6,
+          6
         ],
-        "nq": [
-          2,
-          2,
-          2
-        ],
-        "ecutwfc": 40.0,
+        "ecutwfc": 50.0,
         "run": {
           "rc": 0,
-          "secs": 1451.0,
+          "secs": 5632.2,
           "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0008/hse.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u., nq=[2, 2, 2]), ecutwfc=40 Ry, k-mesh [4, 4, 4], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'} | gaps parsed locally from pulled kernel XML, Hartree->eV",
-        "energy_unit_note": "converted from QE-XML Hartree x 27.211386"
+        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=50 Ry, k-mesh [6, 6, 6], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'}"
       },
       "dielectric_dfpt": {
         "blocks": [
@@ -388,19 +376,19 @@
             "label": "Dielectric constant in cartesian axis",
             "matrix": [
               [
-                7.425349194,
+                7.425392988,
                 0.0,
-                0.0
-              ],
-              [
-                0.0,
-                7.425349194,
                 -0.0
               ],
               [
-                0.0,
                 -0.0,
-                7.425349194
+                7.425392988,
+                -0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                7.425392988
               ]
             ],
             "source": "ph.out"
@@ -409,19 +397,19 @@
             "label": "Dielectric constant in cartesian axis",
             "matrix": [
               [
-                7.425349194,
+                7.425392988,
                 0.0,
-                0.0
-              ],
-              [
-                0.0,
-                7.425349194,
                 -0.0
               ],
               [
-                0.0,
                 -0.0,
-                7.425349194
+                7.425392988,
+                -0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                7.425392988
               ]
             ],
             "source": "ph.out"
@@ -429,7 +417,7 @@
         ],
         "run": {
           "rc": 0,
-          "secs": 57.6,
+          "secs": 73.2,
           "job_done": true,
           "version": null
         },
@@ -446,15 +434,16 @@
         "Si": "Si.pbe-n-rrkjus_psl.1.0.0.UPF"
       },
       "nelec": 72.0,
-      "nbnd": 44,
+      "nbnd": 40,
       "pbe": {
-        "gap_indirect_eV": 0.0463,
-        "gap_direct_min_eV": 0.1796,
-        "vbm_eV": 16.735,
-        "cbm_eV": 16.7813,
-        "fermi_eV": 16.735,
+        "gap_indirect_eV": 0.0452,
+        "gap_direct_min_eV": 0.1799,
+        "vbm_eV": 16.7356,
+        "cbm_eV": 16.7808,
+        "fermi_eV": 16.7356,
         "nk": 50,
-        "nbnd": 44,
+        "nbnd": 40,
+        "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
         "kmesh": [
           6,
           6,
@@ -463,42 +452,28 @@
         "ecutwfc": 60.0,
         "run": {
           "rc": 0,
-          "secs": 99.5,
+          "secs": 88.3,
           "job_done": true,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0023/pbe.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [6, 6, 8], UPF pseudos {'S': 's_pbe_v1.4.uspp.F.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'}, eigenvalues from data-file-schema.xml",
-        "energy_unit_note": "kernel value converted Hartree->eV x 27.211386"
+        "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=60 Ry, k-mesh [6, 6, 8], UPF pseudos {'S': 's_pbe_v1.4.uspp.F.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'}, eigenvalues from data-file-schema.xml"
       },
       "hse06": {
-        "gap_indirect_eV": 0.0327,
-        "gap_direct_min_eV": 0.0354,
-        "vbm_eV": 16.4112,
-        "cbm_eV": 16.4438,
-        "fermi_eV": 16.4112,
-        "nk": 18,
-        "nbnd": 44,
         "kmesh": [
           4,
           4,
           4
         ],
-        "nq": [
-          2,
-          2,
-          2
-        ],
         "ecutwfc": 40.0,
         "run": {
-          "rc": 0,
-          "secs": 162.2,
-          "job_done": true,
+          "rc": "timeout",
+          "secs": 7200.1,
+          "job_done": false,
           "version": "7.6",
           "out": "/kaggle/working/qe_AMDE-0023/hse.out"
         },
-        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u., nq=[2, 2, 2]), ecutwfc=40 Ry, k-mesh [4, 4, 4], UPF pseudos {'S': 's_pbe_v1.4.uspp.F.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'}",
-        "energy_unit_note": "kernel value converted Hartree->eV x 27.211386"
+        "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=40 Ry, k-mesh [4, 4, 4], UPF pseudos {'S': 's_pbe_v1.4.uspp.F.UPF', 'Si': 'Si.pbe-n-rrkjus_psl.1.0.0.UPF'}"
       },
       "dielectric_dfpt": {
         "blocks": [
@@ -506,28 +481,49 @@
             "label": "Dielectric constant in cartesian axis",
             "matrix": [
               [
-                32.48806371,
+                32.486935081,
                 0.0,
                 0.0
               ],
               [
                 0.0,
-                32.48806371,
+                32.486935081,
                 0.0
               ],
               [
                 0.0,
                 0.0,
-                17.099862233
+                17.099676473
+              ]
+            ],
+            "source": "ph.out"
+          },
+          {
+            "label": "Dielectric constant in cartesian axis",
+            "matrix": [
+              [
+                32.486935081,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                32.486935081,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                17.099676473
               ]
             ],
             "source": "ph.out"
           }
         ],
         "run": {
-          "rc": "timeout",
-          "secs": 1800.0,
-          "job_done": false,
+          "rc": 0,
+          "secs": 1980.4,
+          "job_done": true,
           "version": null
         },
         "provenance": "CALCULATED: ph.x None, epsil=.true., q=Gamma, tr2_ph=1e-12, PBE wavefunctions from the pbe scf above, fildyn=matdyn"
