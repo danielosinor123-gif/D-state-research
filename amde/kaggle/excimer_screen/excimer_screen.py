@@ -1,20 +1,22 @@
-"""Excimer-style laser-active bonding screen.
+"""Excimer-style laser-active bonding screen v2 — CASSCF(2,2) edition.
 
 Premise: excimer lasers (ArF 193 nm, KrF 248 nm, F2 157 nm — the lithography
 light sources) are bound EXCITED states of otherwise (nearly) unbound
-ground-state dimers. This screen scans rare-gas-halide and RG-oxide diatomics
-for (a) ground-state binding, (b) excited-state binding, (c) an approximate
-emission wavelength, as the seed of a 'new bonding for lasers' search.
+ground-state dimers. RG-X excimers are ionic/covalent two-configuration
+systems, so TDA/TDDFT was inadequate (v1 failed its own controls); the correct
+cheap theory is CASSCF(2,2)/def2-svp (+ NEVPT2 spot checks later).
 
-Method: UHF/UKS (open-shell RG-X doublets) + TDA (Tamm-Dancoff) excited states,
-PBE0 functional, 6-31G* (covers H..Kr) with def2-svp fallback beyond Kr (Z>36).
-R scan 1.8..5.0 A + asymptotic point at 8 A. Hartree->eV 27.2114; nm = 1239.84/E.
+For each candidate, ground state = lower root, excimer candidate = upper root,
+at each R in 1.8..5.2 A + 8 A asymptote. Reports:
+  - ground-state D_e (from the CAS energy curve)
+  - excited-state D_e (upper root)
+  - vertical/vertical emission estimates: E(state1) - E(state0) at R* of state 1
+Controls (must come out as weak/unbound ground + strongly bound excited):
+  Ar2, Kr2, Xe2, ArF, KrF, XeF.
+Candidates beyond: ArCl, KrCl, XeCl, ArBr, KrBr, XeBr.
 
-SCREENING QUALITY ONLY. Excited states of rare-gas halides are heavily
-spin-orbit and charge-transfer affected; absolute numbers WILL be off; the
-value is relative ranking + identification of unbound/bound motifs. KrF*/ArF*
-are included as in-run controls (must come out as strongly bound excited states
-with ~4-6 eV transitions).
+SCREENING QUALITY. No spin-orbit. def2-svp. Numbers will not match experiment
+exactly; the question is RANKING + qualitative excitability, controls decide.
 """
 import json
 import subprocess
@@ -26,97 +28,81 @@ t0 = time.time()
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pyscf", "rdkit"], check=True)
 
 import numpy as np
-from pyscf import gto, scf, tdscf
+from pyscf import gto, scf, mcscf
 
-EV_PER_HA = 27.211386
+EV = 27.211386
+OUT = "/kaggle/working/excimer_screen_v2.json"
+OUT_E = []  # appended per candidate (module-level for checkpointing)
+# name, rg, x, control?
 CANDIDATES = [
-    ("ArF", True), ("KrF", True), ("XeF", True),   # controls: known excimers
-    ("ArCl", False), ("KrCl", False), ("XeCl", False),
-    ("ArBr", False), ("KrBr", False), ("XeBr", False),
-    ("ArO", False), ("KrO", False), ("XeO", False),
+    ("Ar2", "Ar", "Ar", True), ("Kr2", "Kr", "Kr", True), ("Xe2", "Xe", "Xe", True),
+    ("ArF", "Ar", "F", True), ("KrF", "Kr", "F", True), ("XeF", "Xe", "F", True),
+    ("ArCl", "Ar", "Cl", False), ("KrCl", "Kr", "Cl", False), ("XeCl", "Xe", "Cl", False),
+    ("ArBr", "Ar", "Br", False), ("KrBr", "Kr", "Br", False), ("XeBr", "Xe", "Br", False),
 ]
-OUT = "/kaggle/working/excimer_screen_results.json"
-results = {"method": "UKS(PBE0)/basis, TDA excitations; basis: 6-31G(d) <=Kr, def2-svp >Kr",
-           "note": "screening only; spin-orbit not included; compare controls ArF/KrF/XeF vs literature",
-           "candidates": []}
+OUT_E = []
 
 
 def dump():
     with open(OUT, "w") as f:
-        json.dump(results, f, indent=2)
+        json.dump({"method": "SA-CASSCF(2,2)/def2-svp, 2 roots, UKS reference",
+                   "note": "screening only; spin-orbit not included",
+                   "results": OUT_E}, f, indent=2)
     print(f"[checkpoint t={time.time()-t0:.0f}s]", flush=True)
 
 
-_BASIS_ELEMS = {"Ar": "6-31g(d)", "Kr": "6-31g(d)", "Xe": "def2-svp",
-                "F": "6-31g(d)", "Cl": "6-31g(d)", "Br": "def2-svp", "O": "6-31g(d)"}
-
-def basis_for(sym):
-    return _BASIS_ELEMS[sym]
-
-
-def scan(name, is_control):
-    rg, x = name[:2], name[2:]   # all candidates: 2-letter RG + 1-2 letter halogen/oxygen
-    print(f"=== {name} (RG={rg}, X={x}) control={is_control} ===", flush=True)
+def scan(name, rg, x, is_control):
+    homonuclear = (rg == x)
     rec = {"name": name, "control": is_control, "points": [], "error": None}
-    b1, b2 = basis_for(rg), basis_for(x)
-    # pyscf wants a single basis spec; use dict form
-    basis = {rg: b1, x: b2}
+    print(f"=== {name} control={is_control} ===", flush=True)
     try:
-        for r in [1.8, 2.0, 2.2, 2.4, 2.6, 2.8, 3.0, 3.3, 3.6, 4.0, 4.5, 5.2, 8.0]:
-            mol = gto.M(atom=f"{rg} 0 0 0; {x} 0 0 {r}", basis=basis, verbose=0,
-                        max_memory=2000, charge=0, spin=1)
-            mf = scf.UKS(mol)
-            mf.xc = "pbe0"
-            mf.max_cycle = 150
+        for r in [1.8, 2.1, 2.4, 2.8, 3.2, 3.6, 4.1, 5.0, 8.0]:
+            mol = gto.M(atom=f"{rg} 0 0 0; {x} 0 0 {r}", basis="def2-svp",
+                        verbose=0, max_memory=2000, charge=0,
+                        spin=(0 if homonuclear else 1))
+            # guess with UHF for open shell, RHF for closed shell
+            if mol.spin == 0:
+                mf = scf.RHF(mol)
+            else:
+                mf = scf.UHF(mol)
             mf.kernel()
-            entry = {"R_A": r, "scf_converged": bool(mf.converged),
-                     "E_scf_Ha": round(float(mf.e_tot), 6)}
+            mc = mcscf.CASSCF(mf, 2, 2)
+            mc.fcisolver.nroots = 2
+            mc.state_average_([1.0, 1.0])
+            mc.verbose = 0
             try:
-                td = tdscf.TDA(mf)
-                td.nstates = 4
-                td.kernel()
-                entry["excitation_eV"] = [round(float(e * 27.2114), 3) for e in td.e]
+                mc.kernel()
+                e = [float(v) for v in mc.e_states]
+                entry = {"R_A": r, "scf_ok": bool(mf.converged), "cas_ok": True,
+                         "E_state0_Ha": round(e[0], 6), "E_state1_Ha": round(e[1], 6),
+                         "deltaE_eV": round((e[1] - e[0]) * EV, 3)}
             except Exception as e:
-                entry["excitation_error"] = f"{type(e).__name__}: {e}"
+                entry = {"R_A": r, "scf_ok": bool(mf.converged), "cas_ok": False,
+                         "cas_error": f"{type(e).__name__}: {e}"}
             rec["points"].append(entry)
-            print(f"  R={r}: E={entry['E_scf_Ha']:.4f} exc={entry.get('excitation_eV')}", flush=True)
+            print(f"  R={r}: {entry}", flush=True)
     except Exception as e:
         rec["error"] = f"{type(e).__name__}: {e}"
         print("FATAL", rec["error"], flush=True)
-    # analyze: ground-state binding, lowest excited-state binding + emission estimate
-    try:
-        pts = [p for p in rec["points"] if "E_scf_Ha" in p]
-        rs = [p["R_A"] for p in pts]
-        es = [p["E_scf_Ha"] for p in pts]
-        i = int(np.argmin(es))
-        rec["ground"] = {"R_min_A": rs[i],
-                         "D_e_eV": round((es[-1] - es[i]) * EV_PER_HA, 3),
-                         "bound_at_scan": bool(es[-1] > es[i]),
-                         "note": "binding vs 8 A asymptote"}
-        # excited-state curve: E*(R) = E_scf(R) + E_exc(R)/27.2114
-        ok = []
-        for p, e in zip(pts, es):
-            x = p.get("excitation_eV")
-            if x:
-                ok.append((p["R_A"], e + x[0] / EV_PER_HA, x[0]))
-        if ok:
-            j = int(np.argmin([o[1] for o in ok]))
-            ex_asym = ok[-1][1]
-            rec["excited_state"] = {
-                "n_states_available": len(ok),
-                "R_min_A": ok[j][0],
-                "D_e_eV": round((ex_asym - ok[j][1]) * EV_PER_HA, 3),
-                "excitation_at_Rmin_eV": round(ok[j][2], 3),
-                "bound_at_scan": bool(ex_asym > ok[j][1]),
-            }
-    except Exception as e:
-        rec["analysis_error"] = f"{type(e).__name__}: {e}"
 
-    results["candidates"].append(rec)
+    pts = [p for p in rec["points"] if "E_state0_Ha" in p]
+    if len(pts) >= 4:
+        rs = [p["R_A"] for p in pts]
+        g = [p["E_state0_Ha"] for p in pts]
+        u = [p["E_state1_Ha"] for p in pts]
+        i = int(np.argmin(g))
+        j = int(np.argmin(u))
+        rec["ground"] = {"R_min_A": rs[i], "D_e_eV": round((g[-1] - g[i]) * EV, 3),
+                         "bound": bool(g[-1] > g[i] + 1e-4)}
+        rec["excited_state"] = {"R_min_A": rs[j],
+                                "D_e_eV": round((u[-1] - u[j]) * EV, 3),
+                                "E_at_Rmin_eV": round((u[j] - g[j]) * EV, 3),
+                                "bound": bool(u[-1] > u[j] + 1e-4)}
+    OUT_E.append(rec)
     dump()
 
 
-for name, is_control in CANDIDATES:
-    scan(name, is_control)
+for name, rg, x, is_control in CANDIDATES:
+    scan(name, rg, x, is_control)
 
 print("ALL DONE", flush=True)
