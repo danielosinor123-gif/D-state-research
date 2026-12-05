@@ -28,9 +28,11 @@ def _mp_query_formula(formula: str, api_key: str | None):
         return None
     try:
         import requests
+        # current MP API: /materials/core/summary is gone (404); GET /materials/core/?formula= works
+        # and rejects a 'fields' param, so use defaults (material_id, formula_pretty, ...)
         r = requests.get(
-            "https://api.materialsproject.org/materials/core/summary",
-            params={"formula": formula, "fields": "material_id,formula_pretty,structure"},
+            "https://api.materialsproject.org/materials/core/",
+            params={"formula": formula},
             headers={"X-API-KEY": api_key}, timeout=30)
         _log("mp_formula_query", {"formula": formula, "status": r.status_code})
         if r.status_code == 200:
@@ -86,6 +88,25 @@ def _structure_match(struct_a, struct_b) -> bool:
         return False
 
 
+def _mp_key(mp_api_key: str | None = None) -> str | None:
+    """MP API key resolution: explicit arg -> env var -> Windows USER-level env var
+    (HKCU\\Environment\\MP_API_KEY, set by the user outside the repo; never stored in git)."""
+    if mp_api_key:
+        return mp_api_key
+    k = os.environ.get("MP_API_KEY")
+    if k:
+        return k
+    try:
+        import winreg
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Environment") as h:
+            v, _ = winreg.QueryValueEx(h, "MP_API_KEY")
+            if v:
+                return v
+    except Exception:
+        pass
+    return None
+
+
 def classify(structure, formula: str, known_formulas: set | None = None,
              mp_api_key: str | None = None, hull_eV: float | None = None,
              has_props: bool = False) -> dict:
@@ -94,21 +115,21 @@ def classify(structure, formula: str, known_formulas: set | None = None,
     evidence = []
     cat = 3
     confidence = "low"
+    key = _mp_key(mp_api_key)
     # local known set (campaigns + benchmarks)
     if formula in known_formulas:
         cat = 1
         evidence.append("formula in curated local known set (cited anchors / benchmark materials / "
                         "campaign-1 shortlist - amde/known_formulas.json)")
     # MP exact-formula search
-    mp_entries = _mp_query_formula(formula, mp_api_key or os.environ.get("MP_API_KEY"))
+    mp_entries = _mp_query_formula(formula, key)
     if mp_entries:
         cat = min(cat, 2)
         evidence.append(f"Materials Project has {len(mp_entries)} entries with this formula")
         # structure-level check against up to 5 MP structures
-        if mp_api_key or os.environ.get("MP_API_KEY"):
+        if key:
             try:
                 import requests
-                key = mp_api_key or os.environ["MP_API_KEY"]
                 for e in mp_entries[:5]:
                     mid = e.get("material_id")
                     r = requests.get(f"https://api.materialsproject.org/materials/core/structure/{mid}",
