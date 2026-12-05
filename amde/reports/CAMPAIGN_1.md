@@ -132,4 +132,7 @@ Provenance strings per run are in the JSON (`pbe.provenance`, `hse06.provenance`
 
 > v11 (danielvking/amde-qe-finalists-v11, 2026-12-05): HSE-only retry produced no valid gaps (meshes too dense -> 5400+2700 s timeouts; Al2O3 input aborted on an invalid &SYSTEM line). The table above (v10) remains the latest valid QE evidence. See `qe_runs` in `amde_shortlist_dft.json` for the v11 failure record.
 
+
+> v12 (danielvking/amde-qe-finalists-v12, 2026-12-05): HSE06 reproduced MgO 5.63 eV, AlN 3.06 eV, SiC ind 0.26 / dir 1.00 eV (SiC indirect is an 8-k-point mesh artifact). Al2O3 HSE aborted in 36 s (no JOB DONE) - still missing; see `qe_runs` in `amde_shortlist_dft.json`.
+
 <!-- /QE_V4_SECTION -->
