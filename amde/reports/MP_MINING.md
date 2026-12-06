@@ -96,6 +96,11 @@ tension applies to them too; they are Pareto/certification assets, not all-six w
 
 **LiF is the first CALCULATED (HSE06, QE 7.6, JOB DONE) >= 7 eV gap in AMDE** — 7.13 eV indirect = direct, [4,4,4] k-mesh, ecutwfc 40 Ry, nbnd 12, 2760 s on 4 Kaggle CPU cores; PBE cross-check 8.71 eV [6,6,6]/ecut50. Provenance: CALCULATED, `reports/mp_qe_v14.json`. Novelty: **category 2** (MP mp-aaaaabru; measured LiF gap ~14 eV in literature) — known to science, new to this mission's anchor set; NOT a category-4 novel compound. Its DFPT eps_inf ~ 2.04 (and static ~9 lit.) sits far below eps>=20, confirming the Report F gap^eps tension. The other four PBE-certified fluorides (8.37-8.64 eV PBE) still need HSE (v15/v16, cheaper settings).
 
+
+### v15a/v15b update (2026-12-06)
+
+PBE (CALCULATED, pw.x) gaps confirmed >= 7 eV for all five remaining fluorides: LiYF4 8.16, NaBF4 8.31 (DFPT eps_inf 1.81), KBF4 8.42, BaB2F8 8.37, Li2SiF6 8.64 eV. **Honest negative**: HSE06 timed out for all five on Kaggle's 4 CPU cores at every attempted setting (v14 ecut40/[2,2,2]; v15 ecut30/[2,2,2] and [2,2,1]); only LiF (2-atom primitive cell) completed HSE06 (7.13 eV, v14). HSE certification of the larger fluorides would need more compute than available here.
+
 Full mined tables: `reports/mp_mined.json` (gap>=6 tier), `reports/mp_mined_wide.json` (gap>=5 tier),
 `reports/mp_mined_top_structures.json` (top-60 structures). Provenance: Materials Project API
 (api.materialsproject.org), queried 2026-12-05; every query in `query_log.jsonl`.
