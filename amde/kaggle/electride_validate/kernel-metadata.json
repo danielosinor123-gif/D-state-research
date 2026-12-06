@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/lane-e-electride-validate",
+  "title": "Lane E Electride Validate",
+  "code_file": "el_validate.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}

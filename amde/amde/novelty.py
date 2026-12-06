@@ -121,7 +121,7 @@ def classify(structure, formula: str, known_formulas: set | None = None,
         cat = 1
         evidence.append("formula in curated local known set (cited anchors / benchmark materials / "
                         "campaign-1 shortlist - amde/known_formulas.json)")
-    # MP exact-formula search
+    # MP exact-formula search ([] = queried OK, zero entries; None = unreachable/no key)
     mp_entries = _mp_query_formula(formula, key)
     if mp_entries:
         cat = min(cat, 2)
@@ -143,8 +143,11 @@ def classify(structure, formula: str, known_formulas: set | None = None,
                             break
             except Exception as ex:
                 evidence.append("MP structure fetch failed: " + str(ex)[:100])
+    elif mp_entries is not None:
+        evidence.append("MP queried (HTTP 200 via api.materialsproject.org/materials/core/): "
+                        "0 exact-formula entries - absence is NOT proof of novelty")
     else:
-        evidence.append("no exact-formula entries in MP (or MP unreachable/no key)")
+        evidence.append("MP unreachable or no API key - MP leg contributed no evidence")
     # COD keyless
     cod_n = _cod_query_formula(formula)
     if cod_n:
