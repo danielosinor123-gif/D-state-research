@@ -78,6 +78,24 @@ Note: LiF/CaF2-class fluorides clear gap>=7 on HSE in the literature sense (meas
 but their eps (~9) and n (~2) sit far from the eps>=20 / n>=2.5 targets — Report F's joint-region
 tension applies to them too; they are Pareto/certification assets, not all-six winners.
 
+
+## QE v14 certification results (2026-12-06) — kernel `danielvking/amde-qe-mp-mined-v14`
+
+| formula | mp id | PBE gap (eV) | **HSE06 gap (eV)** | HSE status | eps_inf DFPT |
+|---|---|---|---|---|---|
+| LiF |  | 8.7125 | 7.1303 | done | 2.0356 |
+| Li2SiF6 |  | 8.6417 | None | timeout | None |
+| BaB2F8 |  | 8.3734 | None | timeout | 2.071 |
+| KBF4 |  | 8.4161 | None | timeout | None |
+| NaBF4 |  | 8.3801 | None | timeout | 1.8115 |
+| LiYF4 | mp-aaaaafmi | None | None | not reached (kernel runtime cap) | None |
+| RbBF4 | mp-aaaaaemq | None | None | not reached (kernel runtime cap) | None |
+| CaH2F4 | mp-aaackvit | None | None | not reached (kernel runtime cap) | None |
+| LiCaAlF6 | mp-aaaaajby | None | None | not reached (kernel runtime cap) | None |
+| CsBF4 | mp-aaaaagab | None | None | not reached (kernel runtime cap) | None |
+
+**LiF is the first CALCULATED (HSE06, QE 7.6, JOB DONE) >= 7 eV gap in AMDE** — 7.13 eV indirect = direct, [4,4,4] k-mesh, ecutwfc 40 Ry, nbnd 12, 2760 s on 4 Kaggle CPU cores; PBE cross-check 8.71 eV [6,6,6]/ecut50. Provenance: CALCULATED, `reports/mp_qe_v14.json`. Novelty: **category 2** (MP mp-aaaaabru; measured LiF gap ~14 eV in literature) — known to science, new to this mission's anchor set; NOT a category-4 novel compound. Its DFPT eps_inf ~ 2.04 (and static ~9 lit.) sits far below eps>=20, confirming the Report F gap^eps tension. The other four PBE-certified fluorides (8.37-8.64 eV PBE) still need HSE (v15/v16, cheaper settings).
+
 Full mined tables: `reports/mp_mined.json` (gap>=6 tier), `reports/mp_mined_wide.json` (gap>=5 tier),
 `reports/mp_mined_top_structures.json` (top-60 structures). Provenance: Materials Project API
 (api.materialsproject.org), queried 2026-12-05; every query in `query_log.jsonl`.
