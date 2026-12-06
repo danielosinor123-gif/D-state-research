@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/lane-d-screening",
+  "title": "Lane D Screening",
+  "code_file": "laned_screen.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}

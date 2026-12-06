@@ -1277,3 +1277,24 @@
 | AMDE-11272 | ZnFe3PC2 | template (pyxtal-sg2) | REJECTED | lindemann 0.697 > 0.25 |
 | AMDE-11273 | Mg2ZnCO | template (pyxtal-sg1) | REJECTED | e_form +0.181 > eform_min -0.05 |
 | AMDE-11274 | NaCa2SN | template (pyxtal-sg2) | REJECTED | e_form -0.001 > eform_min -0.05 |
+| AMDE-11275 | FeSiS2N | template (pyxtal-sg2) | REJECTED | lindemann 0.594 > 0.25 |
+| AMDE-11276 | TiP2C3O | template (pyxtal-sg1) | REJECTED | hull 15.782 > hull_max 0.3 |
+| AMDE-11277 | Na2FeSN | template (pyxtal-sg1) | REJECTED | hull 0.377 > hull_max 0.3 |
+| AMDE-11278 | NaCa3PC | template (pyxtal-sg2) | REJECTED | lindemann 0.878 > 0.25 |
+| AMDE-11279 | P2CSO4 | template (pyxtal-sg1) | REJECTED | hull 15.420 > hull_max 0.3 |
+| AMDE-11280 | AlFePO | template (pyxtal-sg2) | REJECTED | lindemann 0.747 > 0.25 |
+| AMDE-11281 | AlBS2O | template (pyxtal-sg1) | REJECTED | hull 2.631 > hull_max 0.3 |
+| AMDE-11282 | MgZn3P2O | template (pyxtal-sg2) | REJECTED | lindemann 0.805 > 0.25 |
+| AMDE-11283 | FeP2CO2 | template (pyxtal-sg191) | REJECTED | lindemann 1.841 > 0.25 |
+| AMDE-11284 | TiFe2CO3 | template (pyxtal-sg191) | REJECTED | e_form +1.185 > eform_min -0.05 |
+| AMDE-11285 | MgTi2P2C | template (pyxtal-sg2) | REJECTED | lindemann 0.311 > 0.25 |
+| AMDE-11286 | Na2PNO2 | template (pyxtal-sg1) | REJECTED | lindemann 0.552 > 0.25 |
+| AMDE-11287 | CaSiSO2 | template (pyxtal-sg2) | REJECTED | lindemann 0.850 > 0.25 |
+| AMDE-11288 | MgSiSO2 | template (pyxtal-sg1) | REJECTED | lindemann 0.265 > 0.25 |
+| AMDE-11289 | Na2FeSO | template (pyxtal-sg1) | REJECTED | hull 0.607 > hull_max 0.3 |
+| AMDE-11290 | Ca3SiCN2 | template (pyxtal-sg191) | REJECTED | e_form +3.423 > eform_min -0.05 |
+| AMDE-11291 | AlBSO2 | template (pyxtal-sg1) | REJECTED | lindemann 0.288 > 0.25 |
+| AMDE-11292 | FeSiPN | template (pyxtal-sg1) | REJECTED | lindemann 0.297 > 0.25 |
+| AMDE-11293 | FeSi2(PS)2 | template (pyxtal-sg191) | REJECTED | lindemann 1.005 > 0.25 |
+| AMDE-11294 | NaMg4PN2 | template (pyxtal-sg191) | REJECTED | lindemann 2377.805 > 0.25 |
+| AMDE-11295 | MgB2SO3 | template (pyxtal-sg1) | REJECTED | hull 2.337 > hull_max 0.3 |

@@ -4,215 +4,216 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
 
 - AMDE-0000 MgO: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0001 MgS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 23 entries with this formula
+- AMDE-0001 MgS: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-0002 CaO: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0003 CaS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 8 entries with this formula
+- AMDE-0003 CaS: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-0004 ZnO: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0005 ZnS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 12 entries with this formula
+- AMDE-0005 ZnS: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 100 entries with this formula
+    - MP structure fetch failed: HTTPSConnectionPool(host='api.materialsproject.org', port=443): Read timed out. (read timeout=30)
 - AMDE-0006 FeO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0007 FeS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0007 FeS: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 7 entries with this formula
 - AMDE-0008 SiC: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0009 TiC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0010 AlP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 28 entries with this formula
+- AMDE-0009 TiC: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-0010 AlP: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-0011 AlN: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 4 entries with this formula
 - AMDE-0012 BP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0013 BN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0014 FeP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0015 FeN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0013 BN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 27 entries with this formula
+- AMDE-0014 FeP: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-0015 FeN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
 - AMDE-0016 Al2O3: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0017 Al2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0018 B2O3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0019 B2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0020 Fe2O3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0021 Fe2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 89 entries with this formula
+- AMDE-0017 Al2S3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 9 entries with this formula
+- AMDE-0018 B2O3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 7 entries with this formula
+- AMDE-0019 B2S3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
+- AMDE-0020 Fe2O3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 26 entries with this formula
+- AMDE-0021 Fe2S3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-0022 SiO2: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 100 entries with this formula
 - AMDE-0023 SiS2: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 4 entries with this formula
 - AMDE-0024 TiO2: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0025 TiS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0026 MgSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 46 entries with this formula
+- AMDE-0025 TiS2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 18 entries with this formula
+- AMDE-0026 MgSiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 37 entries with this formula
 - AMDE-0027 MgSiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0028 MgTiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0028 MgTiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-0029 MgTiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0030 CaSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0030 CaSiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 15 entries with this formula
 - AMDE-0031 CaSiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0032 CaTiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0032 CaTiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 6 entries with this formula
 - AMDE-0033 CaTiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0034 ZnSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0034 ZnSiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 6 entries with this formula
 - AMDE-0035 ZnSiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0036 TiZnO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0036 TiZnO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
 - AMDE-0037 TiZnS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0038 FeSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0038 FeSiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
 - AMDE-0039 FeSiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0040 TiFeO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0040 TiFeO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 7 entries with this formula
 - AMDE-0041 TiFeS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0042 MgAl2O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0043 Mg(AlS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0042 MgAl2O4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 19 entries with this formula
+- AMDE-0043 Mg(AlS2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-0044 Mg(BO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0045 Mg(BS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0046 Mg(FeO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0047 Mg(FeS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0048 CaAl2O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0049 Ca(AlS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0050 Ca(BO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0051 Ca(BS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0052 Ca(FeO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0053 Ca(FeS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0054 Al2ZnO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0055 Al2ZnS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0046 Mg(FeO2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 21 entries with this formula
+- AMDE-0047 Mg(FeS2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-0048 CaAl2O4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
+- AMDE-0049 Ca(AlS2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-0050 Ca(BO2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
+- AMDE-0051 Ca(BS2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-0052 Ca(FeO2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 17 entries with this formula
+- AMDE-0053 Ca(FeS2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
+- AMDE-0054 Al2ZnO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-0055 Al2ZnS4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 12 entries with this formula
 - AMDE-0056 Zn(BO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-0057 Zn(BS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0058 Zn(FeO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0059 Zn(FeS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0060 Al2FeO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0061 Al2FeS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0062 Fe(BO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0058 Zn(FeO2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 24 entries with this formula
+- AMDE-0059 Zn(FeS2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-0060 Al2FeO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 8 entries with this formula
+- AMDE-0061 Al2FeS4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-0062 Fe(BO2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-0063 Fe(BS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0064 Fe3O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-0065 Fe3S4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10066 AlPO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10067 BPO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10068 FePO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10069 TiSiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10070 AlBO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10071 AlFeO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10072 FeBO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10073 NaAlO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10074 NaBO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10075 NaFeO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10076 Mg2SiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10077 Mg2TiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10078 Ca2SiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10079 Ca2TiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10080 Zn2SiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10081 TiZn2O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10082 Fe2SiO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10083 Ti(FeO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10084 Na2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-0064 Fe3O4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 30 entries with this formula
+- AMDE-0065 Fe3S4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
+- AMDE-10066 AlPO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 45 entries with this formula
+- AMDE-10067 BPO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-10068 FePO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 30 entries with this formula
+- AMDE-10069 TiSiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
+- AMDE-10070 AlBO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10071 AlFeO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 8 entries with this formula
+- AMDE-10072 FeBO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
+- AMDE-10073 NaAlO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-10074 NaBO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10075 NaFeO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
+- AMDE-10076 Mg2SiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 15 entries with this formula
+- AMDE-10077 Mg2TiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
+- AMDE-10078 Ca2SiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 14 entries with this formula
+- AMDE-10079 Ca2TiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10080 Zn2SiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 9 entries with this formula
+- AMDE-10081 TiZn2O4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
+- AMDE-10082 Fe2SiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
+- AMDE-10083 Ti(FeO2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
+- AMDE-10084 Na2S: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10085 Ca3ZnP2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10086 MgFeO2: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10086 MgFeO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
 - AMDE-10087 MgAlO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10088 MgBO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10089 MgSiO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10090 MgTiO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10090 MgTiO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 8 entries with this formula
 - AMDE-10091 MgSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10092 B4C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10093 Fe2PS3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10094 Ca3P2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10094 Ca3P2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10095 ZnP2(CS)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10096 Fe2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10096 Fe2C: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10097 P3C3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10098 Ca(PC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10099 Mg3CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10100 Na3FeN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10100 Na3FeN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10101 Ca(PS2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10102 Mg3BP2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -223,16 +224,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10105 Ti4CN4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10106 Al3NO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10106 Al3NO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10107 Fe4C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10108 Si3P4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10109 Si2N2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10110 Ca2ZnN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10109 Si2N2O: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
+- AMDE-10110 Ca2ZnN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10111 Na4C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10112 TiZnCO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -247,24 +248,24 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10117 Fe4P2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10118 Si2SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10118 Si2SN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10119 TiSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10120 PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10121 CaSiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10121 CaSiN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10122 Ti2CO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10123 Ca3AlPN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10124 Ti3BPN4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10125 C2SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10126 Na3P: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10125 C2SN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10126 Na3P: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10127 MgBNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10128 Na4SiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -275,7 +276,7 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10131 Si3N4: **category 1** - known material
     - formula in curated local known set (cited anchors / benchmark materials / campaign-1 shortlist - amde/known_formulas.json)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+    - Materials Project has 16 entries with this formula
 - AMDE-10132 CaSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10133 ZnSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -294,18 +295,18 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10140 AlSiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10141 TiAlN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10142 MgAlO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10141 TiAlN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10142 MgAlO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10143 CaAlO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10144 AlZnO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10145 AlSiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10146 TiAlO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10145 AlSiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10146 TiAlO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
 - AMDE-10147 MgSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10148 CaSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -322,10 +323,10 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10154 Mg3O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10155 Mg3AlO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10156 CaMg3O4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10155 Mg3AlO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10156 CaMg3O4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10157 Si4C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10158 Si3C4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -344,22 +345,22 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10165 Al12O17: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10166 Al11O18: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10166 Al11O18: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10167 MgAl11O18: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10168 Al11SiO18: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10169 Si2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10170 SiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10170 SiS4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10171 SiS4O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10172 NaTi2N3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10173 Zn2FeN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10173 Zn2FeN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10174 P2C2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10175 Fe3PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -368,10 +369,10 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10177 CaMgC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10178 Mg3P2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10179 Na2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10178 Mg3P2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-10179 Na2O: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 9 entries with this formula
 - AMDE-10180 B3PS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10181 FeBS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -384,14 +385,14 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10185 Zn2SiN2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10186 P2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10186 P2S3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
 - AMDE-10187 P2C2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10188 Al3PS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10189 NaZnP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10189 NaZnP: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10190 Fe3CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10191 Na2TiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -400,16 +401,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10193 Al(ZnP)3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10194 Ca(ZnN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10194 Ca(ZnN)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10195 Ca2SiN2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10196 BPCO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10197 Mg2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10198 Mg2FeN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10198 Mg2FeN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10199 P4C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10200 Si4CN4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -432,26 +433,26 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10209 Na2MgO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10210 Ca3AlN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10210 Ca3AlN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10211 Fe3P2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10212 CS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10212 CS2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10213 Mg4P2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10214 Ca2TiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10215 SiCN2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10216 Zn3P2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10216 Zn3P2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10217 AlPS3O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10218 Ti3P4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10219 P2O3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10219 P2O3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10220 Ti2P2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10221 MgFe3C2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -466,22 +467,22 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10226 Ca(MgP)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10227 Ca3BN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10227 Ca3BN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10228 CaSi2CN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10229 Ca3CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10230 MgZnS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10231 Zn(PO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10230 MgZnS2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10231 Zn(PO2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10232 B2CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10233 BPN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10234 Na2TiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10234 Na2TiN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10235 Ca2TiP2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10236 Mg(PO2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -508,18 +509,18 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10247 Ti3SiCN4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10248 CaSiP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10248 CaSiP2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10249 Ca(AlC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10250 BPS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10250 BPS4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10251 AlBCS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10252 Na3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10253 CSO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10252 Na3N: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
+- AMDE-10253 CSO: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10254 B(PC)3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10255 CaTiCO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -532,12 +533,12 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10259 Ti2P2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10260 MgTiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10261 Na2TiS2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10262 NaMgP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10260 MgTiN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-10261 Na2TiS2O: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10262 NaMgP: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10263 AlFeCS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10264 Mg2P2CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -548,8 +549,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10267 Ti3(CS)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10268 C3N4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10268 C3N4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 14 entries with this formula
 - AMDE-10269 AlZnNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10270 NaTi3P3C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -562,14 +563,14 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10274 AlFePN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10275 NaZnN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10275 NaZnN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10276 Mg2TiP2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10277 Zn3N2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10278 TiPN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10277 Zn3N2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
+- AMDE-10278 TiPN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10279 MgTiP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10280 ZnSiCO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -582,18 +583,18 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10284 B2PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10285 FePS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10285 FePS3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10286 Si(BC)4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10287 CaPCN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10288 AlZnPS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10289 Ti3N4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10290 Na2ZnO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10289 Ti3N4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
+- AMDE-10290 Na2ZnO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10291 Si3(PN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10292 TiZnS2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -614,8 +615,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10300 TiFeP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10301 MgCO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10301 MgCO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10302 MgP2(CS)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10303 Zn3CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -628,18 +629,18 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10307 Si2P4C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10308 Mg(AlC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10309 CaTiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10308 Mg(AlC)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10309 CaTiN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10310 Al2ZnCS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10311 Al2ZnCO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10312 CaSi2(NO)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10313 Mg3N2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10312 CaSi2(NO)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10313 Mg3N2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10314 Fe3BP3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10315 Ti(SiN2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -652,8 +653,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10319 Fe4N2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10320 Na2TiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10320 Na2TiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10321 MgP2(CO)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10322 Ca3CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -670,10 +671,10 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10328 P3NO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10329 AlBN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10330 CO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10329 AlBN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10330 CO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 12 entries with this formula
 - AMDE-10331 FeP2(CS)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10332 Si3P3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -692,16 +693,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10339 Ca4SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10340 Al4C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10340 Al4C3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10341 SiBPC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10342 Al3P2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10343 Zn4SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10344 Ca3N2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10344 Ca3N2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 7 entries with this formula
 - AMDE-10345 AlSiPS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10346 Si2P2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -710,16 +711,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10348 Ti(FeC)4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10349 NaPO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10349 NaPO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 6 entries with this formula
 - AMDE-10350 Mg2BPC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10351 P2CN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10352 SiB2CS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10353 ZnCN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10353 ZnCN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10354 CaB2S3O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10355 NaTiNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -732,24 +733,24 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10359 Zn3FePN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10360 Mg(ZnN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10360 Mg(ZnN)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10361 Ti2SiP4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10362 NaBS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10362 NaBS2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10363 NaSiNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10364 Ca3FeN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10364 Ca3FeN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10365 Zn2P2CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10366 Zn3FeN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10366 Zn3FeN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10367 SiCO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10368 ZnFeS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10368 ZnFeS2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10369 FeP2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10370 Mg2BCN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -760,8 +761,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10373 TiZnPN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10374 CaC2(SN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10374 CaC2(SN)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10375 AlFe2S3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10376 ZnP3C2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -774,8 +775,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10380 Ca4N2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10381 Ca(BC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10381 Ca(BC)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10382 CaTi2(PS)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10383 TiFe2SO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -790,22 +791,22 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10388 AlBS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10389 Ca3PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10389 Ca3PN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10390 SiP2S4O3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10391 Na3SiPC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10392 NaCaN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10392 NaCaN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10393 CaSiS2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10394 CaCN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10394 CaCN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10395 Si2CS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10396 Al2CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10396 Al2CO: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10397 B2CS4O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10398 B3NO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -816,16 +817,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10401 TiPS3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10402 Ti2SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10403 Ca4P2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10402 Ti2SN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10403 Ca4P2O: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10404 Ti4P4C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10405 Na3Zn2CN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10406 Na2ZnS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10406 Na2ZnS2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10407 MgFeNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10408 NaSi2P3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -834,8 +835,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10410 MgPSN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10411 Al3BC3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10411 Al3BC3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10412 TiZn2SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10413 BP4C3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -854,20 +855,20 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10420 Na2Zn2CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10421 Mg2PN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10421 Mg2PN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10422 ZnP2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10423 Mg2SiP2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10424 TiSiSN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10425 Al4SiC4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10425 Al4SiC4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10426 Zn4N2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10427 NaSi2N3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10427 NaSi2N3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10428 Al2S2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10429 Zn2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -898,8 +899,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10442 SiCS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10443 ZnSiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10443 ZnSiN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10444 Si3(CO)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10445 Al4BC3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -946,8 +947,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10466 Na3Ca2PC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10467 CaMgS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10467 CaMgS2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10468 Al2FeCO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10469 Fe2CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -968,8 +969,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10477 Ca3SiP2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10478 MgZnO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10478 MgZnO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10479 TiSiSO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10480 CaAlPO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -984,16 +985,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10485 TiFeCS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10486 Ti2N2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10486 Ti2N2O: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 20 entries with this formula
 - AMDE-10487 Si3(CS)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10488 Fe4BPC3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10489 Mg3BP3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10490 MgSiP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10490 MgSiP2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10491 BPO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10492 Al3FeC3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1010,8 +1011,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10498 Ca3AlP3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10499 P(CN)3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10499 P(CN)3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10500 AlPSN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10501 TiSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1074,14 +1075,14 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10530 Ti3AlP4N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10531 PNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10531 PNO: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 7 entries with this formula
 - AMDE-10532 Ca4MgP2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10533 BPCO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10534 Na3BN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10534 Na3BN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10535 FeSiSO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10536 Fe4BC3N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1094,8 +1095,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10540 ZnSiSO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10541 FeSiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10541 FeSiN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10542 MgC2(SN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10543 TiSiS3O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1108,16 +1109,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10547 Mg4P2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10548 FeCO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10548 FeCO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10549 NaAl2CN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10550 NaB2PS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10551 Na2CS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10552 TiZnN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10551 Na2CS3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10552 TiZnN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10553 NaZn3PC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10554 TiP2(CN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1136,16 +1137,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10561 B3PO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10562 C2N2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10562 C2N2O: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10563 MgZnC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10564 Zn2BCN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10565 CaTiPN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10566 MgCN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10566 MgCN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10567 CaAlPS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10568 TiFe2C2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1162,20 +1163,20 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10574 TiCS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10575 Na2CO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10575 Na2CO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
 - AMDE-10576 Fe3P2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10577 ZnSi2CN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10578 Mg3FeN3: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10578 Mg3FeN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10579 Mg3TiCN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10580 Zn3PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10581 Zn(FeN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10581 Zn(FeN)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10582 NaAl2S2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10583 MgAlPS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1204,12 +1205,12 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10595 Al2SO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10596 NaPS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10596 NaPS3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10597 Na3Zn2PC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10598 CaZnO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10598 CaZnO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10599 PCN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10600 TiBCN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1250,14 +1251,14 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10618 Zn3BN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10619 NaBC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10619 NaBC: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10620 TiSiCS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10621 Fe2CSO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10622 NaPN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10622 NaPN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10623 MgB2S3O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10624 CaSi2P2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1288,8 +1289,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10637 Zn2SiP2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10638 Mg2ZnN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10638 Mg2ZnN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10639 Al(FeP)3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10640 AlBPN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1298,8 +1299,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10642 FeB3C2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10643 MgSiN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10643 MgSiN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10644 Ti(PC)4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10645 Fe3CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1366,8 +1367,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10676 TiP2C2O3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10677 SiPN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10677 SiPN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10678 AlFeNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10679 Ti3SiP4C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1380,10 +1381,10 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10683 AlFeS2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10684 FeCN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10685 CaFeSO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10684 FeCN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10685 CaFeSO: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10686 TiFe2S4O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10687 Zn3BP3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1396,10 +1397,10 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10691 TiCN2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10692 Mg2ZnP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10693 Zn2PN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10692 Mg2ZnP2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10693 Zn2PN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10694 Ca3MgN2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10695 Mg(FeC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1422,8 +1423,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10704 Mg3TiP2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10705 CaC2(NO)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10705 CaC2(NO)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10706 Na2P2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10707 Ti3(PN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1458,22 +1459,22 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10722 Fe4P2S3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10723 ZnSiP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10723 ZnSiP2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10724 SiB2SO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10725 Ca2MgN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10725 Ca2MgN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10726 SiCS3O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10727 TiFeN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10727 TiFeN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10728 TiAlPO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10729 FeSi2(PO)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10730 Mg(BC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10730 Mg(BC)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10731 Zn(PC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10732 Fe(BC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1486,16 +1487,16 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10736 NaAl2NO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10737 Ca(FeP)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10737 Ca(FeP)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10738 CaBNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10739 TiZnSO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10740 TiBPC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10741 AlFeN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10741 AlFeN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10742 SiBS2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10743 NaAl2PC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1520,10 +1521,10 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10753 FeP2CN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10754 AlSiCN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10755 Na2SiO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10754 AlSiCN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-10755 Na2SiO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10756 TiAlPS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10757 ZnSi2(SN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1538,8 +1539,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10762 SiP2CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10763 Na3BP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10763 Na3BP2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10764 CaZn2PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10765 Mg2TiN2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1552,8 +1553,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10769 MgFePO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10770 Na3AlP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10770 Na3AlP2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10771 MgCS2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10772 Fe2CS4O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1564,8 +1565,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10775 NaTi3CN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10776 Na3AlN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10776 Na3AlN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10777 BPC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10778 NaSiSN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1648,14 +1649,14 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10817 CaP2C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10818 Ca2FeN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10818 Ca2FeN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10819 P2SO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10820 Ca2TiSN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10821 CaCO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10821 CaCO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 16 entries with this formula
 - AMDE-10822 ZnP2CS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10823 Fe4SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1696,8 +1697,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10841 NaTi2P3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10842 NaMgN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10842 NaMgN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10843 BPSO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10844 CaAlNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1714,14 +1715,14 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10850 ZnP2C3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10851 Mg3BN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10851 Mg3BN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10852 FeB3PC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10853 B3P2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10854 NaCNO: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10854 NaCNO: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-10855 AlFe2PO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10856 Na2PCN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1760,20 +1761,20 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10873 AlSiNO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10874 Na2CN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10874 Na2CN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10875 TiCS3O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10876 CaFeS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10877 Ca(FeN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10877 Ca(FeN)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10878 Zn2SiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10879 Na2FeS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10880 ZnCO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10880 ZnCO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10881 MgTiCO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10882 MgSi2(SN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1844,10 +1845,10 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10915 Al2FeC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10916 ZnFeO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10917 NaFeS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10916 ZnFeO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
+- AMDE-10917 NaFeS2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-10918 MgPS2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10919 CaAl2CS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -1884,8 +1885,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10935 SiP2C2S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-10936 NaC2N3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-10936 NaC2N3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-10937 AlBP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-10938 MgBPS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2094,12 +2095,12 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11040 Al(ZnN)3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-11041 AlPS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11041 AlPS4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
 - AMDE-11042 CaSi2(PO)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-11043 NaCSN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11043 NaCSN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
 - AMDE-11044 NaCaP: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11045 Na4AlPC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2108,8 +2109,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11047 MgAl3C2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-11048 CaFeO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11048 CaFeO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 5 entries with this formula
 - AMDE-11049 FeBCO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11050 NaP(CN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2170,8 +2171,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11078 NaB2CN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-11079 Na2FeO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11079 Na2FeO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 4 entries with this formula
 - AMDE-11080 Ti2ZnCN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11081 Fe3BPN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2198,8 +2199,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11092 CaFeSN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-11093 Ca2PN3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11093 Ca2PN3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-11094 CaPNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11095 ZnBNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2232,8 +2233,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11109 ZnFe2CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-11110 Ca(ZnP)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11110 Ca(ZnP)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-11111 Ca2FeCN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11112 FeSiCN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2290,8 +2291,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11138 Na2Ca2CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-11139 NaFeN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11139 NaFeN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
 - AMDE-11140 NaFe2PS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11141 Na3FePN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2350,8 +2351,8 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11168 NaMg2NO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
-- AMDE-11169 Si(CN2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11169 Si(CN2)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
 - AMDE-11170 Fe2SiN2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11171 Zn(FeP)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2533,4 +2534,74 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
 - AMDE-11259 FeC2(SN)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)
 - AMDE-11260 MgP2CO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11261 NaB3C2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11262 Zn3FeP2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11263 TiB2SO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11264 Na4ZnPN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11265 TiPC2N3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11266 ZnP2SO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11267 CaMg2N2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11268 CaTi2P2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11269 NaP3CS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11270 Na2FeNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11271 SiP2S4O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11272 ZnFe3PC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11273 Mg2ZnCO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11274 NaCa2SN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11275 FeSiS2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11276 TiP2C3O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11277 Na2FeSN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11278 NaCa3PC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11279 P2CSO4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11280 AlFePO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11281 AlBS2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11282 MgZn3P2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11283 FeP2CO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11284 TiFe2CO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11285 MgTi2P2C: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11286 Na2PNO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11287 CaSiSO2: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11288 MgSiSO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11289 Na2FeSO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11290 Ca3SiCN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11291 AlBSO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11292 FeSiPN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11293 FeSi2(PS)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11294 NaMg4PN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - no exact-formula entries in MP (or MP unreachable/no key)
+- AMDE-11295 MgB2SO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - no exact-formula entries in MP (or MP unreachable/no key)

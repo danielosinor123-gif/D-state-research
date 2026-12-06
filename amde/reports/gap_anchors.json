@@ -1,905 +1,920 @@
 {
-  "AlN wurtzite experimental band gap 6 eV": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Strain Tunable Band-gaps of Two-dimensional Hexagonal BN And AlN: An FP-(L)APW+lo Study",
-      "doi": "10.1063/1.4709985",
-      "year": "2012",
-      "arxiv_id": "1206.3162v1",
-      "authors": [
-        "Harihar Behera",
-        "Gautam Mukhopadhyay"
-      ],
-      "abstract": "Using full potential density functional calculations within local density approximation (LDA), we found strain tunable band gaps of two-dimensional (2D) hexagonal BN (h-BN) and AlN (h-AlN) by application of in-plane homogeneous biaxial strain. The direct band gap of 2D h-BN turns indirect for compressive strains below 1.53% and remains direct under tensile strains up to 10%. However, the band gap of 2D h-AlN remains indirect for strains up to $\\pm10%$. While our result on 2D h-BN corroborates the reported strain effect on 2D h-BN (based on pseudo-potential method), our result on the strain tun",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "Al2O3 sapphire corundum band gap 8.8 eV experimental": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
-      "doi": "10.1086/374242",
-      "year": "2002",
-      "arxiv_id": "0212452v2",
-      "authors": [
-        "David L. Band"
-      ],
-      "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "MgO rocksalt band gap 7.8 eV experimental": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
-      "doi": "10.1086/374242",
-      "year": "2002",
-      "arxiv_id": "0212452v2",
-      "authors": [
-        "David L. Band"
-      ],
-      "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "SiO2 quartz band gap 9 eV experimental": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
-      "doi": "10.1086/374242",
-      "year": "2002",
-      "arxiv_id": "0212452v2",
-      "authors": [
-        "David L. Band"
-      ],
-      "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "hexagonal BN band gap 5.9 6.0 eV experimental": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Strain Tunable Band-gaps of Two-dimensional Hexagonal BN And AlN: An FP-(L)APW+lo Study",
-      "doi": "10.1063/1.4709985",
-      "year": "2012",
-      "arxiv_id": "1206.3162v1",
-      "authors": [
-        "Harihar Behera",
-        "Gautam Mukhopadhyay"
-      ],
-      "abstract": "Using full potential density functional calculations within local density approximation (LDA), we found strain tunable band gaps of two-dimensional (2D) hexagonal BN (h-BN) and AlN (h-AlN) by application of in-plane homogeneous biaxial strain. The direct band gap of 2D h-BN turns indirect for compressive strains below 1.53% and remains direct under tensile strains up to 10%. However, the band gap of 2D h-AlN remains indirect for strains up to $\\pm10%$. While our result on 2D h-BN corroborates the reported strain effect on 2D h-BN (based on pseudo-potential method), our result on the strain tun",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1063/1.4709985",
-      "crossref_title": "Strain tunable band-gaps of two-dimensional hexagonal BN and AlN: An FP-(L)APW+lo study"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Band gap engineering in graphene and hexagonal BN antidot lattices: A first principles study",
-      "doi": "10.1063/1.3536517",
-      "year": "2013",
-      "arxiv_id": "1311.5704v1",
-      "authors": [
-        "Aihua Zhang",
-        "Hao Fatt Teoh",
-        "Zhenxiang Dai",
-        "Yuan Ping Feng",
-        "Chun Zhang"
-      ],
-      "abstract": "Effects of antidot lattices on electronic structures of graphene and hexagonal BN (h-BN) are investigated using the first principles method based on density functional theory. For graphene, we find that when the antidot lattice is along the zigzag direction, the band gap opening can be related to the inter-valley scattering, and does not follow the simple scaling rule previously proposed in literature for the antidot lattice along the armchair direction. For h-BN, our calculations show that the antidot lattice results in reducing of band gaps. Coupled with doping of carbon atoms, the band gap ",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "cubic BN band gap 6.4 eV": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Strain Tunable Band-gaps of Two-dimensional Hexagonal BN And AlN: An FP-(L)APW+lo Study",
-      "doi": "10.1063/1.4709985",
-      "year": "2012",
-      "arxiv_id": "1206.3162v1",
-      "authors": [
-        "Harihar Behera",
-        "Gautam Mukhopadhyay"
-      ],
-      "abstract": "Using full potential density functional calculations within local density approximation (LDA), we found strain tunable band gaps of two-dimensional (2D) hexagonal BN (h-BN) and AlN (h-AlN) by application of in-plane homogeneous biaxial strain. The direct band gap of 2D h-BN turns indirect for compressive strains below 1.53% and remains direct under tensile strains up to 10%. However, the band gap of 2D h-AlN remains indirect for strains up to $\\pm10%$. While our result on 2D h-BN corroborates the reported strain effect on 2D h-BN (based on pseudo-potential method), our result on the strain tun",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "Si3N4 band gap 5 eV": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
-      "doi": "10.1086/374242",
-      "year": "2002",
-      "arxiv_id": "0212452v2",
-      "authors": [
-        "David L. Band"
-      ],
-      "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "ZnO band gap 3.3 3.4 eV": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
-      "doi": "10.1086/374242",
-      "year": "2002",
-      "arxiv_id": "0212452v2",
-      "authors": [
-        "David L. Band"
-      ],
-      "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "CaO band gap 7 eV experimental": [
-    {
-      "title": "Exclusive photoproduction of $\u03c0^0$ up to large values of Mandelstam variables $s, t$ and $u$ with CLAS",
-      "doi": "10.1103/PhysRevC.98.015207",
-      "year": "2017",
-      "arxiv_id": "1712.10314v1",
-      "authors": [
-        "M. C. Kunkel",
-        " 32",
-        "18 M. J. Amaryan",
-        " 32",
-        "I. I. Strakovsky"
-      ],
-      "abstract": "Exclusive photoproduction cross sections have been measured for the process $\u03b3p \\rightarrow p\u03c0^0(e^+e^-(\u03b3))$ with the Dalitz decay final state using tagged photon energies in the range of $E_\u03b3 = 1.275-5.425$ GeV. The complete angular distribution of the final state $\u03c0^0$, for the entire photon energy range up to large values of $t$ and $u$, has been measured for the first time. The data obtained show that the cross section $d\u03c3/dt$, at mid to large angles, decreases with energy as $s^{-6.89\\pm 0.26} $. This is in agreement with the perturbative QCD quark counting rule prediction of $s^{-7} $. P",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevC.98.015207",
-      "crossref_title": "Exclusive photoproduction of \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:msup><mml:mi>\u03c0</mml:mi><mml:mn>0</mml:mn></mml:msup></mml:math>\n up to large values of Mandelstam variables \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mrow><mml:mi>s</mml:mi><mml:mo>,</mml:mo><mml:mspace width=\"0.16em\"/><mml:mi>t</mml:mi><mml:mo>,</mml:mo></mml:mrow></mml:math>\n and \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi>u</mml:mi></mml:math>\n with CLAS"
-    },
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "TiO2 rutile anatase band gap 3.0 3.2 eV": [
-    {
-      "title": "Optical properties of anatase and rutile TiO2 studied by GGA+U",
-      "doi": null,
-      "year": "2016",
-      "arxiv_id": "1611.08363v2",
-      "authors": [
-        "Li Jinping",
-        "Meng Songhe",
-        "Qin Liyuan",
-        "Hantao Lu"
-      ],
-      "abstract": "The optical properties of thermally annealed TiO2 samples depend on their preparation process, and the TiO2 thin films usually exist in the form of anatase or rutile or the mixture of the two phases. The electronic structures and optical properties of anatase and rutile TiO2 are calculated by means of First-principles generalized gradient approximation (GGA) +U approach. By Introducing the Coulomb interactions on 3d orbitals of Ti atom (Ud) and 2p orbitals of O atom (Up), we can reproduce the experimental values of the band gap. The optical properties of anatase and rutile TiO2 are obtained by",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Electric-Dipole Effect of Defects on Energy Band Alignment of Rutile and Anatase TiO2",
-      "doi": "10.1039/c5cp04495b",
-      "year": "2015",
-      "arxiv_id": "1511.02278v1",
-      "authors": [
-        "Daoyu Zhang",
-        "Minnan Yang",
-        "Shuai Dong"
-      ],
-      "abstract": "Titanium dioxide materials have been studied intensively and extensively due to photocatalytic applications. A long-standing open question is the energy band alignment of rutile and anatase TiO2 phases, which can affect the photocatalytic process in the composite system. There are basically two contradictory viewpoints about the alignment of these two TiO2 phases supported by respective experiments: 1) straddling type and 2) staggered type. In this work, our DFT plus U calculations find that the perfect rutile (110) and anatase (101) surfaces have the straddling type band alignment, whereas th",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1039/c5cp04495b",
-      "crossref_title": "Electric-dipole effect of defects on the energy band alignment of rutile and anatase TiO\n                    <sub>2</sub>"
-    },
-    {
-      "title": "Ethylene glycol-mediated synthesis of nanoporous anatase TiO2 rods and rutile TiO2 self-assembly chrysanthemums",
-      "doi": null,
-      "year": "2011",
-      "arxiv_id": "1112.5231v2",
-      "authors": [
-        "Quanjun Li",
-        "Bingbing Liu",
-        "Yingai Li",
-        "Ran Liu",
-        "Xianglin Li"
-      ],
-      "abstract": "Nanoporous anatase TiO2 rods and rutile TiO2 chrysanthemums were successfully synthesized via a simple ethylene glycol-mediated synthesis route. Their morphologies, phase compositions and components were characterized by SEM, TEM, Raman and IR, respectively. The results show that a self-assembly growth takes place in the calcination under vacuum, which makes the titanium glycolate rods transform into rutile TiO2/C chrysanthemums rather than anatase TiO2 rods. It also indicates that the carbon plays an important role in the phase transition process which promotes the phase transition to rutile ",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Density functional characterization of the antiferromagnetism in oxygen-deficient anatase and rutile TiO2",
-      "doi": "10.1103/PhysRevB.81.033202",
-      "year": "2009",
-      "arxiv_id": "0910.5302v1",
-      "authors": [
-        "Kesong Yang",
-        "Ying Dai",
-        "Baibiao Huang",
-        "Yuanping Feng"
-      ],
-      "abstract": "We present theoretical evidence for local magnetic moments on Ti3+ ions in oxygen-deficient anatase and rutile TiO2 observed in a recent experiment [S. Zhou, et al., Phys. Rev. B 79, 113201 (2009)]. Results of our first-principles GGA+U calculations reveal that an oxygen vacancy converts two Ti4+ ions to two Ti3+ ions in anatase phase, which results in a local magnetic moment of 1.0 $\u03bc_B$ per Ti3+. The two Ti3+ ions, however, form a stable antiferromagnetic state, and similar antiferromagnetism is also observed in oxygen-deficient rutile phase TiO2. The calculated results are in good agreement",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Observation of vacancy-related polaron states at the surface of anatase and rutile TiO2 by high-resolution photoelectron spectroscopy",
-      "doi": null,
-      "year": "2014",
-      "arxiv_id": "1406.3385v1",
-      "authors": [
-        "Mark J. Jackmana",
-        "Peter De\u00e1k",
-        "Karen L. Syres",
-        "Johan Adell",
-        "Balasubramanian Thiagarajan"
-      ],
-      "abstract": "Defects in the surface region of a reducible oxide, as TiO2, have a profound effect on applications, while their nature is very much influenced by the possibility of small polaron formation. Here, we probe rutile (110) and anatase (101) single crystals via high-resolution ultraviolet photoelectron spectroscopy and resolve multiple components of the well-known defect state in the band gap. In rutile, we find two at VBM+2.1 eV and VBM+1.4 eV, which we assign to subsurface polaron traps and vacancy-bound states, respectively, confirming the predicted partial suppression of polaron formation at hi",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "GaN band gap 3.4 eV": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "DogLayout: Denoising Diffusion GAN for Discrete and Continuous Layout Generation",
-      "doi": null,
-      "year": "2024",
-      "arxiv_id": "2412.00381v1",
-      "authors": [
-        "Zhaoxing Gan",
-        "Guangnan Ye"
-      ],
-      "abstract": "Layout Generation aims to synthesize plausible arrangements from given elements. Currently, the predominant methods in layout generation are Generative Adversarial Networks (GANs) and diffusion models, each presenting its own set of challenges. GANs typically struggle with handling discrete data due to their requirement for differentiable generated samples and have historically circumvented the direct generation of discrete labels by treating them as fixed conditions. Conversely, diffusion-based models, despite achieving state-of-the-art performance across several metrics, require extensive sa",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "SCPAT-GAN: Structural Constrained and Pathology Aware Convolutional Transformer-GAN for Virtual Histology Staining of Human Coronary OCT images",
-      "doi": null,
-      "year": "2023",
-      "arxiv_id": "2307.12138v1",
-      "authors": [
-        "Xueshen Li",
-        "Hongshan Liu",
-        "Xiaoyu Song",
-        "Brigitta C. Brott",
-        "Silvio H. Litovsky"
-      ],
-      "abstract": "There is a significant need for the generation of virtual histological information from coronary optical coherence tomography (OCT) images to better guide the treatment of coronary artery disease. However, existing methods either require a large pixel-wisely paired training dataset or have limited capability to map pathological regions. To address these issues, we proposed a structural constrained, pathology aware, transformer generative adversarial network, namely SCPAT-GAN, to generate virtual stained H&E histology from OCT images. The proposed SCPAT-GAN advances existing methods via a novel",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ],
-  "diamond band gap 5.5 eV": [
-    {
-      "title": "Universality and optimality of band-gaps in laminated media",
-      "doi": null,
-      "year": "2015",
-      "arxiv_id": "1509.05213v1",
-      "authors": [
-        "Gal Shmuel",
-        "Ram Band"
-      ],
-      "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Universality of the momentum band density of periodic networks",
-      "doi": "10.1103/PhysRevLett.111.130404",
-      "year": "2013",
-      "arxiv_id": "1304.6028v1",
-      "authors": [
-        "Ram Band",
-        "Gregory Berkolaiko"
-      ],
-      "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
-      "source_api": "arxiv",
-      "verified": true,
-      "provenance": "crossref:10.1103/PhysRevLett.111.130404",
-      "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
-    },
-    {
-      "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
-      "doi": null,
-      "year": "2026",
-      "arxiv_id": "2607.06361v1",
-      "authors": [
-        "Ram Band",
-        "Siegfried Beckus",
-        "Raphael Loewy"
-      ],
-      "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
-      "doi": "10.1086/178211",
-      "year": "1996",
-      "arxiv_id": "9607054v1",
-      "authors": [
-        "Lyle Ford",
-        "David Band"
-      ],
-      "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    },
-    {
-      "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
-      "doi": "10.1086/374242",
-      "year": "2002",
-      "arxiv_id": "0212452v2",
-      "authors": [
-        "David L. Band"
-      ],
-      "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
-      "source_api": "arxiv",
-      "verified": false,
-      "provenance": "arxiv (unverified)"
-    }
-  ]
+ "AlN wurtzite experimental band gap 6 eV": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Strain Tunable Band-gaps of Two-dimensional Hexagonal BN And AlN: An FP-(L)APW+lo Study",
+   "doi": "10.1063/1.4709985",
+   "year": "2012",
+   "arxiv_id": "1206.3162v1",
+   "authors": [
+    "Harihar Behera",
+    "Gautam Mukhopadhyay"
+   ],
+   "abstract": "Using full potential density functional calculations within local density approximation (LDA), we found strain tunable band gaps of two-dimensional (2D) hexagonal BN (h-BN) and AlN (h-AlN) by application of in-plane homogeneous biaxial strain. The direct band gap of 2D h-BN turns indirect for compressive strains below 1.53% and remains direct under tensile strains up to 10%. However, the band gap of 2D h-AlN remains indirect for strains up to $\\pm10%$. While our result on 2D h-BN corroborates the reported strain effect on 2D h-BN (based on pseudo-potential method), our result on the strain tun",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "Al2O3 sapphire corundum band gap 8.8 eV experimental": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
+   "doi": "10.1086/374242",
+   "year": "2002",
+   "arxiv_id": "0212452v2",
+   "authors": [
+    "David L. Band"
+   ],
+   "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "MgO rocksalt band gap 7.8 eV experimental": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
+   "doi": "10.1086/374242",
+   "year": "2002",
+   "arxiv_id": "0212452v2",
+   "authors": [
+    "David L. Band"
+   ],
+   "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "SiO2 quartz band gap 9 eV experimental": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
+   "doi": "10.1086/374242",
+   "year": "2002",
+   "arxiv_id": "0212452v2",
+   "authors": [
+    "David L. Band"
+   ],
+   "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "hexagonal BN band gap 5.9 6.0 eV experimental": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Strain Tunable Band-gaps of Two-dimensional Hexagonal BN And AlN: An FP-(L)APW+lo Study",
+   "doi": "10.1063/1.4709985",
+   "year": "2012",
+   "arxiv_id": "1206.3162v1",
+   "authors": [
+    "Harihar Behera",
+    "Gautam Mukhopadhyay"
+   ],
+   "abstract": "Using full potential density functional calculations within local density approximation (LDA), we found strain tunable band gaps of two-dimensional (2D) hexagonal BN (h-BN) and AlN (h-AlN) by application of in-plane homogeneous biaxial strain. The direct band gap of 2D h-BN turns indirect for compressive strains below 1.53% and remains direct under tensile strains up to 10%. However, the band gap of 2D h-AlN remains indirect for strains up to $\\pm10%$. While our result on 2D h-BN corroborates the reported strain effect on 2D h-BN (based on pseudo-potential method), our result on the strain tun",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1063/1.4709985",
+   "crossref_title": "Strain tunable band-gaps of two-dimensional hexagonal BN and AlN: An FP-(L)APW+lo study"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Band gap engineering in graphene and hexagonal BN antidot lattices: A first principles study",
+   "doi": "10.1063/1.3536517",
+   "year": "2013",
+   "arxiv_id": "1311.5704v1",
+   "authors": [
+    "Aihua Zhang",
+    "Hao Fatt Teoh",
+    "Zhenxiang Dai",
+    "Yuan Ping Feng",
+    "Chun Zhang"
+   ],
+   "abstract": "Effects of antidot lattices on electronic structures of graphene and hexagonal BN (h-BN) are investigated using the first principles method based on density functional theory. For graphene, we find that when the antidot lattice is along the zigzag direction, the band gap opening can be related to the inter-valley scattering, and does not follow the simple scaling rule previously proposed in literature for the antidot lattice along the armchair direction. For h-BN, our calculations show that the antidot lattice results in reducing of band gaps. Coupled with doping of carbon atoms, the band gap ",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "cubic BN band gap 6.4 eV": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Strain Tunable Band-gaps of Two-dimensional Hexagonal BN And AlN: An FP-(L)APW+lo Study",
+   "doi": "10.1063/1.4709985",
+   "year": "2012",
+   "arxiv_id": "1206.3162v1",
+   "authors": [
+    "Harihar Behera",
+    "Gautam Mukhopadhyay"
+   ],
+   "abstract": "Using full potential density functional calculations within local density approximation (LDA), we found strain tunable band gaps of two-dimensional (2D) hexagonal BN (h-BN) and AlN (h-AlN) by application of in-plane homogeneous biaxial strain. The direct band gap of 2D h-BN turns indirect for compressive strains below 1.53% and remains direct under tensile strains up to 10%. However, the band gap of 2D h-AlN remains indirect for strains up to $\\pm10%$. While our result on 2D h-BN corroborates the reported strain effect on 2D h-BN (based on pseudo-potential method), our result on the strain tun",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "Si3N4 band gap 5 eV": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
+   "doi": "10.1086/374242",
+   "year": "2002",
+   "arxiv_id": "0212452v2",
+   "authors": [
+    "David L. Band"
+   ],
+   "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "ZnO band gap 3.3 3.4 eV": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
+   "doi": "10.1086/374242",
+   "year": "2002",
+   "arxiv_id": "0212452v2",
+   "authors": [
+    "David L. Band"
+   ],
+   "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "CaO band gap 7 eV experimental": [
+  {
+   "title": "Exclusive photoproduction of $\u03c0^0$ up to large values of Mandelstam variables $s, t$ and $u$ with CLAS",
+   "doi": "10.1103/PhysRevC.98.015207",
+   "year": "2017",
+   "arxiv_id": "1712.10314v1",
+   "authors": [
+    "M. C. Kunkel",
+    " 32",
+    "18 M. J. Amaryan",
+    " 32",
+    "I. I. Strakovsky"
+   ],
+   "abstract": "Exclusive photoproduction cross sections have been measured for the process $\u03b3p \\rightarrow p\u03c0^0(e^+e^-(\u03b3))$ with the Dalitz decay final state using tagged photon energies in the range of $E_\u03b3 = 1.275-5.425$ GeV. The complete angular distribution of the final state $\u03c0^0$, for the entire photon energy range up to large values of $t$ and $u$, has been measured for the first time. The data obtained show that the cross section $d\u03c3/dt$, at mid to large angles, decreases with energy as $s^{-6.89\\pm 0.26} $. This is in agreement with the perturbative QCD quark counting rule prediction of $s^{-7} $. P",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevC.98.015207",
+   "crossref_title": "Exclusive photoproduction of \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:msup><mml:mi>\u03c0</mml:mi><mml:mn>0</mml:mn></mml:msup></mml:math>\n up to large values of Mandelstam variables \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mrow><mml:mi>s</mml:mi><mml:mo>,</mml:mo><mml:mspace width=\"0.16em\"/><mml:mi>t</mml:mi><mml:mo>,</mml:mo></mml:mrow></mml:math>\n and \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi>u</mml:mi></mml:math>\n with CLAS"
+  },
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "TiO2 rutile anatase band gap 3.0 3.2 eV": [
+  {
+   "title": "Optical properties of anatase and rutile TiO2 studied by GGA+U",
+   "doi": null,
+   "year": "2016",
+   "arxiv_id": "1611.08363v2",
+   "authors": [
+    "Li Jinping",
+    "Meng Songhe",
+    "Qin Liyuan",
+    "Hantao Lu"
+   ],
+   "abstract": "The optical properties of thermally annealed TiO2 samples depend on their preparation process, and the TiO2 thin films usually exist in the form of anatase or rutile or the mixture of the two phases. The electronic structures and optical properties of anatase and rutile TiO2 are calculated by means of First-principles generalized gradient approximation (GGA) +U approach. By Introducing the Coulomb interactions on 3d orbitals of Ti atom (Ud) and 2p orbitals of O atom (Up), we can reproduce the experimental values of the band gap. The optical properties of anatase and rutile TiO2 are obtained by",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Electric-Dipole Effect of Defects on Energy Band Alignment of Rutile and Anatase TiO2",
+   "doi": "10.1039/c5cp04495b",
+   "year": "2015",
+   "arxiv_id": "1511.02278v1",
+   "authors": [
+    "Daoyu Zhang",
+    "Minnan Yang",
+    "Shuai Dong"
+   ],
+   "abstract": "Titanium dioxide materials have been studied intensively and extensively due to photocatalytic applications. A long-standing open question is the energy band alignment of rutile and anatase TiO2 phases, which can affect the photocatalytic process in the composite system. There are basically two contradictory viewpoints about the alignment of these two TiO2 phases supported by respective experiments: 1) straddling type and 2) staggered type. In this work, our DFT plus U calculations find that the perfect rutile (110) and anatase (101) surfaces have the straddling type band alignment, whereas th",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1039/c5cp04495b",
+   "crossref_title": "Electric-dipole effect of defects on the energy band alignment of rutile and anatase TiO\n                    <sub>2</sub>"
+  },
+  {
+   "title": "Ethylene glycol-mediated synthesis of nanoporous anatase TiO2 rods and rutile TiO2 self-assembly chrysanthemums",
+   "doi": null,
+   "year": "2011",
+   "arxiv_id": "1112.5231v2",
+   "authors": [
+    "Quanjun Li",
+    "Bingbing Liu",
+    "Yingai Li",
+    "Ran Liu",
+    "Xianglin Li"
+   ],
+   "abstract": "Nanoporous anatase TiO2 rods and rutile TiO2 chrysanthemums were successfully synthesized via a simple ethylene glycol-mediated synthesis route. Their morphologies, phase compositions and components were characterized by SEM, TEM, Raman and IR, respectively. The results show that a self-assembly growth takes place in the calcination under vacuum, which makes the titanium glycolate rods transform into rutile TiO2/C chrysanthemums rather than anatase TiO2 rods. It also indicates that the carbon plays an important role in the phase transition process which promotes the phase transition to rutile ",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Density functional characterization of the antiferromagnetism in oxygen-deficient anatase and rutile TiO2",
+   "doi": "10.1103/PhysRevB.81.033202",
+   "year": "2009",
+   "arxiv_id": "0910.5302v1",
+   "authors": [
+    "Kesong Yang",
+    "Ying Dai",
+    "Baibiao Huang",
+    "Yuanping Feng"
+   ],
+   "abstract": "We present theoretical evidence for local magnetic moments on Ti3+ ions in oxygen-deficient anatase and rutile TiO2 observed in a recent experiment [S. Zhou, et al., Phys. Rev. B 79, 113201 (2009)]. Results of our first-principles GGA+U calculations reveal that an oxygen vacancy converts two Ti4+ ions to two Ti3+ ions in anatase phase, which results in a local magnetic moment of 1.0 $\u03bc_B$ per Ti3+. The two Ti3+ ions, however, form a stable antiferromagnetic state, and similar antiferromagnetism is also observed in oxygen-deficient rutile phase TiO2. The calculated results are in good agreement",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Observation of vacancy-related polaron states at the surface of anatase and rutile TiO2 by high-resolution photoelectron spectroscopy",
+   "doi": null,
+   "year": "2014",
+   "arxiv_id": "1406.3385v1",
+   "authors": [
+    "Mark J. Jackmana",
+    "Peter De\u00e1k",
+    "Karen L. Syres",
+    "Johan Adell",
+    "Balasubramanian Thiagarajan"
+   ],
+   "abstract": "Defects in the surface region of a reducible oxide, as TiO2, have a profound effect on applications, while their nature is very much influenced by the possibility of small polaron formation. Here, we probe rutile (110) and anatase (101) single crystals via high-resolution ultraviolet photoelectron spectroscopy and resolve multiple components of the well-known defect state in the band gap. In rutile, we find two at VBM+2.1 eV and VBM+1.4 eV, which we assign to subsurface polaron traps and vacancy-bound states, respectively, confirming the predicted partial suppression of polaron formation at hi",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "GaN band gap 3.4 eV": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "DogLayout: Denoising Diffusion GAN for Discrete and Continuous Layout Generation",
+   "doi": null,
+   "year": "2024",
+   "arxiv_id": "2412.00381v1",
+   "authors": [
+    "Zhaoxing Gan",
+    "Guangnan Ye"
+   ],
+   "abstract": "Layout Generation aims to synthesize plausible arrangements from given elements. Currently, the predominant methods in layout generation are Generative Adversarial Networks (GANs) and diffusion models, each presenting its own set of challenges. GANs typically struggle with handling discrete data due to their requirement for differentiable generated samples and have historically circumvented the direct generation of discrete labels by treating them as fixed conditions. Conversely, diffusion-based models, despite achieving state-of-the-art performance across several metrics, require extensive sa",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "SCPAT-GAN: Structural Constrained and Pathology Aware Convolutional Transformer-GAN for Virtual Histology Staining of Human Coronary OCT images",
+   "doi": null,
+   "year": "2023",
+   "arxiv_id": "2307.12138v1",
+   "authors": [
+    "Xueshen Li",
+    "Hongshan Liu",
+    "Xiaoyu Song",
+    "Brigitta C. Brott",
+    "Silvio H. Litovsky"
+   ],
+   "abstract": "There is a significant need for the generation of virtual histological information from coronary optical coherence tomography (OCT) images to better guide the treatment of coronary artery disease. However, existing methods either require a large pixel-wisely paired training dataset or have limited capability to map pathological regions. To address these issues, we proposed a structural constrained, pathology aware, transformer generative adversarial network, namely SCPAT-GAN, to generate virtual stained H&E histology from OCT images. The proposed SCPAT-GAN advances existing methods via a novel",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "diamond band gap 5.5 eV": [
+  {
+   "title": "Universality and optimality of band-gaps in laminated media",
+   "doi": null,
+   "year": "2015",
+   "arxiv_id": "1509.05213v1",
+   "authors": [
+    "Gal Shmuel",
+    "Ram Band"
+   ],
+   "abstract": "We find that the frequency spectra of layered phononic and photonic composites admit a universal struc- ture, independent of the geometry of the periodic-cell and the specific physical properties. We show that this representation extends to highly deformable and multi-physical materials of tunable spectra. The structure is employed to establish universal properties of the corresponding band-gaps, and to rigorously determine their sta- tistical and optimal characteristics. Specifically, we investigate the density of the gaps, their maximal width and expected value. As a result, rules for tailor",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Universality of the momentum band density of periodic networks",
+   "doi": "10.1103/PhysRevLett.111.130404",
+   "year": "2013",
+   "arxiv_id": "1304.6028v1",
+   "authors": [
+    "Ram Band",
+    "Gregory Berkolaiko"
+   ],
+   "abstract": "The momentum spectrum of a periodic network (quantum graph) has a band-gap structure. We investigate the relative density of the bands or, equivalently, the probability that a randomly chosen momentum belongs to the spectrum of the periodic network. We show that this probability exhibits universal properties. More precisely, the probability to be in the spectrum does not depend on the edge lengths (as long as they are generic) and is also invariant within some classes of graph topologies.",
+   "source_api": "arxiv",
+   "verified": true,
+   "provenance": "crossref:10.1103/PhysRevLett.111.130404",
+   "crossref_title": "Universality of the Momentum Band Density of Periodic Networks"
+  },
+  {
+   "title": "Complete hierarchical structure of the spectral bands in the Kohmoto model",
+   "doi": null,
+   "year": "2026",
+   "arxiv_id": "2607.06361v1",
+   "authors": [
+    "Ram Band",
+    "Siegfried Beckus",
+    "Raphael Loewy"
+   ],
+   "abstract": "We study the Kohmoto model, a family of discrete Schr\u00f6dinger operators with Sturmian potentials depending on a frequency and a coupling constant. We prove that, for all non-vanishing coupling constants, all spectral bands admit a hierarchical structure. This structure offers a variety of applications, including a detailed description of the Kohmoto butterfly and a central step towards the resolution of the dry ten Martini problem for Sturmian Hamiltonians, which we carry out in a subsequent work.",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+   "doi": "10.1086/178211",
+   "year": "1996",
+   "arxiv_id": "9607054v1",
+   "authors": [
+    "Lyle Ford",
+    "David Band"
+   ],
+   "abstract": "Many gamma-ray burst counterpart searches are being conducted in the optical-UV band. To both predict detectability and understand the meaning of any detections or upper limits, we extrapolate gamma-ray spectra from 54 bright gamma-ray bursts to optical-UV energies. We assume optical emission is concurrent with gamma-ray emission and do not consider quiescent or fading counterparts. We find that the spectrum must be steeper (greater flux at low energy) than a simple extrapolation of the gamma-ray spectrum for more than one simultaneous optical flash to be observable per year by current searche",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  },
+  {
+   "title": "Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
+   "doi": "10.1086/374242",
+   "year": "2002",
+   "arxiv_id": "0212452v2",
+   "authors": [
+    "David L. Band"
+   ],
+   "abstract": "Gamma-ray burst detectors are sensitive at different energies, complicating the comparison of the burst populations that they detect. The instrument teams often report their detector sensitivities in their instruments' energy band. I propose that sensitivities be reported as the threshold peak photon flux F_T over the 1-1000 keV energy band for a specific spectral shape. The primary spectral parameter is E_p, the energy of the maximum E^2 N_E propto nu f_nu. Thus F_T vs. E_p is a useful description of a detector's sensitivity. I find that Swift will be marginally more sensitive than BATSE for ",
+   "source_api": "arxiv",
+   "verified": false,
+   "provenance": "arxiv (unverified)"
+  }
+ ],
+ "mp_mined_lit_anchors": {
+  "LiF": {
+   "pubchem_cid": 224478,
+   "inchikey": "PQXKHYXIUOZZFA-UHFFFAOYSA-M",
+   "gap_measured_eV_lit": "~14 (VUV-transparent; commonly cited ~14.2)",
+   "n_D_lit": 1.3915,
+   "eps_static_lit": 9.0,
+   "eps_static_source": "Andeen, Fontanella, Schuele, Phys. Rev. B 2, 5068 (1970), doi:10.1103/PhysRevB.2.5068",
+   "kappa_lit_W_mK": "~10-14 (single crystal 300 K, lit. range)",
+   "n_550nm_lit": "~1.39 (n_D 1.3915 -> n(550nm) approx 1.39)",
+   "E_bd": "not certified in AMDE (no measured/calculated evidence logged)",
+   "mobility": "doping branch not evaluated",
+   "fetched": "2026-12-06 via en.wikipedia.org/wiki/Lithium_fluoride (CAS 7789-24-4)"
+  }
+ }
 }

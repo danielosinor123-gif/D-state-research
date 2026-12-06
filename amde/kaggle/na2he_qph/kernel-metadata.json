@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/na2he-enthalpy",
+  "title": "Na2He Enthalpy",
+  "code_file": "na2he_enthalpy.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}
