@@ -1359,3 +1359,15 @@
 | AMDE-11354 | Fe2SiP2S | template (pyxtal-sg1) | REJECTED | hull 19.319 > hull_max 0.3 |
 | AMDE-11355 | Al2SiC2S | template (pyxtal-sg1) | PASSED L3 (evaluated) |  |
 | AMDE-11356 | MgFe2CO | template (pyxtal-sg2) | REJECTED | e_form +2.705 > eform_min -0.05 |
+| AMDE-11357 | Fe2PN3 | template (pyxtal-sg191) | REJECTED | lindemann 0.699 > 0.25 |
+| AMDE-11358 | FeP2CO4 | template (pyxtal-sg191) | REJECTED | lindemann 4.994 > 0.25 |
+| AMDE-11359 | FePNO | template (pyxtal-sg1) | REJECTED | hull 13.982 > hull_max 0.3 |
+| AMDE-11360 | NaFe4P2N | template (pyxtal-sg191) | REJECTED | lindemann 0.390 > 0.25 |
+| AMDE-11361 | MgFe3P2S | template (pyxtal-sg1) | REJECTED | hull 16.433 > hull_max 0.3 |
+| AMDE-11362 | P2CS4O | template (pyxtal-sg2) | REJECTED | lindemann 0.649 > 0.25 |
+| AMDE-11363 | Al3FePC2 | template (pyxtal-sg191) | REJECTED | lindemann 1.591 > 0.25 |
+| AMDE-11364 | FeP2CS4 | template (pyxtal-sg1) | REJECTED | hull 15.489 > hull_max 0.3 |
+| AMDE-11365 | FeB2SO3 | template (pyxtal-sg191) | REJECTED | lindemann 0.432 > 0.25 |
+| AMDE-11366 | NaFe2NO2 | template (pyxtal-sg191) | REJECTED | e_form +1.679 > eform_min -0.05 |
+| AMDE-11367 | Ca2FePC | template (pyxtal-sg1) | REJECTED | hull 10.951 > hull_max 0.3 |
+| AMDE-11368 | FeSi2(NO)2 | template (pyxtal-sg1) | REJECTED | hull 0.352 > hull_max 0.3 |
