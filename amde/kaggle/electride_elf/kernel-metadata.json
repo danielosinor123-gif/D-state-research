@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-electride-elf-v2",
-  "title": "Lane E Electride ELF v2",
-  "code_file": "el_elfcheck.py",
+  "id": "danielvking/lane-e-electride-elf-v3-mp-structure",
+  "title": "Lane E Electride ELF v3 MP Structure",
+  "code_file": "el_mp_structure.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,

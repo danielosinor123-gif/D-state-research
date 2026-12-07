@@ -32,8 +32,19 @@ from ase.build import bulk
 from ase import Atoms
 import numpy as np
 
-with open(os.path.join(HERE, "ca2n_mp_structure.json"), encoding="utf-8") as f:
-    MPST = json.load(f)
+# Materials Project Ca2N (mp-aaaaadzi), PBE-optimized structure, embedded verbatim
+# (fetched 2026-12-07 via MP API; avoids shipping auxiliary files with the kernel)
+MPST = {
+    "lattice": {"matrix": [[3.54380788, 0.05080343, 5.75038342],
+                            [1.66798365, 3.12713692, 5.75038342],
+                            [0.08331738, 0.05080343, 6.75415062]],
+                "volume": 72.25507488744009},
+    "sites": [
+        {"species": [{"element": "Ca"}], "abc": [0.73141, 0.73141, 0.73141]},
+        {"species": [{"element": "Ca"}], "abc": [0.26859, 0.26859, 0.26859]},
+        {"species": [{"element": "N"}], "abc": [0.0, 0.0, 0.0]},
+    ],
+}
 MP_LAT = np.array(MPST["lattice"]["matrix"])
 MP_SITES = [(s["species"][0]["element"], np.array(s["abc"])) for s in MPST["sites"]]
 
