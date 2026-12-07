@@ -1396,3 +1396,5 @@
 | AMDE-11391 | Al4FePC3 | template (pyxtal-sg191) | REJECTED | lindemann 0.609 > 0.25 |
 | AMDE-11392 | SiP2S3O4 | template (pyxtal-sg2) | REJECTED | lindemann 0.461 > 0.25 |
 | AMDE-11393 | CaAl2SO3 | template (pyxtal-sg191) | REJECTED | e_form -0.028 > eform_min -0.05 |
+| AMDE-11394 | BP2S3N | template (pyxtal-sg191) | REJECTED | lindemann 2.075 > 0.25 |
+| AMDE-11395 | SiPCN | template (pyxtal-sg2) | REJECTED | lindemann 2.162 > 0.25 |
