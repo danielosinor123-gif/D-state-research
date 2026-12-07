@@ -18,3 +18,4 @@ Per finalist (Pareto front): which Level-5 calculations exist in the DB/kernel o
 | AMDE-10578 | Mg3FeN3 | pending | pending | pending | pending | pending |
 | AMDE-10800 | MgCSO2 | pending | pending | pending | pending | pending |
 | AMDE-11054 | NaSi3CN3 | pending | pending | pending | pending | pending |
+| AMDE-11344 | CaZn2CO | pending | pending | pending | pending | pending |
