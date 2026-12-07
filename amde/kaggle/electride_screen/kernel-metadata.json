@@ -1,17 +1,13 @@
-﻿{
-    "competition_sources":  [
-
-                            ],
-    "id":  "danielvking/lane-e-electride-bands",
-    "enable_gpu":  false,
-    "kernel_type":  "script",
-    "dataset_sources":  [
-
-                        ],
-    "enable_tpu":  false,
-    "is_private":  true,
-    "enable_internet":  true,
-    "language":  "python",
-    "title":  "Lane E Electride Bands",
-    "code_file":  "el_bands.py"
+{
+  "id": "danielvking/lane-e-electride-bands",
+  "title": "Lane E Electride Bands",
+  "code_file": "el_bands.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
 }
