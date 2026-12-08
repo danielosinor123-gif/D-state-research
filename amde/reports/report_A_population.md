@@ -1471,3 +1471,6 @@
 | AMDE-11466 | Al2PC2N | template (pyxtal-sg16) | REJECTED | lindemann 2.556 > 0.25 |
 | AMDE-11467 | Na3Mg2CN | template (pyxtal-sg25) | REJECTED | e_form +0.943 > eform_min -0.05 |
 | AMDE-11468 | NaPS2O | template (pyxtal-sg16) | REJECTED | lindemann 0.961 > 0.25 |
+| AMDE-11469 | TiFePN | template (pyxtal-sg2) | REJECTED | lindemann 1.396 > 0.25 |
+| AMDE-11470 | FeBPN | template (pyxtal-sg25) | REJECTED | lindemann 0.942 > 0.25 |
+| AMDE-11471 | MgFe2PN | template (pyxtal-sg2) | REJECTED | lindemann 1.535 > 0.25 |
