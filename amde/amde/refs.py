@@ -18,6 +18,8 @@ ELEMENT_E_REF = {
     "H": 2.268, "B": 5.81, "C": 7.37, "N": 4.92, "O": 2.58, "Al": 3.39,
     "Mg": 1.51, "Ca": 1.84, "Na": 1.11, "Si": 4.63, "P": 3.26, "S": 2.87,
     "Ti": 4.85, "Fe": 4.28, "Zn": 1.35,
+    # 2026-12-08 additions (NIST-JANAF cohesive energies of standard phases, eV/atom):
+    "Li": 1.63, "K": 0.93, "Ba": 1.90, "Sr": 1.72, "F": 0.80, "Cl": 1.26,
 }
 
 # Experimental standard formation enthalpies of benchmark compounds, eV per formula unit
@@ -40,8 +42,9 @@ def mlff_element_refs(backend) -> dict:
     import os
     if os.path.exists(_MLFF_REF_CACHE):
         import json
+        from amde.space import ELEMENTS
         d = json.load(open(_MLFF_REF_CACHE))
-        if d.get("backend") == backend.name:
+        if d.get("backend") == backend.name and set(ELEMENTS) <= set(d["refs"]):
             return d["refs"]
     from ase import Atoms
     from ase.build import bulk
@@ -57,6 +60,9 @@ def mlff_element_refs(backend) -> dict:
         "Si": bulk("C", "diamond", a=3.567, cubic=True),  # placeholder replaced below
         "Ti": bulk("Ti", "hcp", a=2.95, c=4.68), "Fe": bulk("Fe", "bcc", a=2.87),
         "Zn": bulk("Zn", "hcp", a=2.66, c=4.95),
+        # 2026-12-08 additions (standard phases, experimental lattice constants):
+        "Li": bulk("Li", "bcc", a=3.51), "K": bulk("K", "bcc", a=5.25),
+        "Ba": bulk("Ba", "bcc", a=5.02), "Sr": bulk("Sr", "fcc", a=6.08),
     }
     solids["Si"] = bulk("Si", "diamond", a=5.431, cubic=True)
     # graphite C
@@ -80,6 +86,12 @@ def mlff_element_refs(backend) -> dict:
     # MACE-MP handles these small molecules; halogens are the known pathological case)
     refs["P"] = per_atom(mol("P4", [[0, 0, 0], [2.2, 0, 0], [1.1, 1.9, 0], [1.1, 0.63, 1.85]], cell=25.0))
     refs["S"] = per_atom(mol("S2", [[0, 0, 0], [0, 0, 1.89]]))
+    # 2026-12-08 halogen refs: F2/Cl2 molecules (standard reference states). MACE-MP is
+    # known-weak on halogen molecules, so these refs are MLFF-vs-MLFF consistent but the
+    # absolute accuracy is validated against NIST cohesive energies (ELEMENT_E_REF) in
+    # benchmarks; formation energies involving F/Cl carry that caveat in provenance.
+    refs["F"] = per_atom(mol("F2", [[0, 0, 0], [0, 0, 1.41]]))
+    refs["Cl"] = per_atom(mol("Cl2", [[0, 0, 0], [0, 0, 1.99]]))
     # B12 icosahedron
     phi = (1 + 5 ** 0.5) / 2
     verts = [(0, 1, phi), (0, -1, phi), (0, 1, -phi), (0, -1, -phi),
