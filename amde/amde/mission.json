@@ -23,10 +23,10 @@
   "benchmarks": ["AlN", "hBN", "cBN", "Al2O3", "MgO", "SiO2"],
   "screens": {"eform_min": -0.05, "hull_max": 0.30, "lind_max": 0.25, "relax_steps": 200, "md_steps": 40, "md_T": 600.0},
   "generation": {
-    "max_per_generator": 60,
-    "max_atoms": 20,
-    "pyxtal_sgs": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 25, 29, 31, 33, 36, 38, 43, 55, 59, 60, 61, 62, 63, 70, 74, 82, 88, 142, 148, 160, 161, 166, 167, 176, 191, 194, 198, 206, 213, 215, 216, 225, 227, 228, 229, 230],
-    "n_elements_per_crystal": [2, 3, 4],
-    "note": "2026-12-07: widened after yield decay (batches 54-56 gave 0-3 fresh candidates/seed); targets unchanged"
+    "max_per_generator": 80,
+    "max_atoms": 24,
+    "pyxtal_sgs": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 25, 26, 29, 31, 33, 34, 36, 38, 43, 44, 46, 55, 59, 60, 61, 62, 63, 65, 69, 70, 71, 74, 82, 88, 141, 142, 148, 160, 161, 164, 166, 167, 176, 191, 194, 198, 206, 213, 215, 216, 225, 227, 228, 229, 230],
+    "n_elements_per_crystal": [2, 3, 4, 5],
+    "note": "2026-12-08: widened again after yield decay (batches 65-71 gave 2-7 fresh/seed); 2026-12-07 widening kept; targets unchanged"
   }
 }
