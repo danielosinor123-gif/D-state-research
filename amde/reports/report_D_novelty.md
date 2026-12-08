@@ -3480,3 +3480,201 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
 - AMDE-11733 K2SiPN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11734 BaMg3SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11735 Sr4SN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11736 CCl4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11737 Li4NCl: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11738 CaZnSF2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11739 ZnPCCl3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11740 NaAlCl4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11741 BaSrCl4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11742 LiP2CCl3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11743 SrPCl4F3: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11744 Ba2SiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11745 BaMg2CF2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11746 MgTi(ClF2)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11747 BaCaCl4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11748 LiZnN: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11749 LiCl: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-11750 B2PCl3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11751 SrLi2NCl: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11752 NaFeF4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11753 TiNCl: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11754 NaSiS2F: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11755 Ba2SF2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11756 Zn3CF2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11757 Li3ZnCCl: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11758 NaCCl4F: **category 4** - medium (predicted, stable vs hull, has predicted properties; DB absence is not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11759 Sr3CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11760 KSrOF: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11761 ZnSiNF3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11762 Sr2TiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11763 Zn2PF: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11764 COF2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11765 Ba(ZnN)2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-11766 Ba(PC)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11767 K2MgC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11768 Ba2SrP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11769 ZnFeCCl: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11770 NaFe2CF: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11771 LiSiOF3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11772 Sr2Cl2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11773 Fe3C2Cl: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11774 BaNaP: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11775 Zn3CCl2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11776 K4Na2PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11777 SrTiS3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11778 TiFeClO3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11779 K2SiS3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11780 K2SrPCl: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11781 SrPN2Cl: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11782 SrCaCl4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11783 Li3AlP2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11784 K2BaC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11785 Ba3CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11786 Mg2NCl: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11787 Sr2ZnP2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11788 Li3OF: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11789 Li2SiN2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11790 Sr3CS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11791 NaP(ClO)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11792 BaFeNO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11793 CaTi(Cl2F)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11794 LiAl2PC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11795 SiPF: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11796 K3AlPN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11797 KTiPF2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11798 Fe2PCl3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11799 KTi2N3: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11800 KPN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11801 KBCl4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11802 NaPCl3F: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11803 MgFeNCl2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11804 NaBCl4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11805 Ca2SF2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11806 TiFeNF4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11807 BP(NCl)2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11808 KSrSF: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11809 LiZn2CCl: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11810 K2FeO2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11811 SrZnCl2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11812 ZnFe2CF2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11813 LiFeC: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11814 BaMgO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11815 SrMgO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-11816 BaSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11817 SrSiC2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11818 BaAlN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11819 SrAlN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11820 BaAlO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11821 SrAlO3: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-11822 BaSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11823 SrSiS4: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-31824 LiAlO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
+- AMDE-31825 LiBO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-31826 LiFeO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 9 entries with this formula
+- AMDE-31827 KAlO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
+- AMDE-31828 KBO2: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-31829 Ba2SiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula
+- AMDE-31830 Ba2TiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 3 entries with this formula
+- AMDE-31831 Sr2SiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 2 entries with this formula
+- AMDE-31832 Sr2TiO4: **category 2** - known composition; structure novelty needs structure-level DB check
+    - Materials Project has 1 entries with this formula

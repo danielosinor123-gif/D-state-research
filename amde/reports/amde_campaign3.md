@@ -1,12 +1,13 @@
 # AMDE initial campaign report
 
-stats: {'evaluated': 32} | pareto candidates: 15 | elapsed 0s
+stats: {'evaluated': 34} | pareto candidates: 16 | elapsed 0s
 
 Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, n; minimize k_ext; maximize kappa. All property values are SURROGATE/EXTRAPOLATED unless noted; see provenance in amde.db / amde_campaign.json.
 
 | id | formula | template | gap eV | n | eps_s | Ebd MV/cm | k_ext | kappa W/mK | Eform eV/a | hull eV/a |
 |---|---|---|---|---|---|---|---|---|---|---|
 | AMDE-10110 | Ca2ZnN2 | pyxtal-sg1 | -0.00 | 6.07 | 45.1 | -0.0 | 0.50 | 0.0 | -0.293 | 0.293 |
+| AMDE-11774 | BaNaP | pyxtal-sg6 | 1.06 | -5.41 | 31.8 | 1.6 | 0.50 | 0.0 | -0.227 | 0.227 |
 | AMDE-10139 | AlZnN2 | alloy-on-AlN | 1.14 | 4.53 | 23.0 | 1.7 | 0.50 | 0.0 | -0.457 | 0.261 |
 | AMDE-10086 | MgFeO2 | alloy-on-MgO | 0.24 | 2.41 | 14.3 | 0.4 | 0.50 | 0.0 | -1.270 | 0.082 |
 | AMDE-11054 | NaSi3CN3 | pyxtal-sg2 | 0.46 | 1.94 | 12.2 | 0.7 | 0.50 | 0.0 | -0.137 | 0.137 |
