@@ -1474,3 +1474,6 @@
 | AMDE-11469 | TiFePN | template (pyxtal-sg2) | REJECTED | lindemann 1.396 > 0.25 |
 | AMDE-11470 | FeBPN | template (pyxtal-sg25) | REJECTED | lindemann 0.942 > 0.25 |
 | AMDE-11471 | MgFe2PN | template (pyxtal-sg2) | REJECTED | lindemann 1.535 > 0.25 |
+| AMDE-11472 | Ca3FePN2 | template (pyxtal-sg191) | REJECTED | lindemann 0.873 > 0.25 |
+| AMDE-11473 | Zn2FeCS | template (pyxtal-sg2) | REJECTED | e_form +6.794 > eform_min -0.05 |
+| AMDE-11474 | ZnFe2CS2 | template (pyxtal-sg3) | REJECTED | lindemann 0.473 > 0.25 |

@@ -2699,11 +2699,11 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
 - AMDE-11342 SiB2C2O: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
 - AMDE-11343 ZnFePO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+    - MP unreachable or no API key - MP leg contributed no evidence
 - AMDE-11344 CaZn2CO: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+    - MP unreachable or no API key - MP leg contributed no evidence
 - AMDE-11345 NaAl2PS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
-    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+    - MP unreachable or no API key - MP leg contributed no evidence
 - AMDE-11346 Mg2TiSN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
 - AMDE-11347 Zn3BPN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
@@ -2955,4 +2955,10 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
 - AMDE-11470 FeBPN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
 - AMDE-11471 MgFe2PN: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11472 Ca3FePN2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11473 Zn2FeCS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11474 ZnFe2CS2: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
