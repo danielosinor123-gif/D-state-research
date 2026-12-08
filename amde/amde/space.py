@@ -12,12 +12,14 @@ from dataclasses import dataclass, field
 
 from pymatgen.core import Composition, Structure
 
-ELEMENTS = ["B", "C", "N", "O", "Al", "Mg", "Ca", "Na", "Si", "P", "S", "Ti", "Fe", "Zn"]
+ELEMENTS = ["B", "C", "N", "O", "Al", "Mg", "Ca", "Na", "Si", "P", "S", "Ti", "Fe", "Zn",
+            "Li", "F", "K", "Cl", "Ba", "Sr"]  # 2026-12-08: +6 cost-gate-clean elements (halides/alkali/alkaline-earth) after composition-space saturation
 
 # typical oxidation states used for role assignment (grounded in common chemistry)
 OXI = {
     "Na": [1], "Mg": [2], "Ca": [2], "Zn": [2], "Al": [3], "B": [3], "Fe": [2, 3],
     "Si": [4], "Ti": [4], "P": [5, 3, -3], "C": [-4, 4], "N": [-3], "O": [-2], "S": [-2],
+    "Li": [1], "K": [1], "Ba": [2], "Sr": [2], "F": [-1], "Cl": [-1],
 }
 
 # Shannon ionic radii (Angstrom) for CN=6 where applicable; used for radius-ratio filters
@@ -25,12 +27,14 @@ RADIUS = {
     "Na": 1.02, "Mg": 0.72, "Ca": 1.00, "Zn": 0.74, "Al": 0.535, "B": 0.27,
     "Fe2": 0.78, "Fe3": 0.645, "Si": 0.40, "Ti": 0.605, "P5": 0.38, "C4": 0.16,
     "N": 1.46, "O": 1.40, "S": 1.84, "P3": 0.44,
+    "Li": 0.76, "K": 1.38, "Ba2": 1.35, "Sr2": 1.18, "F": 1.33, "Cl": 1.81,
 }
 
 # electronegativity (Pauling) - plausibility filter
 CHI = {"B": 2.04, "C": 2.55, "N": 3.04, "O": 3.44, "Al": 1.61, "Mg": 1.31,
        "Ca": 1.00, "Na": 0.93, "Si": 1.90, "P": 2.19, "S": 2.58, "Ti": 1.54,
-       "Fe": 1.83, "Zn": 1.65}
+       "Fe": 1.83, "Zn": 1.65, "Li": 0.98, "F": 3.98, "K": 0.82, "Cl": 3.16,
+       "Ba": 0.89, "Sr": 0.95}
 
 
 @dataclass(frozen=True)

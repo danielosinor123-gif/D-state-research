@@ -1,7 +1,7 @@
 {
   "name": "AMDE discovery mission v2 (directive 2026-12-02)",
   "comment": "Aspirational screening targets per directive section 2 - NOT claims of physical feasibility. gap>=7 eV + mobility>=100 cm2/Vs cannot hold intrinsically; mobility is a doping-branch objective only (directive 5E).",
-  "elements": ["B", "C", "N", "O", "Al", "Mg", "Ca", "Na", "Si", "P", "S", "Ti", "Fe", "Zn"],
+  "elements": ["B", "C", "N", "O", "Al", "Mg", "Ca", "Na", "Si", "P", "S", "Ti", "Fe", "Zn", "Li", "F", "K", "Cl", "Ba", "Sr"],
   "targets": {
     "gap_eV": {"min": 7.0, "unit": "eV", "aspirational": true},
     "eps_static": {"min": 20.0, "unit": "-", "aspirational": true},
@@ -27,6 +27,6 @@
     "max_atoms": 24,
     "pyxtal_sgs": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 25, 26, 29, 31, 33, 34, 36, 38, 43, 44, 46, 55, 59, 60, 61, 62, 63, 65, 69, 70, 71, 74, 82, 88, 141, 142, 148, 160, 161, 164, 166, 167, 176, 191, 194, 198, 206, 213, 215, 216, 225, 227, 228, 229, 230],
     "n_elements_per_crystal": [2, 3, 4, 5],
-    "note": "2026-12-08: widened again after yield decay (batches 65-71 gave 2-7 fresh/seed); 2026-12-07 widening kept; targets unchanged"
+    "note": "2026-12-08: element pool widened +6 cost-gate-clean (Li,F,K,Cl,Ba,Sr) after composition-space saturation (batch 72: 0 fresh pyxtal of 4800 attempts, all dups); 2026-12-07 widening kept; targets unchanged"
   }
 }

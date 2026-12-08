@@ -1494,3 +1494,4 @@
 | AMDE-11489 | Ca3FeP2N | template (pyxtal-sg191) | REJECTED | lindemann 3.436 > 0.25 |
 | AMDE-11490 | Mg2FePN | template (pyxtal-sg1) | REJECTED | hull 11.381 > hull_max 0.3 |
 | AMDE-11491 | PCNO3 | template (pyxtal-sg10) | REJECTED | e_form +3405.038 > eform_min -0.05 |
+| AMDE-11492 | FeP2(SO2)2 | template (pyxtal-sg3) | REJECTED | hull 14.048 > hull_max 0.3 |
