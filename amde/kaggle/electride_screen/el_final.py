@@ -1,7 +1,7 @@
 """Lane E final: electride screen via pp.x delta-rho cubes (the observable that works).
 
-For each candidate: SCF at prototype structure → pp.x plot_num=9 (rho - atomic superposition)
-→ in-kernel analysis: find max delta-rho, its distance from nearest atom, and ratio vs control.
+For each candidate: SCF at prototype structure â†’ pp.x plot_num=9 (rho - atomic superposition)
+â†’ in-kernel analysis: find max delta-rho, its distance from nearest atom, and ratio vs control.
 
 Controls gate: Ca2N (known electride) must show interstitial delta-rho;
 CaO (ionic) must not. If controls fail, nothing is read.
@@ -295,7 +295,7 @@ def parse_cube_maxima(cube_path, top_n=5):
     # atoms may be at absolute positions while grid starts at (0,0,0)
     # we need to find the offset by matching the grid extent to the cell
     # simplest: just compute max values and their grid coords
-    flat_idx = flat.argsort()[::-1][:top_n]
+    flat_idx = np.array(flat).flatten().argsort()[::-1][:top_n]
     maxima = []
     for f in flat_idx:
         i = f // (n1 * n2)
@@ -319,7 +319,7 @@ log(f"Total candidates: {len(ALL_NAMES)}")
 
 for name in ALL_NAMES:
     comp = COMPOSITIONS[name]
-    symbols, scaled_pos, cellpar = comp[0], comp[1], comp[2]
+    symbols, scaled_positions, cellpar = comp[0], comp[1], comp[2]
     role = comp[3]
 
     atoms = Atoms(symbols=symbols, scaled_positions=scaled_positions, cell=cellpar, pbc=True)
@@ -344,12 +344,10 @@ for name in ALL_NAMES:
     pp_input = make_pp(9, shared_outdir, f"{name}_drho")
     t0 = time.time()
     cube_path = os.path.join(WORK, f"{name}_drho.cube")
+    # write pp input BEFORE running pp.x
+    with open(os.path.join(WORK, f"pp_{name}_drho.in"), "w") as f:
+        f.write(pp_input)
     try:
-        rr = subprocess.run([f"{QE_BIN}/pp.x", "-inp", f"{WORK}/pp_{name}_drho.in"],
-                            capture_output=True, text=True, timeout=600)
-        # write pp input first
-        with open(os.path.join(WORK, f"pp_{name}_drho.in"), "w") as f:
-            f.write(pp_input)
         rr = subprocess.run([f"{QE_BIN}/pp.x", "-inp", f"{WORK}/pp_{name}_drho.in"],
                             capture_output=True, text=True, timeout=600)
         pp_ok = rr.returncode == 0
