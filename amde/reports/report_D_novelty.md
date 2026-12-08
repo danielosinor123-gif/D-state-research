@@ -2976,3 +2976,7 @@ Categories: 1 known compound, 2 known composition/unexplored structure, 3 predic
     - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
 - AMDE-11481 NaZn2PS: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
     - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11482 SiP2C3S: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
+- AMDE-11483 AlFe3P2N: **category 3** - low-medium (absence from searched DBs only; not proof of novelty)
+    - MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty
