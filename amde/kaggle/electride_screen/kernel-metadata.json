@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-electride-final-v3",
-  "title": "Lane E Electride Final v3",
-  "code_file": "el_final.py",
+  "id": "danielvking/lane-e-subsceen-batch-1",
+  "title": "Lane E Subsceen Batch 1",
+  "code_file": "el_subscreen_batch1.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,
