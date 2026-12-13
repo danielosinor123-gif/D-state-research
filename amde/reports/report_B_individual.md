@@ -4,7 +4,7 @@ Best value per property among evaluated candidates (SURROGATE/CALCULATED unless 
 
 - **breakdown_MV_per_cm**: best = 9.562 ± ? (Mg4O3, AMDE-10153)
 - **e_above_hull_eV_per_atom**: best = 0.2974 ± ? (Fe2SO2, AMDE-10225)
-- **e_form_eV_per_atom**: best = -0.06452 ± ? (Mg3FeN3, AMDE-10578)
+- **e_form_eV_per_atom**: best = -0.05108 ± ? (Ba3BP3, AMDE-31919)
 - **eps_static**: best = 45.06 ± ? (Ca2ZnN2, AMDE-10110)
 - **gap_eV**: best = 6.263 ± 3.002594112498599 (CaZn2CO, AMDE-11344)
 - **k_ext_below_gap**: best = 0 ± ? (Mg4O3, AMDE-10153)
