@@ -2235,3 +2235,83 @@
 | AMDE-32230 | K2BaS2 | template (pyxtal-sg25) | REJECTED | lindemann 0.518 > 0.25 |
 | AMDE-32231 | SrTi(SCl)2 | template (pyxtal-sg2) | REJECTED | lindemann 0.263 > 0.25 |
 | AMDE-32232 | BaCO3 | template (pyxtal-sg215) | REJECTED | e_form +1.483 > eform_min -0.05 |
+| AMDE-32233 | SrCaCl2O | template (pyxtal-sg16) | REJECTED | e_form +0.195 > eform_min -0.05 |
+| AMDE-32234 | Sr(ZnP)2 | template (pyxtal-sg25) | REJECTED | e_form -0.001 > eform_min -0.05 |
+| AMDE-32235 | K2TiO3 | template (pyxtal-sg6) | REJECTED | lindemann 0.989 > 0.25 |
+| AMDE-32236 | Ba(ZnP)2 | template (pyxtal-sg164) | REJECTED | hull 0.450 > hull_max 0.3 |
+| AMDE-32237 | Sr(LiS)2 | template (pyxtal-sg16) | REJECTED | lindemann 1.699 > 0.25 |
+| AMDE-32238 | Ba(PS2)2 | template (pyxtal-sg25) | REJECTED | e_form +0.226 > eform_min -0.05 |
+| AMDE-32239 | Li3BN2 | template (pyxtal-sg25) | REJECTED | e_form +1.128 > eform_min -0.05 |
+| AMDE-32240 | NaMgCl3 | template (pyxtal-sg6) | REJECTED | hull 0.524 > hull_max 0.3 |
+| AMDE-32241 | Sr(PS2)2 | template (pyxtal-sg3) | REJECTED | hull 0.716 > hull_max 0.3 |
+| AMDE-32242 | MgCSF4 | template (pyxtal-sg6) | REJECTED | lindemann 0.922 > 0.25 |
+| AMDE-32243 | NaCaClF2 | template (pyxtal-sg16) | REJECTED | e_form +0.900 > eform_min -0.05 |
+| AMDE-32244 | Ba3BN3 | template (pyxtal-sg2) | REJECTED | e_form +0.097 > eform_min -0.05 |
+| AMDE-32245 | ZnPNCl4 | template (pyxtal-sg6) | REJECTED | e_form +0.029 > eform_min -0.05 |
+| AMDE-32246 | Li4SiC2 | template (pyxtal-sg1) | REJECTED | e_form +0.433 > eform_min -0.05 |
+| AMDE-32247 | BaSiCS | template (pyxtal-sg6) | REJECTED | e_form +0.135 > eform_min -0.05 |
+| AMDE-32248 | FeCl2 | template (pyxtal-sg6) | REJECTED | hull 0.551 > hull_max 0.3 |
+| AMDE-32249 | Ba4P2S | template (pyxtal-sg6) | REJECTED | hull 0.793 > hull_max 0.3 |
+| AMDE-32250 | Li2CaO2 | template (pyxtal-sg6) | REJECTED | hull 1.019 > hull_max 0.3 |
+| AMDE-32251 | NaP(SF)2 | template (pyxtal-sg3) | REJECTED | lindemann 0.729 > 0.25 |
+| AMDE-32252 | K3LiSO | template (pyxtal-sg25) | REJECTED | hull 0.906 > hull_max 0.3 |
+| AMDE-32253 | Ba3AlP2N | template (pyxtal-sg191) | REJECTED | lindemann 0.732 > 0.25 |
+| AMDE-32254 | NaTiPF2 | template (pyxtal-sg6) | REJECTED | lindemann 0.878 > 0.25 |
+| AMDE-32255 | Ba3FeN3 | template (pyxtal-sg191) | REJECTED | e_form +8.739 > eform_min -0.05 |
+| AMDE-32256 | SrBPO | template (pyxtal-sg25) | REJECTED | lindemann 0.557 > 0.25 |
+| AMDE-32257 | AlP(OF2)2 | template (pyxtal-sg191) | REJECTED | e_form +1.104 > eform_min -0.05 |
+| AMDE-32258 | KMg2NO | template (pyxtal-sg3) | REJECTED | lindemann 0.515 > 0.25 |
+| AMDE-32259 | SrLi2C | template (pyxtal-sg16) | REJECTED | e_form +1.191 > eform_min -0.05 |
+| AMDE-32260 | CaBClF4 | template (pyxtal-sg1) | REJECTED | hull 2.875 > hull_max 0.3 |
+| AMDE-32261 | LiMgCl3 | template (pyxtal-sg1) | REJECTED | hull 1.645 > hull_max 0.3 |
+| AMDE-32262 | BaZn4P2C | template (pyxtal-sg3) | REJECTED | e_form +0.087 > eform_min -0.05 |
+| AMDE-32263 | LiSiO2F | template (pyxtal-sg2) | REJECTED | e_form +1.058 > eform_min -0.05 |
+| AMDE-32264 | K2TiSO2 | template (pyxtal-sg6) | REJECTED | lindemann 0.403 > 0.25 |
+| AMDE-32265 | BaAl2O4 | template (pyxtal-sg6) | REJECTED | hull 0.686 > hull_max 0.3 |
+| AMDE-32266 | CaZnCl4 | template (pyxtal-sg2) | REJECTED | e_form +1.348 > eform_min -0.05 |
+| AMDE-32267 | FeSiP2Cl | template (pyxtal-sg25) | REJECTED | e_form +10.111 > eform_min -0.05 |
+| AMDE-32268 | SrFeC | template (pyxtal-sg10) | REJECTED | e_form +2.297 > eform_min -0.05 |
+| AMDE-32269 | TiFeCF2 | template (pyxtal-sg16) | REJECTED | e_form +3.494 > eform_min -0.05 |
+| AMDE-32270 | Li3AlCS | template (pyxtal-sg2) | REJECTED | e_form +0.414 > eform_min -0.05 |
+| AMDE-32271 | SrAlPF2 | template (pyxtal-sg25) | REJECTED | lindemann 0.471 > 0.25 |
+| AMDE-32272 | TiBCl3O2 | template (pyxtal-sg191) | REJECTED | e_form +209.175 > eform_min -0.05 |
+| AMDE-32273 | KNaCl2 | template (pyxtal-sg3) | REJECTED | hull 1.130 > hull_max 0.3 |
+| AMDE-32274 | Li2FeSO | template (pyxtal-sg6) | REJECTED | lindemann 0.475 > 0.25 |
+| AMDE-32275 | Na3SCl | template (pyxtal-sg191) | REJECTED | e_form +4.354 > eform_min -0.05 |
+| AMDE-32276 | K3MgCCl | template (pyxtal-sg3) | REJECTED | e_form +0.295 > eform_min -0.05 |
+| AMDE-32277 | K3CaCF | template (pyxtal-sg16) | REJECTED | e_form +2.101 > eform_min -0.05 |
+| AMDE-32278 | LiTiPF2 | template (pyxtal-sg16) | REJECTED | e_form +0.639 > eform_min -0.05 |
+| AMDE-32279 | Sr(CaP)2 | template (pyxtal-sg1) | REJECTED | hull 1.012 > hull_max 0.3 |
+| AMDE-32280 | KFe2CCl | template (pyxtal-sg3) | REJECTED | e_form +0.922 > eform_min -0.05 |
+| AMDE-32281 | BaZnCl4 | template (pyxtal-sg191) | REJECTED | e_form +0.070 > eform_min -0.05 |
+| AMDE-32282 | Li2ZnO2 | template (pyxtal-sg1) | REJECTED | hull 1.389 > hull_max 0.3 |
+| AMDE-32283 | MgPClF4 | template (pyxtal-sg16) | REJECTED | hull 1.130 > hull_max 0.3 |
+| AMDE-32284 | LiZnCl2F | template (pyxtal-sg2) | REJECTED | e_form +2.300 > eform_min -0.05 |
+| AMDE-32285 | Fe2PF | template (pyxtal-sg25) | REJECTED | e_form +0.635 > eform_min -0.05 |
+| AMDE-32286 | MgFe4P2C | template (pyxtal-sg10) | REJECTED | e_form +0.691 > eform_min -0.05 |
+| AMDE-32287 | BaSi(Cl2F)2 | template (pyxtal-sg6) | REJECTED | lindemann 0.337 > 0.25 |
+| AMDE-32288 | KAl2CF3 | template (pyxtal-sg191) | REJECTED | e_form +6.099 > eform_min -0.05 |
+| AMDE-32289 | BaTiPCl3 | template (pyxtal-sg6) | REJECTED | e_form +0.230 > eform_min -0.05 |
+| AMDE-32290 | BaBCl3O | template (pyxtal-sg10) | REJECTED | hull 1.428 > hull_max 0.3 |
+| AMDE-32291 | Ba3CaN2O | template (pyxtal-sg191) | REJECTED | e_form +0.462 > eform_min -0.05 |
+| AMDE-32292 | BaMg4P2C | template (pyxtal-sg25) | REJECTED | e_form +0.082 > eform_min -0.05 |
+| AMDE-32293 | Sr3FeP2O | template (pyxtal-sg2) | REJECTED | e_form +2.029 > eform_min -0.05 |
+| AMDE-32294 | MgSiCCl2 | template (pyxtal-sg2) | REJECTED | e_form +0.288 > eform_min -0.05 |
+| AMDE-32295 | LiTiPO | template (pyxtal-sg25) | REJECTED | lindemann 1.165 > 0.25 |
+| AMDE-32296 | NaCSCl3 | template (pyxtal-sg25) | REJECTED | e_form +1.838 > eform_min -0.05 |
+| AMDE-32297 | MgTiCF2 | template (pyxtal-sg6) | REJECTED | lindemann 0.459 > 0.25 |
+| AMDE-32298 | Sr3BN3 | template (pyxtal-sg2) | REJECTED | e_form +0.127 > eform_min -0.05 |
+| AMDE-32299 | BaPCl4F3 | template (pyxtal-sg25) | REJECTED | lindemann 14009898.366 > 0.25 |
+| AMDE-32300 | SrB3PC2 | template (pyxtal-sg1) | REJECTED | hull 0.474 > hull_max 0.3 |
+| AMDE-32301 | KBaClF2 | template (pyxtal-sg1) | REJECTED | hull 2.850 > hull_max 0.3 |
+| AMDE-32302 | SrBO2F | template (pyxtal-sg10) | REJECTED | e_form +0.196 > eform_min -0.05 |
+| AMDE-32303 | CaC(ClF2)2 | template (pyxtal-sg3) | REJECTED | lindemann 0.463 > 0.25 |
+| AMDE-32304 | TiZn(OF)2 | template (pyxtal-sg1) | REJECTED | hull 2.188 > hull_max 0.3 |
+| AMDE-32305 | SiPS2F3 | template (pyxtal-sg25) | REJECTED | lindemann 0.304 > 0.25 |
+| AMDE-32306 | Ba2FeCCl2 | template (pyxtal-sg10) | REJECTED | e_form +6.645 > eform_min -0.05 |
+| AMDE-32307 | CaTiCCl2 | template (pyxtal-sg3) | REJECTED | e_form +0.276 > eform_min -0.05 |
+| AMDE-32308 | ZnPCF3 | template (pyxtal-sg2) | REJECTED | e_form +0.612 > eform_min -0.05 |
+| AMDE-32309 | KSr2NCl2 | template (pyxtal-sg25) | REJECTED | e_form +0.031 > eform_min -0.05 |
+| AMDE-32310 | LiTiNCl2 | template (pyxtal-sg10) | REJECTED | e_form +1.676 > eform_min -0.05 |
+| AMDE-32311 | LiMgClO | template (pyxtal-sg6) | REJECTED | hull 1.799 > hull_max 0.3 |
+| AMDE-32312 | ZnFePF2 | template (pyxtal-sg6) | REJECTED | e_form +0.508 > eform_min -0.05 |
