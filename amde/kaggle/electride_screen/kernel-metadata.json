@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-volscan-batch-b-v3",
-  "title": "Lane E Volscan Batch B V3",
-  "code_file": "el_volscan_batchB.py",
+  "id": "danielvking/lane-e-airss-screen-v3",
+  "title": "Lane E Airss Screen V3",
+  "code_file": "el_airss_screen.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,

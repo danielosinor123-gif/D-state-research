@@ -1,6 +1,6 @@
 # AMDE initial campaign report
 
-stats: {'evaluated': 36} | pareto candidates: 16 | elapsed 0s
+stats: {'evaluated': 40} | pareto candidates: 18 | elapsed 0s
 
 Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, n; minimize k_ext; maximize kappa. All property values are SURROGATE/EXTRAPOLATED unless noted; see provenance in amde.db / amde_campaign.json.
 
@@ -8,6 +8,7 @@ Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, 
 |---|---|---|---|---|---|---|---|---|---|---|
 | AMDE-10110 | Ca2ZnN2 | pyxtal-sg1 | -0.00 | 6.07 | 45.1 | -0.0 | 0.50 | 0.0 | -0.293 | 0.293 |
 | AMDE-11774 | BaNaP | pyxtal-sg6 | 1.06 | -5.41 | 31.8 | 1.6 | 0.50 | 0.0 | -0.227 | 0.227 |
+| AMDE-32088 | ZnBSCl3 | pyxtal-sg25 | -0.12 | 4.70 | 28.1 | -0.2 | 0.50 | 0.0 | -0.263 | 0.263 |
 | AMDE-10139 | AlZnN2 | alloy-on-AlN | 1.14 | 4.53 | 23.0 | 1.7 | 0.50 | 0.0 | -0.457 | 0.261 |
 | AMDE-10086 | MgFeO2 | alloy-on-MgO | 0.24 | 2.41 | 14.3 | 0.4 | 0.50 | 0.0 | -1.270 | 0.082 |
 | AMDE-11054 | NaSi3CN3 | pyxtal-sg2 | 0.46 | 1.94 | 12.2 | 0.7 | 0.50 | 0.0 | -0.137 | 0.137 |
@@ -16,6 +17,7 @@ Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, 
 | AMDE-0008 | SiC | zincblende AB | 0.07 | 2.68 | 9.8 | 0.1 | 0.50 | 0.0 | -0.212 | 0.212 |
 | AMDE-10800 | MgCSO2 | pyxtal-sg1 | 0.78 | 2.02 | 9.6 | 1.2 | 0.50 | 0.0 | -0.938 | 0.144 |
 | AMDE-0000 | MgO | rocksalt AB | 0.73 | 1.77 | 9.0 | 1.1 | 0.50 | 0.0 | -2.705 | 0.000 |
+| AMDE-32137 | Mg2Cl2O | pyxtal-sg1 | 1.94 | -2.57 | 8.8 | 2.9 | 0.50 | 0.0 | -1.025 | 0.057 |
 | AMDE-10167 | MgAl11O18 | dop-Mg-on-Al-in-Al2O3 | 0.79 | 1.77 | 8.5 | 1.2 | 0.50 | 0.0 | -2.932 | 0.025 |
 | AMDE-10578 | Mg3FeN3 | pyxtal-sg2 | 4.05 | 2.72 | 8.3 | 5.6 | 0.00 | 0.0 | -0.065 | 0.065 |
 | AMDE-0016 | Al2O3 | corundum A2B3 | 0.78 | 1.77 | 7.8 | 1.2 | 0.50 | 0.0 | -3.029 | 0.000 |

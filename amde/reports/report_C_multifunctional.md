@@ -1,6 +1,6 @@
 # Report C - Multifunctional Pareto front
 
-16 non-dominated of 36 evaluated. Objectives: gap_eV(dir=1); eps_static(dir=1); breakdown_MV_per_cm(dir=1); n_550nm(dir=1); k_ext_below_gap(dir=-1); kappa_W_mK(dir=1); mobility_cm2_Vs(dir=1)
+18 non-dominated of 40 evaluated. Objectives: gap_eV(dir=1); eps_static(dir=1); breakdown_MV_per_cm(dir=1); n_550nm(dir=1); k_ext_below_gap(dir=-1); kappa_W_mK(dir=1); mobility_cm2_Vs(dir=1)
 
 | id | formula | gap_eV | eps_static | breakdown_MV_per_cm | n_550nm | k_ext_below_gap | kappa_W_mK | mobility_cm2_Vs |
 |---|---|---|---|---|---|---|---|---||
@@ -20,3 +20,5 @@
 | AMDE-11054 | NaSi3CN3 | 0.4559 | 12.2 | 0.6838 | 1.94 | 0.5 | 2.051e-05 | n/a |
 | AMDE-11344 | CaZn2CO | 6.263 | 4.544 | 3.362 | 1.538 | 0.5 | 1.542e-05 | n/a |
 | AMDE-11774 | BaNaP | 1.059 | 31.78 | 1.588 | -5.415 | 0.5 | 7.507e-06 | n/a |
+| AMDE-32088 | ZnBSCl3 | -0.1215 | 28.12 | -0.1823 | 4.699 | 0.5 | 1.481e-05 | n/a |
+| AMDE-32137 | Mg2Cl2O | 1.938 | 8.802 | 2.907 | -2.57 | 0.5 | 1.895e-05 | n/a |
