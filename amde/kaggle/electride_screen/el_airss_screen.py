@@ -44,15 +44,20 @@ MP_KEY = "tRdV6jzee5uHL4U5QTkV8YAXX3WgeBJQ"
 # covalent radii (A) for the min-distance constraint
 COV = {"Mg": 1.41, "Ca": 1.76, "Ba": 2.15, "Sr": 1.95, "Y": 1.90, "Sc": 1.70,
        "Gd": 1.96, "La": 2.07, "Ce": 2.04, "Zr": 1.75, "Hf": 1.75,
-       "C": 0.76, "N": 0.71, "O": 0.66}
+       "Ni": 1.24, "Cu": 1.32, "Zn": 1.22, "Cd": 1.44, "Al": 1.21, "Ga": 1.22,
+       "Mn": 1.39, "C": 0.76, "N": 0.71, "O": 0.66}
 
 CANDS = {
-    "Ca2C": ("Ca", "C", ["Ca", "CaC2"]),
-    "Mg2C": ("Mg", "C", ["Mg", "MgC2"]),
-    "Ba2C": ("Ba", "C", ["Ba", "BaC2", "BaC6"]),
-    "Y2N":  ("Y", "N", ["Y", "YN"]),
-    "Zr2C": ("Zr", "C", ["Zr", "ZrC"]),
-    "Hf2C": ("Hf", "C", ["Hf", "HfC"]),
+    "Sc2N": ("Sc", "N", ["Sc", "ScN"]),
+    "Sc2O": ("Sc", "O", ["Sc", "Sc2O3"]),
+    "Ni2N": ("Ni", "N", ["Ni", "Ni3N"]),
+    "Cu2C": ("Cu", "C", ["Cu", "Cu2O"]),
+    "Zn2N": ("Zn", "N", ["Zn", "Zn3N2"]),
+    "Cd2N": ("Cd", "N", ["Cd", "Cd3N2"]),
+    "Al2N": ("Al", "N", ["Al", "AlN"]),
+    "Al2C": ("Al", "C", ["Al", "Al4C3"]),
+    "Ga2N": ("Ga", "N", ["Ga", "GaN"]),
+    "Mn2C": ("Mn", "C", ["Mn", "Mn3C"]),
 }
 NRAND = 4                      # random structures per candidate
 VOLSCALES = [0.75, 0.90, 1.00, 1.10]
@@ -136,7 +141,7 @@ def find_upf_any(el):
     return cands[0]
 
 
-for el in ["Mg", "Ca", "Ba", "Sr", "Sc", "Y", "Gd", "La", "Ce", "Zr", "Hf", "C", "N", "O"]:
+for el in ["Mg", "Ca", "Ba", "Sr", "Sc", "Y", "Gd", "La", "Ce", "Zr", "Hf", "Ni", "Cu", "Zn", "Cd", "Al", "Ga", "Mn", "C", "N", "O"]:
     p = find_upf_any(el)
     if p:
         import shutil
