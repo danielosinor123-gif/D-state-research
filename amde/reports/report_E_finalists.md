@@ -22,3 +22,5 @@ Per finalist (Pareto front): which Level-5 calculations exist in the DB/kernel o
 | AMDE-11774 | BaNaP | pending | pending | pending | pending | pending |
 | AMDE-32088 | ZnBSCl3 | pending | pending | pending | pending | pending |
 | AMDE-32137 | Mg2Cl2O | pending | pending | pending | pending | pending |
+| AMDE-32408 | BaZn2CO | pending | pending | pending | pending | pending |
+| AMDE-32427 | LiP(SCl)2 | pending | pending | pending | pending | pending |
