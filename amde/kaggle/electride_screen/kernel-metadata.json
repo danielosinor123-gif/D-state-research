@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-airss-batch-2",
-  "title": "Lane E Airss Batch 2",
-  "code_file": "el_airss_screen.py",
+  "id": "danielvking/lane-e-list-pseudos-v4",
+  "title": "Lane E List Pseudos V4",
+  "code_file": "el_list_pseudos.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,
