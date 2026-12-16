@@ -43,8 +43,8 @@ sh("curl -fsSL -o /tmp/mm.tar.bz2 "
 sh("cd /tmp && tar -xjf mm.tar.bz2 bin/micromamba", timeout=300, check=True)
 
 # install each library separately so one bad name cannot kill all of them
-for lib in ["sssp", "pslibrary", "gbrv"]:
-    r = sh(f"/tmp/bin/micromamba create -y -p /opt2/qe -c conda-forge qe {lib} "
+for lib in ["sssp", "pslibrary"]:
+    r = sh(f"/tmp/bin/micromamba create -y -p /opt/qe -c conda-forge qe {lib} "
            f"> /tmp/mm_{lib}.log 2>&1", timeout=3600)
     if r.returncode != 0:
         log(f"  *** library {lib} FAILED; see /tmp/mm_{lib}.log ***")
@@ -56,7 +56,7 @@ log(f"micromamba prep done in {time.time()-T0:.0f}s")
 found = {}
 n = 0
 scanned = []
-for root, dirs, files in os.walk("/opt2"):
+for root, dirs, files in os.walk("/opt"):
     for f in files:
         if f.lower().endswith(".upf"):
             n += 1
