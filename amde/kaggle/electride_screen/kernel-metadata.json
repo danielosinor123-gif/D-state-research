@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-alybc-hull-v6",
-  "title": "Lane E Alybc Hull V6",
-  "code_file": "el_alybc_hull.py",
+  "id": "danielvking/lane-e-alybc-hull-fresh",
+  "title": "Lane E Alybc Hull Fresh",
+  "code_file": "el_alybc_hull_v7.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,

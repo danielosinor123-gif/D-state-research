@@ -5142,6 +5142,91 @@
     "note": "relax parse failed; SCF/HSE use the MLFF geometry (caveat recorded)"
    },
    "provenance": "CALCULATED (Quantum ESPRESSO 7.6, Kaggle CPU, private kernel)"
+  },
+  "danielvking/amde-qe-v17-cazn2co-r1": {
+   "run": "v17",
+   "date": "2026-12-16",
+   "kernel": "danielvking/amde-qe-v17-cazn2co-r1",
+   "candidate": "AMDE-11344",
+   "formula": "CaZn2CO",
+   "note": "AMDE-11344 CaZn2CO: campaign predicted gap 6.263 eV (EXTRAPOLATED surrogate) vs QE on the MLFF geometry: PBE indirect 0.0028 eV; HSE06 full settings TIMED OUT at 3000 s (5-atom cell on 4 CPU cores - recorded honest negative); HSE06 reduced settings (Gamma-only, ecut 24) indirect 1.0367 eV -> a small-gap material, NOT a wide-gap host. Second consecutive surrogate over-prediction (after v16 BaZn2CO 6.261 -> 0.307 eV): surrogate gaps are not usable for wide-gap screening; DFT certification is the only accepted evidence.",
+   "pbe": {
+    "gap_indirect_eV": 0.0028,
+    "gap_direct_min_eV": 0.1117,
+    "vbm_eV": 11.814,
+    "cbm_eV": 11.8169,
+    "fermi_eV": 11.814,
+    "nk": 36,
+    "nbnd": 53,
+    "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
+    "kmesh": [
+     4,
+     4,
+     4
+    ],
+    "ecutwfc": 50.0,
+    "run": {
+     "rc": 0,
+     "secs": 72.4,
+     "job_done": true,
+     "version": "7.6",
+     "out": "/kaggle/working/qe_AMDE-11344/pbe.out"
+    },
+    "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Ca': 'Ca_pbe_v1.uspp.F.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF', 'Zn': 'Zn_pbe_v1.uspp.F.UPF'}, eigenvalues from data-file-schema.xml"
+   },
+   "hse06": {
+    "kmesh": [
+     2,
+     2,
+     2
+    ],
+    "ecutwfc": 30.0,
+    "run": {
+     "rc": "timeout",
+     "secs": 3000.0,
+     "job_done": false,
+     "version": "7.6",
+     "out": "/kaggle/working/qe_AMDE-11344/hse.out"
+    },
+    "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Ca': 'Ca_pbe_v1.uspp.F.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF', 'Zn': 'Zn_pbe_v1.uspp.F.UPF'}"
+   },
+   "hse06_light": {
+    "gap_indirect_eV": 1.0367,
+    "gap_direct_min_eV": 1.0367,
+    "vbm_eV": 25.1118,
+    "cbm_eV": 26.1486,
+    "fermi_eV": 25.1118,
+    "nk": 1,
+    "nbnd": 53,
+    "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
+    "run": {
+     "rc": 0,
+     "secs": 618.2,
+     "job_done": true,
+     "version": "7.6",
+     "out": "/kaggle/working/qe_AMDE-11344/hse_light.out"
+    },
+    "kmesh": [
+     1,
+     1,
+     1
+    ],
+    "ecutwfc": 24.0,
+    "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+   },
+   "pbe_relax": {
+    "run": {
+     "rc": 0,
+     "secs": 1.8,
+     "job_done": false,
+     "version": "7.6",
+     "out": "/kaggle/working/qe_AMDE-11344/relax.out"
+    },
+    "relax_final_energy_line": null,
+    "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+    "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Ca': 'Ca_pbe_v1.uspp.F.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF', 'Zn': 'Zn_pbe_v1.uspp.F.UPF'}"
+   },
+   "provenance": "CALCULATED (Quantum ESPRESSO 7.6, Kaggle CPU, private kernel)"
   }
  }
 }
