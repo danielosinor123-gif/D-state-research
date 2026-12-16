@@ -1,6 +1,6 @@
 # AMDE initial campaign report
 
-stats: {'evaluated': 44} | pareto candidates: 20 | elapsed 0s
+stats: {'evaluated': 46} | pareto candidates: 21 | elapsed 0s
 
 Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, n; minimize k_ext; maximize kappa. All property values are SURROGATE/EXTRAPOLATED unless noted; see provenance in amde.db / amde_campaign.json.
 
@@ -26,6 +26,7 @@ Objectives: gap in [4,6] eV (hard, penalty 5x), maximize eps_static, breakdown, 
 | AMDE-11344 | CaZn2CO | pyxtal-sg1 | 6.26 | 1.54 | 4.5 | 3.4 | 0.50 | 0.0 | -0.263 | 0.263 |
 | AMDE-32408 | BaZn2CO | pyxtal-sg10 | 6.26 | 1.54 | 4.3 | 4.0 | 0.50 | 0.0 | -0.116 | 0.116 |
 | AMDE-10153 | Mg4O3 | vac-O-in-MgO | 5.63 | 1.77 | 3.8 | 9.6 | 0.00 | 0.0 | -2.046 | 0.272 |
+| AMDE-32581 | BaAlPO | pyxtal-sg1 | 6.22 | 1.56 | 3.8 | 5.6 | 0.00 | 0.0 | -1.209 | 0.053 |
 
 ## Caveats
 

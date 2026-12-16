@@ -17,7 +17,8 @@ for f in ["amde"]:
     shutil.copytree(os.path.join(SRC, f), dst, ignore=shutil.ignore_patterns("__pycache__"))
 for f in ["run_campaign.py", "finalize_report.py", "make_shortlist.py",
           "run_campaign3.py", "test_gen3.py", "mission_test.json",
-          "fold_shortlist.py", "push_amde_research.py"]:
+          "fold_shortlist.py", "push_amde_research.py",
+           "run_airss_screen.py", "mp_survey_widegap.py"]:
     p = os.path.join(SRC, f)
     if os.path.exists(p):
         shutil.copy(p, os.path.join(DST, f))

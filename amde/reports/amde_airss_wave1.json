@@ -1,0 +1,295 @@
+{
+ "results": {
+  "MgF": {
+   "formula": "MgF",
+   "natoms": 2,
+   "mlff_ref_e_per_atom": -1.7888330705158555,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -4.220393155081272,
+    "e_form_mlff_eV_per_atom": -2.431560084565416,
+    "volume_A3": 45.85305614306793,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       MgF\r\n_chemical_formula_sum              \"Mg1 F1\"\r\n_cell_length_a       5.6959064520750875\r\n_cell_length_b       2.8982755064977623\r\n_cell_length_c       2.896668801181396\r\n_cell_angle_alpha    90.37509754397354\r\n_cell_angle_beta     99.98635718471141\r\n_cell_angle_gamma    76.95665647760151\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Mg  Mg1       1.0  0.5656004560098102  0.33852669468267305  0.43312988554290954  1.0000\r\n  F   F1        1.0  0.5675849465529447  0.8375024575456966  0.9336138021048713  1.0000\r\n",
+    "scan": {
+     "0.85": -4.219597931129643,
+     "0.925": -4.217743442491214,
+     "1.075": -4.2201020270873215,
+     "1.15": -2.9938588133390205
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 425.3
+  },
+  "Mg3F2": {
+   "formula": "Mg3F2",
+   "natoms": 5,
+   "mlff_ref_e_per_atom": -1.7529645891058152,
+   "structures_ok": 7,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -3.674163565219213,
+    "e_form_mlff_eV_per_atom": -1.9211989761133976,
+    "volume_A3": 110.51273268485815,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       Mg3F2\r\n_chemical_formula_sum              \"Mg3 F2\"\r\n_cell_length_a       6.00189754329727\r\n_cell_length_b       3.785752258582199\r\n_cell_length_c       5.704074229942955\r\n_cell_angle_alpha    106.85706521067831\r\n_cell_angle_beta     81.03270698993143\r\n_cell_angle_gamma    68.71812616471757\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Mg  Mg1       1.0  0.3325150525178085  0.6915360464431745  0.9654266552517451  1.0000\r\n  Mg  Mg2       1.0  0.8233070296958303  0.1774618624445818  0.2974014756796372  1.0000\r\n  Mg  Mg3       1.0  0.2186045656729358  0.47697243197835015  0.38882515621654606  1.0000\r\n  F   F1        1.0  0.5484942073224436  0.3597171150524556  0.12593341043989897  1.0000\r\n  F   F2        1.0  0.4865165615647353  0.40729142741245994  0.5815965541994129  1.0000\r\n",
+    "scan": {
+     "0.85": -3.6734727561034433,
+     "0.925": -3.674163565219213,
+     "1.075": -3.6719295161677317,
+     "1.15": -3.6709638823032193
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 626.4
+  },
+  "Ca3F2": {
+   "formula": "Ca3F2",
+   "natoms": 5,
+   "mlff_ref_e_per_atom": -1.9847073154841002,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -4.151136913558425,
+    "e_form_mlff_eV_per_atom": -2.1664295980743242,
+    "volume_A3": 122.07615611528144,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       Ca3F2\r\n_chemical_formula_sum              \"Ca3 F2\"\r\n_cell_length_a       6.624825883896051\r\n_cell_length_b       6.5760428096992944\r\n_cell_length_c       3.8770565075472696\r\n_cell_angle_alpha    73.02255603236539\r\n_cell_angle_beta     73.75880032409052\r\n_cell_angle_gamma    49.60367175812775\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Ca  Ca1       1.0  0.16280118843551733  0.6818148546391656  0.7960542859857749  1.0000\r\n  Ca  Ca2       1.0  0.8008392448919165  0.3640401008387132  0.14725664147118125  1.0000\r\n  Ca  Ca3       1.0  0.48199641733337184  0.022275110807337573  0.4717567806851952  1.0000\r\n  F   F1        1.0  0.3942568619019811  0.43717519120767295  0.3061487540288461  1.0000\r\n  F   F2        1.0  0.5695437042108433  0.6076736258377465  0.637966789616741  1.0000\r\n",
+    "scan": {
+     "0.85": -4.151066282990602,
+     "0.925": -4.150955485097901,
+     "1.075": -4.151136913558425,
+     "1.15": -4.150625652471362
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 697.8
+  },
+  "Sr3F": {
+   "formula": "Sr3F",
+   "natoms": 4,
+   "mlff_ref_e_per_atom": -1.7516374790161289,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -3.0075185684833157,
+    "e_form_mlff_eV_per_atom": -1.2558810894671868,
+    "volume_A3": 167.7877187542977,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       Sr3F\r\n_chemical_formula_sum              \"Sr3 F1\"\r\n_cell_length_a       4.271900151585838\r\n_cell_length_b       10.763798833933352\r\n_cell_length_c       4.074501835000416\r\n_cell_angle_alpha    97.83290550465303\r\n_cell_angle_beta     80.11086874831621\r\n_cell_angle_gamma    68.62600409783104\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Sr  Sr1       1.0  0.001669370901275835  0.3087808244562797  0.08684275526125675  1.0000\r\n  Sr  Sr2       1.0  0.6376917435750903  0.7000370654901139  0.7916022786390859  1.0000\r\n  Sr  Sr3       1.0  0.8383164494286947  0.9991873485369551  0.4596005635767725  1.0000\r\n  F   F1        1.0  0.8680477890865224  0.4513842834602513  0.6617110211957027  1.0000\r\n",
+    "scan": {
+     "0.85": -3.0047643198308776,
+     "0.925": -3.0059551780675666,
+     "1.075": -3.006877118405033,
+     "1.15": -3.0075185684833157
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 485.3
+  },
+  "BaF": {
+   "formula": "BaF",
+   "natoms": 2,
+   "mlff_ref_e_per_atom": -1.9401613014041867,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -4.767517032768154,
+    "e_form_mlff_eV_per_atom": -2.8273557313639675,
+    "volume_A3": 82.17367277785449,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       BaF\r\n_chemical_formula_sum              \"Ba1 F1\"\r\n_cell_length_a       4.373430848078479\r\n_cell_length_b       4.375195698849584\r\n_cell_length_c       4.960283691504691\r\n_cell_angle_alpha    87.89190290832856\r\n_cell_angle_beta     91.04139263402546\r\n_cell_angle_gamma    119.96115944870495\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Ba  Ba1       1.0  0.5764225578477886  0.2639622620406205  0.023697829056713138  1.0000\r\n  F   F1        1.0  0.2428611184686311  0.5963421813960613  0.023692945098639374  1.0000\r\n",
+    "scan": {
+     "0.85": -4.767292360186112,
+     "0.925": -4.766997140258658,
+     "1.075": -4.7674854195240615,
+     "1.15": -4.767517032768154
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 346.1
+  },
+  "Ba2F3": {
+   "formula": "Ba2F3",
+   "natoms": 5,
+   "mlff_ref_e_per_atom": -1.9457641366365608,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -5.414504393756029,
+    "e_form_mlff_eV_per_atom": -3.468740257119468,
+    "volume_A3": 146.67452159131352,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       Ba2F3\r\n_chemical_formula_sum              \"Ba2 F3\"\r\n_cell_length_a       4.6015521912534885\r\n_cell_length_b       7.054949434697225\r\n_cell_length_c       8.39322069887532\r\n_cell_angle_alpha    146.49762546008864\r\n_cell_angle_beta     79.26237919572812\r\n_cell_angle_gamma    102.77516540542952\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Ba  Ba1       1.0  0.43323714960018384  0.26183507319280874  0.33924990580944053  1.0000\r\n  Ba  Ba2       1.0  0.08446557316798864  0.20242111733451423  0.820894147005859  1.0000\r\n  F   F1        1.0  0.3203434665337457  0.555451717027619  0.8139603739846027  1.0000\r\n  F   F2        1.0  0.9885598129477279  0.3001935719757009  0.21321876328375797  1.0000\r\n  F   F3        1.0  0.5340562966904415  0.9393388087313057  0.7182050425465663  1.0000\r\n",
+    "scan": {
+     "0.85": -5.411362121249527,
+     "0.925": -5.411880310405631,
+     "1.075": -5.413325159631818,
+     "1.15": -5.414504393756029
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 737.4
+  },
+  "AlF": {
+   "formula": "AlF",
+   "natoms": 2,
+   "mlff_ref_e_per_atom": -2.8388724290593386,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -4.890147866198677,
+    "e_form_mlff_eV_per_atom": -2.0512754371393385,
+    "volume_A3": 16.98496169436688,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       AlF\r\n_chemical_formula_sum              \"Al1 F1\"\r\n_cell_length_a       2.0067658568923834\r\n_cell_length_b       2.8548803970049796\r\n_cell_length_c       3.226888426778638\r\n_cell_angle_alpha    86.072660664233\r\n_cell_angle_beta     101.09349817004458\r\n_cell_angle_gamma    110.57031357163892\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Al  Al1       1.0  0.7443983470996284  0.2791974855175431  0.5240447365248876  1.0000\r\n  F   F1        1.0  0.24324763883879574  0.2791821562723731  0.02434516962967874  1.0000\r\n",
+    "scan": {
+     "0.85": -4.104438663671674,
+     "0.925": -4.250661161796561,
+     "1.075": -4.890147866198677,
+     "1.15": -4.606361999437281
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 601.0
+  },
+  "Al3F2": {
+   "formula": "Al3F2",
+   "natoms": 5,
+   "mlff_ref_e_per_atom": -3.013011819357995,
+   "structures_ok": 7,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -4.799417236811747,
+    "e_form_mlff_eV_per_atom": -1.7864054174537523,
+    "volume_A3": 45.895613636010914,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       Al3F2\r\n_chemical_formula_sum              \"Al3 F2\"\r\n_cell_length_a       3.7982533157832825\r\n_cell_length_b       3.81018998930011\r\n_cell_length_c       3.7633556620271804\r\n_cell_angle_alpha    103.55517208576227\r\n_cell_angle_beta     60.093265841235024\r\n_cell_angle_gamma    96.90785951232925\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Al  Al1       1.0  0.8260931790935295  0.45420025178469264  0.29431797425034584  1.0000\r\n  Al  Al2       1.0  0.8212200608796568  0.8161159076896017  0.8691944706930379  1.0000\r\n  Al  Al3       1.0  0.3889081502122293  0.13121499260359545  0.7972967037479347  1.0000\r\n  F   F1        1.0  0.41851595594769286  0.1421396393964529  0.28322784909887877  1.0000\r\n  F   F2        1.0  0.26905218719629104  0.6385324844220719  0.3581854519037858  1.0000\r\n",
+    "scan": {
+     "0.85": null,
+     "0.925": -2.432364468554935,
+     "1.075": -4.36917199140489,
+     "1.15": -4.321251280428525
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 1189.3
+  },
+  "Zn2F3": {
+   "formula": "Zn2F3",
+   "natoms": 5,
+   "mlff_ref_e_per_atom": -1.6840768246378228,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -3.5681299443887355,
+    "e_form_mlff_eV_per_atom": -1.8840531197509127,
+    "volume_A3": 102.8620701057466,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       Zn2F3\r\n_chemical_formula_sum              \"Zn2 F3\"\r\n_cell_length_a       3.448590538461441\r\n_cell_length_b       5.630321691143979\r\n_cell_length_c       6.153445792949453\r\n_cell_angle_alpha    63.33133624127449\r\n_cell_angle_beta     103.77453631683711\r\n_cell_angle_gamma    89.82081917113328\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Zn  Zn1       1.0  0.9006092061994446  0.16635160835651164  0.49528600474541684  1.0000\r\n  Zn  Zn2       1.0  0.5469257177624398  0.5341684898388671  0.7627641993397077  1.0000\r\n  F   F1        1.0  0.003395967103468678  0.4136226230527322  0.6603384998128647  1.0000\r\n  F   F2        1.0  0.4448368486110361  0.944334412927397  0.5984285191585841  1.0000\r\n  F   F3        1.0  0.7100069050653165  0.3853813692246569  0.13025558365329382  1.0000\r\n",
+    "scan": {
+     "0.85": -3.5680232189869736,
+     "0.925": -3.5681299443887355,
+     "1.075": -3.5651417290029146,
+     "1.15": -3.566326034919213
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 1441.9
+  },
+  "K2F3": {
+   "formula": "K2F3",
+   "natoms": 5,
+   "mlff_ref_e_per_atom": -1.603086231188422,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -3.7894938424768596,
+    "e_form_mlff_eV_per_atom": -2.1864076112884376,
+    "volume_A3": 182.51720907025856,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       K2F3\r\n_chemical_formula_sum              \"K2 F3\"\r\n_cell_length_a       5.426617395156714\r\n_cell_length_b       7.331831634086724\r\n_cell_length_c       4.929486894564902\r\n_cell_angle_alpha    87.38331272188346\r\n_cell_angle_beta     89.72053081887243\r\n_cell_angle_gamma    111.28077497316758\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  K   K1        1.0  0.9308094495445421  0.630773349417268  0.34334431909794655  1.0000\r\n  K   K2        1.0  0.5603349056690263  0.897178941163059  0.7829004725061893  1.0000\r\n  F   F1        1.0  0.017694546046610693  0.8081374077673814  0.8427620385715202  1.0000\r\n  F   F2        1.0  0.47505171473984004  0.7284746339092867  0.3040626599648878  1.0000\r\n  F   F3        1.0  0.7470675112999017  0.26435278920840743  0.5763838871207426  1.0000\r\n",
+    "scan": {
+     "0.85": -3.7881338734296484,
+     "0.925": -3.7894938424768596,
+     "1.075": -3.7887770433739645,
+     "1.15": -3.786882243258325
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 400.9
+  },
+  "Mg2N": {
+   "formula": "Mg2N",
+   "natoms": 3,
+   "mlff_ref_e_per_atom": -3.8088012097987183,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -4.4937028344212955,
+    "e_form_mlff_eV_per_atom": -0.6849016246225772,
+    "volume_A3": 45.91136679783079,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       Mg2N\r\n_chemical_formula_sum              \"Mg2 N1\"\r\n_cell_length_a       5.355409941329263\r\n_cell_length_b       3.2403789276559083\r\n_cell_length_c       3.2381889351446707\r\n_cell_angle_alpha    60.04189364669812\r\n_cell_angle_beta     89.79430091789371\r\n_cell_angle_gamma    73.13706483416046\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Mg  Mg1       1.0  0.1527845564565462  0.20991975353465206  0.23277347006149102  1.0000\r\n  Mg  Mg2       1.0  0.5601451548516471  0.2853600022263065  0.6927322689528904  1.0000\r\n  N   N1        1.0  0.3563325810274499  0.7475983924517035  0.962577099051996  1.0000\r\n",
+    "scan": {
+     "0.85": -4.491570735562075,
+     "0.925": -4.492906694735177,
+     "1.075": -4.493688577870942,
+     "1.15": -4.4937028344212955
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 357.2
+  },
+  "Al2N": {
+   "formula": "Al2N",
+   "natoms": 3,
+   "mlff_ref_e_per_atom": -5.208853687856696,
+   "structures_ok": 9,
+   "structures_failed": 0,
+   "best": {
+    "e_per_atom_eV": -5.825769993345304,
+    "e_form_mlff_eV_per_atom": -0.6169163054886084,
+    "volume_A3": 40.012267299752544,
+    "density_g_cm3": null,
+    "cif": "data_image0\r\n_chemical_formula_structural       Al2N\r\n_chemical_formula_sum              \"Al2 N1\"\r\n_cell_length_a       5.079585166112207\r\n_cell_length_b       3.014345114001626\r\n_cell_length_c       3.0165928750683975\r\n_cell_angle_alpha    119.93971618403569\r\n_cell_angle_beta     88.59642945168444\r\n_cell_angle_gamma    90.38873517082914\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Al  Al1       1.0  0.23963474062830178  0.694766444884174  0.5736398888840244  1.0000\r\n  Al  Al2       1.0  0.7698474082098365  0.3590932995235541  0.8861446966089088  1.0000\r\n  N   N1        1.0  0.6055171666440461  0.6945927890705205  0.5586662216622962  1.0000\r\n",
+    "scan": {
+     "0.85": -5.825769993345304,
+     "0.925": -5.823919551137517,
+     "1.075": -5.822272470238033,
+     "1.15": -5.821583129563099
+    },
+    "relax": "UnitCellFilter LBFGS fmax=0.1 steps=150"
+   },
+   "provenance": "EXTRAPOLATED: MACE-MP MLFF relaxation of AIRSS-style random structures; DFT certification (QE) required",
+   "wall_s": 449.9
+  }
+ },
+ "config": {
+  "compositions": "airss_targets.json",
+  "n_random": 9,
+  "vol_min": 0.8,
+  "vol_max": 1.2,
+  "scan": "0.85,0.925,1.0,1.075,1.15",
+  "n_vol": 3,
+  "fmax": 0.1,
+  "steps": 150,
+  "seed": 20261216,
+  "model": "small",
+  "out": "reports/amde_airss_wave1.json"
+ },
+ "total_wall_s": 7758.5,
+ "provenance": "MACE-MP MLFF screen; EXTRAPOLATED energies"
+}
