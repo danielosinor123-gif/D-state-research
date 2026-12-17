@@ -1,6 +1,6 @@
 {
-  "id": "danielvking/amde-qe-v18-airss-cert",
-  "title": "AMDE QE V18 AIRSS Cert",
+  "id": "danielvking/amde-qe-v18-airss-cert-fresh",
+  "title": "AMDE QE V18 AIRSS Cert Fresh",
   "code_file": "amde_qe_airss_cert.py",
   "language": "python",
   "kernel_type": "script",

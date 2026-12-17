@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-alybc-hull-v8",
-  "title": "Lane E Alybc Hull V8",
-  "code_file": "el_alybc_hull_v8.py",
+  "id": "danielvking/lane-e-formation-energy-v1",
+  "title": "Lane E Formation Energy V1",
+  "code_file": "el_formation_energy.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,
