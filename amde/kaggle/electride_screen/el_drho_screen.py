@@ -117,28 +117,6 @@ def find_upf_any(el):
 # PRE-FLIGHT: which elements actually have a pseudopotential in this image?
 # (silently skipping missing ones wastes a whole kernel run -- the v4 run
 #  lost all five candidates to 'Eu.UPF not found')
-AVAIL = {}
-for el in ["Mg", "Ca", "Sr", "Ba", "Sc", "Y", "La", "Al", "Ga", "Zn",
-           "Ti", "Zr", "Hf", "Mn", "Cr", "Fe", "Ni", "Cu",
-           "C", "N", "O"]:
-    p = find_upf_any(el)
-    if p:
-        import shutil
-        shutil.copy(p, os.path.join(PSEUDO, f"{el}.UPF"))
-        AVAIL[el] = os.path.basename(p)
-        log(f"pseudo {el} -> {os.path.basename(p)}")
-log(f"AVAILABLE ELEMENTS: {sorted(AVAIL)}")
-
-REQUIRED = []
-for _tag, A, B, X in CANDS:
-    REQUIRED += [A, B, X]
-MISSING = sorted(set(e for e in REQUIRED if e not in AVAIL))
-if MISSING:
-    log(f"*** CANDIDATE ELEMENTS WITHOUT PSEUDO: {MISSING} ***")
-    log("*** those candidates CANNOT be computed by the solid-state screen ***")
-    log("*** (the molecular screen can still characterize them: it uses ccECP,")
-    log("***  which covers more metals than the QE image's PAW set)")
-
 COV = {"Mg": 1.41, "Ca": 1.76, "Sr": 1.95, "Ba": 2.15, "Sc": 1.70, "Y": 1.90,
        "La": 2.07, "Al": 1.21, "Ga": 1.22, "Zn": 1.22, "C": 0.76, "N": 0.71,
        "O": 0.66, "Yb": 1.87, "Eu": 2.04, "Ti": 1.40, "Mn": 1.39}
@@ -160,6 +138,28 @@ CANDS = [
     ("GaTiN", "Ga", "Ti", "N"),
     ("CaYN_control", "Ca", "Y", "N"),
 ]
+
+AVAIL = {}
+for el in ["Mg", "Ca", "Sr", "Ba", "Sc", "Y", "La", "Al", "Ga", "Zn",
+           "Ti", "Zr", "Hf", "Mn", "Cr", "Fe", "Ni", "Cu",
+           "C", "N", "O"]:
+    p = find_upf_any(el)
+    if p:
+        import shutil
+        shutil.copy(p, os.path.join(PSEUDO, f"{el}.UPF"))
+        AVAIL[el] = os.path.basename(p)
+        log(f"pseudo {el} -> {os.path.basename(p)}")
+log(f"AVAILABLE ELEMENTS: {sorted(AVAIL)}")
+
+REQUIRED = []
+for _tag, A, B, X in CANDS:
+    REQUIRED += [A, B, X]
+MISSING = sorted(set(e for e in REQUIRED if e not in AVAIL))
+if MISSING:
+    log(f"*** CANDIDATE ELEMENTS WITHOUT PSEUDO: {MISSING} ***")
+    log("*** those candidates CANNOT be computed by the solid-state screen ***")
+    log("*** (the molecular screen can still characterize them: it uses ccECP,")
+    log("***  which covers more metals than the QE image's PAW set)")
 
 results = []
 
@@ -285,20 +285,30 @@ K_POINTS automatic
             for a in atom_xyz:
                 dmin = np.minimum(dmin, np.linalg.norm(pts - a[None, :], axis=1))
             mask = dmin * 0.529177 > 2.5      # > 2.5 A from any atom
+            n_void_pts = int(mask.sum())
             inter_e = float(data[mask].sum()) if mask.any() else 0.0
             max_drho = float(data.max())
-            n_void_pts = int(mask.sum())
+            # ---- void VOLUME and the scale-free density ----
+            # grid spacing in Angstrom: the cube is written in bohr
+            step_A = np.array([np.linalg.norm(v) * 0.529177 for v in
+                               (v1, v2, v3)])
+            dV = float(np.prod(step_A))                      # A^3 per grid point
+            void_vol = dV * n_void_pts                        # A^3
+            inter_density = inter_e / void_vol if void_vol > 0 else None
         except Exception as ex:
             log(f"{tag}: cube parse failed {type(ex).__name__}: {str(ex)[:60]}")
     results.append({"tag": tag, "ok": True, "E_Ry": etot, "nat": nat,
                     "pp_ok": pp_ok, "interstitial_drho_e": inter_e,
-                    "max_drho": max_drho,
+                    "interstitial_density_e_per_A3": inter_density,
+                    "void_volume_A3": void_vol, "n_void_pts": n_void_pts,
+                    "max_drho": max_drho, "scale": scale,
                     "wall_s": round(time.time() - t0, 1)})
     dump(results, "Lane E delta-rho screen on mixed-cation prototypes "
                   "(interstitial electron count -- OUR observable, not the "
                   "field's stability ranking)")
-    log(f"{tag}: E={etot} pp_ok={pp_ok} interstitial_drho={inter_e} max={max_drho} "
-        f"wall={results[-1]['wall_s']}")
+    log(f"{tag}: E={etot} pp_ok={pp_ok} interstitial_drho={inter_e} "
+        f"density={inter_density} e/A^3 void={void_vol:.3f} A^3 "
+        f"max={max_drho} wall={results[-1]['wall_s']}")
 
 
 for tag, A, B, X in CANDS:
@@ -308,12 +318,13 @@ for tag, A, B, X in CANDS:
     log(f"--- {tag} (scale {scale:.3f}) ---")
     run_sp_and_cube(tag, A, B, X, scale)
 
-ranked = [r for r in results if r.get("interstitial_drho_e") is not None]
-ranked.sort(key=lambda r: -r["interstitial_drho_e"])
-log("\n=== ranked by interstitial delta-rho (electrons in voids) ===")
+ranked = [r for r in results
+          if r.get("interstitial_density_e_per_A3") is not None]
+ranked.sort(key=lambda r: -r["interstitial_density_e_per_A3"])
+log("\n=== ranked by interstitial delta-rho DENSITY (e/A^3, scale-free) ===")
 for r in ranked:
-    log(f"  {r['tag']:8s} interstitial={r['interstitial_drho_e']:+.4f} e  "
-        f"max_drho={r['max_drho']}")
+    log(f"  {r['tag']:16s} density={r['interstitial_density_e_per_A3']:+.6f} e/A^3  "
+        f"absolute={r['interstitial_drho_e']:+.4f} e  void={r['void_volume_A3']:.3f} A^3  max={r['max_drho']}")
 json.dump({"note": "Lane E delta-rho screen (mixed cations)",
            "ranked": ranked},
           open(os.path.join(WORK, "el_drho_ranked.json"), "w"), indent=2)

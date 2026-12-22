@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/lane-a-nevpt2-v2",
+  "title": "Lane A Nevpt2 V2",
+  "code_file": "el_nevpt2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}

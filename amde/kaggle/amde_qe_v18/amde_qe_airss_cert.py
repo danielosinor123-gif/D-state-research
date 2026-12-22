@@ -21,18 +21,44 @@ subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pymatgen"], check
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORK = "/kaggle/working"
 os.makedirs(WORK, exist_ok=True)
-OUT_JSON = os.path.join(WORK, "amde_qe_results.json")
+OUT_JSON = os.path.join(WORK, "amde_qe_results_v18c.json")
 
 # embedded (Kaggle script kernels upload only the entry file)
 SHORTLIST = json.loads(r'''[
  {
-  "id": "AMDE-11344",
-  "formula": "CaZn2CO",
-  "amde_id": "AMDE-11344",
-  "novelty": "category 3 (MP-absent; absence is not proof of novelty)",
-  "gap_pred_mlff_ev": 6.263,
-  "hull_mlff_ev_per_atom": 0.263,
-  "cif": "# generated using pymatgen\ndata_CaZn2CO\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   3.63160908\n_cell_length_b   4.37556347\n_cell_length_c   5.80540421\n_cell_angle_alpha   111.40534536\n_cell_angle_beta   88.80436651\n_cell_angle_gamma   130.90293203\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   CaZn2CO\n_chemical_formula_sum   'Ca1 Zn2 C1 O1'\n_cell_volume   61.71801303\n_cell_formula_units_Z   1\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  C  C0  1  0.08273128  0.95030131  0.72963470  1\n  Ca  Ca1  1  0.67711545  0.39974386  0.84219462  1\n  O  O2  1  0.37343848  0.18729391  0.28440056  1\n  Zn  Zn3  1  0.73206610  0.10508107  0.58607019  1\n  Zn  Zn4  1  0.41073355  0.42569536  0.56600396  1"
+  "id": "AIRSS-MgF",
+  "formula": "MgF",
+  "cif": "data_image0\r\n_chemical_formula_structural       MgF\r\n_chemical_formula_sum              \"Mg1 F1\"\r\n_cell_length_a       5.6959064520750875\r\n_cell_length_b       2.8982755064977623\r\n_cell_length_c       2.896668801181396\r\n_cell_angle_alpha    90.37509754397354\r\n_cell_angle_beta     99.98635718471141\r\n_cell_angle_gamma    76.95665647760151\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Mg  Mg1       1.0  0.5656004560098102  0.33852669468267305  0.43312988554290954  1.0000\r\n  F   F1        1.0  0.5675849465529447  0.8375024575456966  0.9336138021048713  1.0000\r\n",
+  "airss_mlff_eform_eV_per_atom": -2.431560084565416,
+  "novelty": "MP-absent (12/12 controls); DFT hull vs MP refs computed here"
+ },
+ {
+  "id": "AIRSS-AlF",
+  "formula": "AlF",
+  "cif": "data_image0\r\n_chemical_formula_structural       AlF\r\n_chemical_formula_sum              \"Al1 F1\"\r\n_cell_length_a       2.0067658568923834\r\n_cell_length_b       2.8548803970049796\r\n_cell_length_c       3.226888426778638\r\n_cell_angle_alpha    86.072660664233\r\n_cell_angle_beta     101.09349817004458\r\n_cell_angle_gamma    110.57031357163892\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Al  Al1       1.0  0.7443983470996284  0.2791974855175431  0.5240447365248876  1.0000\r\n  F   F1        1.0  0.24324763883879574  0.2791821562723731  0.02434516962967874  1.0000\r\n",
+  "airss_mlff_eform_eV_per_atom": -2.0512754371393385,
+  "novelty": "MP-absent (12/12 controls); DFT hull vs MP refs computed here"
+ },
+ {
+  "id": "AIRSS-Mg3F2",
+  "formula": "Mg3F2",
+  "cif": "data_image0\r\n_chemical_formula_structural       Mg3F2\r\n_chemical_formula_sum              \"Mg3 F2\"\r\n_cell_length_a       6.00189754329727\r\n_cell_length_b       3.785752258582199\r\n_cell_length_c       5.704074229942955\r\n_cell_angle_alpha    106.85706521067831\r\n_cell_angle_beta     81.03270698993143\r\n_cell_angle_gamma    68.71812616471757\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Mg  Mg1       1.0  0.3325150525178085  0.6915360464431745  0.9654266552517451  1.0000\r\n  Mg  Mg2       1.0  0.8233070296958303  0.1774618624445818  0.2974014756796372  1.0000\r\n  Mg  Mg3       1.0  0.2186045656729358  0.47697243197835015  0.38882515621654606  1.0000\r\n  F   F1        1.0  0.5484942073224436  0.3597171150524556  0.12593341043989897  1.0000\r\n  F   F2        1.0  0.4865165615647353  0.40729142741245994  0.5815965541994129  1.0000\r\n",
+  "airss_mlff_eform_eV_per_atom": -1.9211989761133976,
+  "novelty": "MP-absent (12/12 controls); DFT hull vs MP refs computed here"
+ },
+ {
+  "id": "AIRSS-K2F3",
+  "formula": "K2F3",
+  "cif": "data_image0\r\n_chemical_formula_structural       K2F3\r\n_chemical_formula_sum              \"K2 F3\"\r\n_cell_length_a       5.426617395156714\r\n_cell_length_b       7.331831634086724\r\n_cell_length_c       4.929486894564902\r\n_cell_angle_alpha    87.38331272188346\r\n_cell_angle_beta     89.72053081887243\r\n_cell_angle_gamma    111.28077497316758\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  K   K1        1.0  0.9308094495445421  0.630773349417268  0.34334431909794655  1.0000\r\n  K   K2        1.0  0.5603349056690263  0.897178941163059  0.7829004725061893  1.0000\r\n  F   F1        1.0  0.017694546046610693  0.8081374077673814  0.8427620385715202  1.0000\r\n  F   F2        1.0  0.47505171473984004  0.7284746339092867  0.3040626599648878  1.0000\r\n  F   F3        1.0  0.7470675112999017  0.26435278920840743  0.5763838871207426  1.0000\r\n",
+  "airss_mlff_eform_eV_per_atom": -2.1864076112884376,
+  "novelty": "MP-absent (12/12 controls); DFT hull vs MP refs computed here"
+ },
+ {
+  "id": "AIRSS-Ca3F2",
+  "formula": "Ca3F2",
+  "cif": "data_image0\r\n_chemical_formula_structural       Ca3F2\r\n_chemical_formula_sum              \"Ca3 F2\"\r\n_cell_length_a       6.624825883896051\r\n_cell_length_b       6.5760428096992944\r\n_cell_length_c       3.8770565075472696\r\n_cell_angle_alpha    73.02255603236539\r\n_cell_angle_beta     73.75880032409052\r\n_cell_angle_gamma    49.60367175812775\r\n\r\n_space_group_name_H-M_alt    \"P 1\"\r\n_space_group_IT_number       1\r\n\r\nloop_\r\n  _space_group_symop_operation_xyz\r\n  'x, y, z'\r\n\r\nloop_\r\n  _atom_site_type_symbol\r\n  _atom_site_label\r\n  _atom_site_symmetry_multiplicity\r\n  _atom_site_fract_x\r\n  _atom_site_fract_y\r\n  _atom_site_fract_z\r\n  _atom_site_occupancy\r\n  Ca  Ca1       1.0  0.16280118843551733  0.6818148546391656  0.7960542859857749  1.0000\r\n  Ca  Ca2       1.0  0.8008392448919165  0.3640401008387132  0.14725664147118125  1.0000\r\n  Ca  Ca3       1.0  0.48199641733337184  0.022275110807337573  0.4717567806851952  1.0000\r\n  F   F1        1.0  0.3942568619019811  0.43717519120767295  0.3061487540288461  1.0000\r\n  F   F2        1.0  0.5695437042108433  0.6076736258377465  0.637966789616741  1.0000\r\n",
+  "airss_mlff_eform_eV_per_atom": -2.1664295980743242,
+  "novelty": "MP-absent (12/12 controls); DFT hull vs MP refs computed here"
  }
 ]''')
 
@@ -40,7 +66,7 @@ SHORTLIST = json.loads(r'''[
 # electron_maxstep moved to &ELECTRONS - v11 put it in &SYSTEM and Al2O3 aborted instantly).
 # Al2O3 first: it is the only >=7 eV measured host still missing a CALCULATED HSE gap.
 CONFIG = json.loads(r'''{
- "AMDE-11344": {
+ "AIRSS-MgF": {
   "do_hse": true,
   "do_pbe": true,
   "do_ph": false,
@@ -65,6 +91,134 @@ CONFIG = json.loads(r'''{
    4,
    4,
    4
+  ],
+  "refs": [
+   "MgF2",
+   "Mg"
+  ]
+ },
+ "AIRSS-AlF": {
+  "do_hse": true,
+  "do_pbe": true,
+  "do_ph": false,
+  "do_relax": true,
+  "hse_beta": 0.3,
+  "hse_diag": "cg",
+  "hse_ecut": 30.0,
+  "hse_k": [
+   2,
+   2,
+   2
+  ],
+  "hse_maxstep": 120,
+  "hse_nosym": true,
+  "nbnd_extra": 8,
+  "pbe_k": [
+   4,
+   4,
+   4
+  ],
+  "relax_k": [
+   4,
+   4,
+   4
+  ],
+  "refs": [
+   "AlF3",
+   "Al"
+  ]
+ },
+ "AIRSS-Mg3F2": {
+  "do_hse": true,
+  "do_pbe": true,
+  "do_ph": false,
+  "do_relax": true,
+  "hse_beta": 0.3,
+  "hse_diag": "cg",
+  "hse_ecut": 30.0,
+  "hse_k": [
+   2,
+   2,
+   2
+  ],
+  "hse_maxstep": 120,
+  "hse_nosym": true,
+  "nbnd_extra": 8,
+  "pbe_k": [
+   4,
+   4,
+   4
+  ],
+  "relax_k": [
+   4,
+   4,
+   4
+  ],
+  "refs": [
+   "MgF2",
+   "Mg"
+  ]
+ },
+ "AIRSS-K2F3": {
+  "do_hse": true,
+  "do_pbe": true,
+  "do_ph": false,
+  "do_relax": true,
+  "hse_beta": 0.3,
+  "hse_diag": "cg",
+  "hse_ecut": 30.0,
+  "hse_k": [
+   2,
+   2,
+   2
+  ],
+  "hse_maxstep": 120,
+  "hse_nosym": true,
+  "nbnd_extra": 8,
+  "pbe_k": [
+   4,
+   4,
+   4
+  ],
+  "relax_k": [
+   4,
+   4,
+   4
+  ],
+  "refs": [
+   "KF",
+   "K"
+  ]
+ },
+ "AIRSS-Ca3F2": {
+  "do_hse": true,
+  "do_pbe": true,
+  "do_ph": false,
+  "do_relax": true,
+  "hse_beta": 0.3,
+  "hse_diag": "cg",
+  "hse_ecut": 30.0,
+  "hse_k": [
+   2,
+   2,
+   2
+  ],
+  "hse_maxstep": 120,
+  "hse_nosym": true,
+  "nbnd_extra": 8,
+  "pbe_k": [
+   4,
+   4,
+   4
+  ],
+  "relax_k": [
+   4,
+   4,
+   4
+  ],
+  "refs": [
+   "CaF2",
+   "Ca"
   ]
  }
 }''')
@@ -72,7 +226,7 @@ CONFIG = json.loads(r'''{
 PRIORITY = {e['id']: i for i, e in enumerate(SHORTLIST)}
 PBE_ECUT = 50.0
 T_PBE = 1200
-T_HSE = 6000
+T_HSE = 4200
 T_REF = 1500
 T_RELAX = 5400
 T_PH = 900
@@ -556,7 +710,7 @@ def mp_best_structure(formula):
                 d = r.json().get("data", [])
                 if not d:
                     return None
-                d.sort(key=lambda m: m.get("energy_above_hull", 99) or 99)
+                d.sort(key=lambda m: (m.get("energy_above_hull") if m.get("energy_above_hull") is not None else 99.0))
                 st = d[0]["structure"]
                 lat = [[float(x) for x in row] for row in st["lattice"]["matrix"]]
                 sites = []
@@ -753,58 +907,60 @@ def main():
                 }
                 log("DFPT eps blocks:", len(blocks), r["rc"], r["secs"], "s")
             # ---- v18: MP competing references + PBE hull distance ----
-            if cfg.get("refs") and s_work is not None:
-                ref_out = {}
-                pts = []
-                for rf in cfg["refs"]:
-                    mp = mp_best_structure(rf)
-                    if mp is None:
-                        ref_out[rf] = {"note": "MP fetch failed or no entry"}
-                        continue
-                    rs = structure_from_mp(mp)
-                    rels = sorted({site.specie.symbol for site in rs})
-                    rp = {el: pick_pseudo(el) for el in rels}
-                    r_nelec = sum(z_valence(el, rp[el]) * rs.composition[el] for el in rels)
-                    r_nbnd = int(round(r_nelec / 2)) + 6
-                    rdir = "ref_%s" % rf.replace(" ", "")
-                    rin = os.path.join(wd, rdir + ".in")
-                    open(rin, "w").write(qe_input(rs, rp, [4, 4, 4], False, PBE_ECUT, "R",
-                                                  outdir + rdir + "/", nbnd=r_nbnd))
-                    os.makedirs(outdir + rdir, exist_ok=True)
-                    rr = run_qe(bindir, "pw.x", rin, os.path.join(wd, rdir + ".out"), T_REF)
-                    e_ry = total_energy_ry(os.path.join(wd, rdir + ".out"))
-                    e_pa = e_ry / len(rs) if e_ry is not None else None
-                    ref_out[rf] = {"mp_id": mp["mp_id"], "nat": len(rs), "e_ry_total": e_ry,
-                                   "e_ry_per_atom": e_pa, "anion_fraction": anion_fraction(rs),
-                                   "run": rr,
-                                   "provenance": "CALCULATED: pw.x %s PBE SCF on the MP structure" % rr.get("version")}
-                    if e_pa is not None:
-                        pts.append((anion_fraction(rs), e_pa))
-                    log("ref", rf, "ok" if e_ry else "FAILED", "e/atom(Ry)", e_pa)
-                rec["refs_pbe"] = ref_out
-                e_cand_ry = total_energy_ry(os.path.join(wd, "pbe.out"))
-                x_c = anion_fraction(s_work)
-                if e_cand_ry is not None and pts:
-                    e_c_pa = e_cand_ry / len(s_work)
-                    hull = hull_at(x_c, pts)
-                    if hull is None:
-                        rec["hull"] = {"note": "candidate anion fraction not bracketed by refs"}
+            try:
+                if cfg.get("refs") and s_work is not None:
+                    ref_out = {}
+                    pts = []
+                    for rf in cfg["refs"]:
+                        mp = mp_best_structure(rf)
+                        if mp is None:
+                            ref_out[rf] = {"note": "MP fetch failed or no entry"}
+                            continue
+                        rs = structure_from_mp(mp)
+                        rels = sorted({site.specie.symbol for site in rs})
+                        rp = {el: pick_pseudo(el) for el in rels}
+                        r_nelec = sum(z_valence(el, rp[el]) * rs.composition[el] for el in rels)
+                        r_nbnd = int(round(r_nelec / 2)) + 6
+                        rdir = "ref_%s" % rf.replace(" ", "")
+                        rin = os.path.join(wd, rdir + ".in")
+                        open(rin, "w").write(qe_input(rs, rp, [4, 4, 4], False, PBE_ECUT, "R",
+                                                      outdir + rdir + "/", nbnd=r_nbnd))
+                        os.makedirs(outdir + rdir, exist_ok=True)
+                        rr = run_qe(bindir, "pw.x", rin, os.path.join(wd, rdir + ".out"), T_REF)
+                        e_ry = total_energy_ry(os.path.join(wd, rdir + ".out"))
+                        e_pa = e_ry / len(rs) if e_ry is not None else None
+                        ref_out[rf] = {"mp_id": mp["mp_id"], "nat": len(rs), "e_ry_total": e_ry,
+                                       "e_ry_per_atom": e_pa, "anion_fraction": anion_fraction(rs),
+                                       "run": rr,
+                                       "provenance": "CALCULATED: pw.x %s PBE SCF on the MP structure" % rr.get("version")}
+                        if e_pa is not None:
+                            pts.append((anion_fraction(rs), e_pa))
+                        log("ref", rf, "ok" if e_ry else "FAILED", "e/atom(Ry)", e_pa)
+                    rec["refs_pbe"] = ref_out
+                    e_cand_ry = total_energy_ry(os.path.join(wd, "pbe.out"))
+                    x_c = anion_fraction(s_work)
+                    if e_cand_ry is not None and pts:
+                        e_c_pa = e_cand_ry / len(s_work)
+                        hull = hull_at(x_c, pts)
+                        if hull is None:
+                            rec["hull"] = {"note": "candidate anion fraction not bracketed by refs"}
+                        else:
+                            dRy = e_c_pa - hull
+                            rec["hull"] = {
+                                "candidate_e_ry_per_atom": e_c_pa,
+                                "anion_fraction": x_c,
+                                "hull_ry_per_atom": hull,
+                                "dE_ry_per_atom": dRy,
+                                "dE_eV_per_atom": dRy * 13.6056939,
+                                "geometry": "candidate on its vc-relaxed-or-MLFF geometry; refs are MP-relaxed; "
+                                           "consistent settings, same pseudos family (PBE)",
+                                "provenance": "CALCULATED: pw.x PBE, MP structures fetched at runtime",
+                            }
+                            log("hull:", rec["hull"]["dE_eV_per_atom"], "eV/atom above hull")
                     else:
-                        dRy = e_c_pa - hull
-                        rec["hull"] = {
-                            "candidate_e_ry_per_atom": e_c_pa,
-                            "anion_fraction": x_c,
-                            "hull_ry_per_atom": hull,
-                            "dE_ry_per_atom": dRy,
-                            "dE_eV_per_atom": dRy * 13.6056939,
-                            "geometry": "candidate on its vc-relaxed-or-MLFF geometry; refs are MP-relaxed; "
-                                       "consistent settings, same pseudos family (PBE)",
-                            "provenance": "CALCULATED: pw.x PBE, MP structures fetched at runtime",
-                        }
-                        log("hull:", rec["hull"]["dE_eV_per_atom"], "eV/atom above hull")
-                else:
-                    rec["hull"] = {"note": "candidate PBE energy or refs missing"}
-
+                        rec["hull"] = {"note": "candidate PBE energy or refs missing"}
+            except Exception as ex:
+                rec["hull"] = {"note": "hull stage failed: %s" % repr(ex)[:200]}
         except Exception as ex:
             rec["error"] = repr(ex)[:400]
             log("ERROR:", rec["error"])

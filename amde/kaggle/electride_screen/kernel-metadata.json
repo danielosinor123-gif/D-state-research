@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-formation-energy-v1",
-  "title": "Lane E Formation Energy V1",
-  "code_file": "el_formation_energy.py",
+  "id": "danielvking/lane-e-drho-screen-v8",
+  "title": "Lane E Drho Screen V8",
+  "code_file": "el_drho_screen.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,

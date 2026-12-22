@@ -210,7 +210,7 @@ def best_structure(formula):
 results = []
 
 
-def run(tag, cell, sites, calc="scf", timeout=7200, press=0):
+def run(tag, cell, sites, calc="scf", timeout=7200, press=0, kmesh=None):
     d = os.path.join(WORK, tag)
     os.makedirs(d, exist_ok=True)
     from collections import Counter
@@ -226,6 +226,9 @@ def run(tag, cell, sites, calc="scf", timeout=7200, press=0):
     cellblock = "" if calc == "scf" else (
         "&CELL\n  cell_dynamics = 'bfgs'\n  cell_dofree = 'all'\n"
         f"  press = {press}\n  press_conv_thr = 0.5\n/\n")
+    if kmesh is None:
+        kmesh = "8 8 8"          # compounds: the lane's standard mesh
+
     inp = f"""&CONTROL
   calculation = '{calc}'
   prefix = '{tag}'
@@ -256,7 +259,7 @@ ATOMIC_POSITIONS crystal
 CELL_PARAMETERS angstrom
 {cell_block}
 K_POINTS automatic
-  8 8 8 0 0 0
+  {kmesh} 0 0 0
 """
     with open(os.path.join(d, "in.in"), "w") as f:
         f.write(inp)
@@ -281,7 +284,7 @@ K_POINTS automatic
     res = {"tag": tag, "ok": ok, "E_Ry": etot, "nat": nat, "nbnd": nbnd,
            "electrons": nelec, "composition": dict(comp),
            "volume_A3": vol, "wall_s": round(time.time() - t0, 1),
-           "timeout_s": timeout, "press_kbar": press}
+           "timeout_s": timeout, "press_kbar": press, "kmesh": kmesh}
     results.append(res)
     dump(results, "AlYbC FORMATION ENERGY from elemental references (raw "
                   "total-energy hulls were invalid: different pseudopotential "
@@ -307,7 +310,11 @@ ELEM = {
                 ["C", [0.0, 0.5, 0.5]], ["C", [0.25, 0.75, 0.75]]]),
 }
 for tag, (el, cell, sites) in ELEM.items():
-    e = run(tag, cell, [tuple(s) for s in sites], calc="scf", timeout=3600)
+    # elemental references are computed FIRST and CHEAPLY (industry practice):
+    # a metal does not need a 8x8x8 compound mesh -- 4x4x4 converges the fcc
+    # metal SCF in a fraction of the time, with the same smearing.
+    e = run(tag, cell, [tuple(s) for s in sites], calc="scf",
+            timeout=10800, kmesh="4 4 4")
     if not e["ok"] or e["E_Ry"] is None:
         raise RuntimeError(f"elemental reference {tag} failed -- cannot compute "
                            f"formations without it")

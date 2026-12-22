@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/lane-e-yb-v3-fix",
+  "title": "Lane E Yb V3 Fix",
+  "code_file": "el_yb_v3fix.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}
