@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-hp-probe",
-  "title": "Lane E HP Probe",
-  "code_file": "el_hp_probe.py",
+  "id": "danielvking/lane-e-hp2",
+  "title": "Lane E HP2",
+  "code_file": "el_hp2.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,

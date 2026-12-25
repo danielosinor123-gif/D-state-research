@@ -25,3 +25,5 @@ Per finalist (Pareto front): which Level-5 calculations exist in the DB/kernel o
 | AMDE-32408 | BaZn2CO | pending | pending | pending | pending | pending |
 | AMDE-32427 | LiP(SCl)2 | pending | pending | pending | pending | pending |
 | AMDE-32581 | BaAlPO | pending | pending | pending | pending | pending |
+| AMDE-32871 | K4MgPN | pending | pending | pending | pending | pending |
+| AMDE-32891 | K2TiP2 | pending | pending | pending | pending | pending |

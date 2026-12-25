@@ -5227,6 +5227,1650 @@
     "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'C': 'C.pbe-n-kjpaw_psl.1.0.0.UPF', 'Ca': 'Ca_pbe_v1.uspp.F.UPF', 'O': 'O.pbe-n-kjpaw_psl.0.1.UPF', 'Zn': 'Zn_pbe_v1.uspp.F.UPF'}"
    },
    "provenance": "CALCULATED (Quantum ESPRESSO 7.6, Kaggle CPU, private kernel)"
+  },
+  "danielvking/amde-qe-v18-airss-cert-r4": {
+   "run": "v18",
+   "date": "2026-12-22",
+   "kernel": "danielvking/amde-qe-v18-airss-cert-r4",
+   "method": "AIRSS random distance-constrained structures (MLFF screen wave 1) -> QE PBE vc-relax + PBE SCF + HSE06 (full k 2x2x2 ecut 30 for 2-atom cells; reduced light fallback recorded separately) on the MLFF geometry; MP-reference PBE hull distance at fixed anion fraction",
+   "reliability": {
+    "vc_relax": "FAILED for ALL 5 candidates in ~1.7 s: the generated vc-relax input has &IONS but no &CELL namelist (QE requirement) - root cause confirmed in qe_input(); vc-relax never ran, all SCF/HSE numbers are on the MLFF-relaxed geometry",
+    "smearing": "all inputs use occupations='fixed' with no smearing: metallic candidates abort with 'charge is wrong: smearing is needed' (ref_Al.err confirmed); the converged ones are near-metals whose fixed-occupation SCF energies are NOT comparable to refs",
+    "hull": "hull distances for Mg3F2 (-3.45 eV/atom) and Ca3F2 (-28.3 eV/atom) are physically impossible -> INVALID, artifacts of fixed-occupation metallic SCF; do NOT use as novelty/stability evidence",
+    "verdict": "certified HONEST NEGATIVE: all 5 v18 candidates are metallic or near-metallic (best HSE06 gap 0.49 eV vs target >= 7 eV); no category-4 claim"
+   },
+   "summary": [
+    {
+     "id": "AIRSS-MgF",
+     "formula": "MgF",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "MgF2": true,
+      "Mg": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-AlF",
+     "formula": "AlF",
+     "pbe_gap_indirect_eV": 0.3086,
+     "pbe_gap_direct_min_eV": 0.7129,
+     "hse06_gap_indirect_eV": 0.4881,
+     "hse06_job_done": true,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate anion fraction not bracketed by refs",
+     "hull_distance_valid": false,
+     "reliability_verdict": "near-metallic at the MLFF geometry (PBE gap < 1 eV; SCF converged only because fixed occupations happened to fill); gap indicative; NOT a wide-gap insulator",
+     "refs_ok": {
+      "AlF3": true,
+      "Al": false
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-Mg3F2",
+     "formula": "Mg3F2",
+     "pbe_gap_indirect_eV": 0.0088,
+     "pbe_gap_direct_min_eV": 0.1792,
+     "hse06_gap_indirect_eV": 0.1227,
+     "hse06_job_done": true,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": -3.4525828568896304,
+     "hull_dE_ry_per_atom": -0.2537601450000011,
+     "hull_anion_fraction": 0.4,
+     "hull_note": null,
+     "hull_distance_valid": false,
+     "reliability_verdict": "near-metallic at the MLFF geometry (PBE gap < 1 eV; SCF converged only because fixed occupations happened to fill); gap indicative; NOT a wide-gap insulator",
+     "refs_ok": {
+      "MgF2": true,
+      "Mg": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-K2F3",
+     "formula": "K2F3",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "KF": true,
+      "K": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-Ca3F2",
+     "formula": "Ca3F2",
+     "pbe_gap_indirect_eV": 0.0847,
+     "pbe_gap_direct_min_eV": 0.1468,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": 0.0007,
+     "hull_dE_eV_per_atom": -28.2780406501189,
+     "hull_dE_ry_per_atom": -2.078397534000004,
+     "hull_anion_fraction": 0.4,
+     "hull_note": null,
+     "hull_distance_valid": false,
+     "reliability_verdict": "near-metallic at the MLFF geometry (PBE gap < 1 eV; SCF converged only because fixed occupations happened to fill); gap indicative; NOT a wide-gap insulator",
+     "refs_ok": {
+      "CaF2": true,
+      "Ca": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    }
+   ],
+   "candidates": {
+    "AIRSS-MgF": {
+     "formula": "MgF",
+     "natoms_primitive": 2,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 3.1,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-MgF/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 2.3,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-MgF/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-MgF/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF'}"
+     },
+     "refs_pbe": {
+      "MgF2": {
+       "mp_id": "mp-aaaaabwb",
+       "nat": 6,
+       "e_ry_total": -259.80731171,
+       "e_ry_per_atom": -43.30121861833334,
+       "anion_fraction": 0.6666666666666666,
+       "run": {
+        "rc": 0,
+        "secs": 13.6,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-MgF/ref_MgF2.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Mg": {
+       "mp_id": "mp-aaaaaafx",
+       "nat": 2,
+       "e_ry_total": -67.19712921,
+       "e_ry_per_atom": -33.598564605,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 6.4,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-MgF/ref_Mg.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v18-airss-cert-r4)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 2.1,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-MgF/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s for ALL candidates (qe_input emits &IONS but no &CELL namelist; QE aborts vc-relax without &CELL) -> all DFT numbers are on the MLFF geometry"
+     }
+    },
+    "AIRSS-AlF": {
+     "formula": "AlF",
+     "natoms_primitive": 2,
+     "pbe": {
+      "gap_indirect_eV": 0.3086,
+      "gap_direct_min_eV": 0.7129,
+      "vbm_eV": 14.6333,
+      "cbm_eV": 14.942,
+      "fermi_eV": 14.6333,
+      "nk": 36,
+      "nbnd": 14,
+      "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 5.7,
+       "job_done": true,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-AlF/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "gap_indirect_eV": 0.4881,
+      "gap_direct_min_eV": 2.7146,
+      "vbm_eV": 27.6033,
+      "cbm_eV": 28.0915,
+      "fermi_eV": 27.6033,
+      "nk": 8,
+      "nbnd": 14,
+      "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 26.3,
+       "job_done": true,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-AlF/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-AlF/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "refs_pbe": {
+      "AlF3": {
+       "mp_id": "mp-aaaaaasa",
+       "nat": 8,
+       "e_ry_total": -364.92285372,
+       "e_ry_per_atom": -45.615356715,
+       "anion_fraction": 0.75,
+       "run": {
+        "rc": 0,
+        "secs": 87.4,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-AlF/ref_AlF3.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Al": {
+       "mp_id": "mp-aaaaaafe",
+       "nat": 1,
+       "e_ry_total": null,
+       "e_ry_per_atom": null,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 2.5,
+        "job_done": false,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-AlF/ref_Al.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate anion fraction not bracketed by refs"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v18-airss-cert-r4)",
+     "reliability": {
+      "verdict": "near-metallic at the MLFF geometry (PBE gap < 1 eV; SCF converged only because fixed occupations happened to fill); gap indicative; NOT a wide-gap insulator",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s for ALL candidates (qe_input emits &IONS but no &CELL namelist; QE aborts vc-relax without &CELL) -> all DFT numbers are on the MLFF geometry"
+     }
+    },
+    "AIRSS-Mg3F2": {
+     "formula": "Mg3F2",
+     "natoms_primitive": 5,
+     "pbe": {
+      "gap_indirect_eV": 0.0088,
+      "gap_direct_min_eV": 0.1792,
+      "vbm_eV": 3.492,
+      "cbm_eV": 3.5009,
+      "fermi_eV": 3.492,
+      "nk": 36,
+      "nbnd": 20,
+      "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 24.8,
+       "job_done": true,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Mg3F2/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "gap_indirect_eV": 0.1227,
+      "gap_direct_min_eV": 0.4906,
+      "vbm_eV": 12.1278,
+      "cbm_eV": 12.2505,
+      "fermi_eV": 12.1278,
+      "nk": 8,
+      "nbnd": 20,
+      "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 830.9,
+       "job_done": true,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Mg3F2/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Mg3F2/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF'}"
+     },
+     "refs_pbe": {
+      "MgF2": {
+       "mp_id": "mp-aaaaabwb",
+       "nat": 6,
+       "e_ry_total": -259.80731171,
+       "e_ry_per_atom": -43.30121861833334,
+       "anion_fraction": 0.6666666666666666,
+       "run": {
+        "rc": 0,
+        "secs": 13.8,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Mg3F2/ref_MgF2.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Mg": {
+       "mp_id": "mp-aaaaaafx",
+       "nat": 2,
+       "e_ry_total": -67.19712921,
+       "e_ry_per_atom": -33.598564605,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 6.0,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Mg3F2/ref_Mg.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "candidate_e_ry_per_atom": -39.673917158,
+      "anion_fraction": 0.4,
+      "hull_ry_per_atom": -39.420157013,
+      "dE_ry_per_atom": -0.2537601450000011,
+      "dE_eV_per_atom": -3.4525828568896304,
+      "geometry": "candidate on its vc-relaxed-or-MLFF geometry; refs are MP-relaxed; consistent settings, same pseudos family (PBE)",
+      "provenance": "CALCULATED: pw.x PBE, MP structures fetched at runtime"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v18-airss-cert-r4)",
+     "reliability": {
+      "verdict": "near-metallic at the MLFF geometry (PBE gap < 1 eV; SCF converged only because fixed occupations happened to fill); gap indicative; NOT a wide-gap insulator",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s for ALL candidates (qe_input emits &IONS but no &CELL namelist; QE aborts vc-relax without &CELL) -> all DFT numbers are on the MLFF geometry"
+     }
+    },
+    "AIRSS-K2F3": {
+     "formula": "K2F3",
+     "natoms_primitive": 5,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 9.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-K2F3/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'K': 'K.pbe-spn-kjpaw_psl.1.0.0.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 4.2,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-K2F3/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'K': 'K.pbe-spn-kjpaw_psl.1.0.0.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-K2F3/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'K': 'K.pbe-spn-kjpaw_psl.1.0.0.UPF'}"
+     },
+     "refs_pbe": {
+      "KF": {
+       "mp_id": "mp-aaaaaarv",
+       "nat": 2,
+       "e_ry_total": -161.75943233,
+       "e_ry_per_atom": -80.879716165,
+       "anion_fraction": 0.5,
+       "run": {
+        "rc": 0,
+        "secs": 8.6,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-K2F3/ref_KF.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "K": {
+       "mp_id": "mp-aaacpkrk",
+       "nat": 8,
+       "e_ry_total": -896.78395789,
+       "e_ry_per_atom": -112.09799473625,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 470.8,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-K2F3/ref_K.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v18-airss-cert-r4)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 3.2,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-K2F3/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s for ALL candidates (qe_input emits &IONS but no &CELL namelist; QE aborts vc-relax without &CELL) -> all DFT numbers are on the MLFF geometry"
+     }
+    },
+    "AIRSS-Ca3F2": {
+     "formula": "Ca3F2",
+     "natoms_primitive": 5,
+     "pbe": {
+      "gap_indirect_eV": 0.0847,
+      "gap_direct_min_eV": 0.1468,
+      "vbm_eV": 6.8659,
+      "cbm_eV": 6.9506,
+      "fermi_eV": 6.8659,
+      "nk": 36,
+      "nbnd": 47,
+      "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 60.4,
+       "job_done": true,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Ca3F2/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Ca': 'Ca_pbe_v1.uspp.F.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": "timeout",
+       "secs": 2100.0,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Ca3F2/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'Ca': 'Ca_pbe_v1.uspp.F.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Ca3F2/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Ca': 'Ca_pbe_v1.uspp.F.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "refs_pbe": {
+      "CaF2": {
+       "mp_id": "mp-aaaaaebl",
+       "nat": 3,
+       "e_ry_total": -162.27449827,
+       "e_ry_per_atom": -54.09149942333334,
+       "anion_fraction": 0.6666666666666666,
+       "run": {
+        "rc": 0,
+        "secs": 14.0,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Ca3F2/ref_CaF2.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Ca": {
+       "mp_id": "mp-aaaaaabt",
+       "nat": 1,
+       "e_ry_total": -74.92593215,
+       "e_ry_per_atom": -74.92593215,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 6.0,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Ca3F2/ref_Ca.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "candidate_e_ry_per_atom": -64.503670048,
+      "anion_fraction": 0.4,
+      "hull_ry_per_atom": -62.425272514,
+      "dE_ry_per_atom": -2.078397534000004,
+      "dE_eV_per_atom": -28.2780406501189,
+      "geometry": "candidate on its vc-relaxed-or-MLFF geometry; refs are MP-relaxed; consistent settings, same pseudos family (PBE)",
+      "provenance": "CALCULATED: pw.x PBE, MP structures fetched at runtime"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v18-airss-cert-r4)",
+     "hse06_light": {
+      "gap_indirect_eV": 0.0007,
+      "gap_direct_min_eV": 0.0007,
+      "vbm_eV": 16.176,
+      "cbm_eV": 16.1767,
+      "fermi_eV": 16.176,
+      "nk": 1,
+      "nbnd": 47,
+      "energy_unit_note": "Hartree->eV x 27.211386 (QE 7.x XML is Hartree)",
+      "run": {
+       "rc": 0,
+       "secs": 9.1,
+       "job_done": true,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Ca3F2/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "near-metallic at the MLFF geometry (PBE gap < 1 eV; SCF converged only because fixed occupations happened to fill); gap indicative; NOT a wide-gap insulator",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s for ALL candidates (qe_input emits &IONS but no &CELL namelist; QE aborts vc-relax without &CELL) -> all DFT numbers are on the MLFF geometry"
+     }
+    }
+   },
+   "provenance": "CALCULATED (Quantum ESPRESSO 7.6, Kaggle CPU, private kernel; verified ids=['AIRSS-MgF', 'AIRSS-AlF', 'AIRSS-Mg3F2', 'AIRSS-K2F3', 'AIRSS-Ca3F2'])"
+  },
+  "danielvking/amde-qe-v19-airss-cert-r1": {
+   "run": "v19",
+   "date": "2026-12-22",
+   "kernel": "danielvking/amde-qe-v19-airss-cert-r1",
+   "method": "AIRSS random distance-constrained structures (MLFF screen wave 1, remaining 7) -> QE PBE vc-relax + PBE SCF + HSE06 (full k 2x2x2 ecut 30; reduced light fallback recorded separately) on the MLFF geometry; MP-reference PBE hull distance at fixed anion fraction",
+   "reliability": {
+    "vc_relax": "FAILED for ALL 7 candidates in ~1.7 s (same &CELL-namelist bug as v18) -> all DFT numbers on the MLFF geometry",
+    "smearing": "occupations='fixed' without smearing: ALL 7 candidates' PBE SCF aborted with 'charge is wrong: smearing is needed' (4-51 s) -> certified metallic, no gap; refs Al and Mg3N2 also failed (metal / 40-atom timeout)",
+    "hull": "no candidate hull distances computable (candidate PBE energies missing)",
+    "verdict": "certified HONEST NEGATIVE: all 7 remaining wave-1 candidates are metallic by QE electron-count (QE aborts fixed-occupation SCF); no category-4 claim"
+   },
+   "summary": [
+    {
+     "id": "AIRSS-Ba2F3",
+     "formula": "Ba2F3",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "BaF2": true,
+      "Ba": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-BaF",
+     "formula": "BaF",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "BaF2": true,
+      "Ba": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-Zn2F3",
+     "formula": "Zn2F3",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "ZnF2": true,
+      "Zn": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-Al3F2",
+     "formula": "Al3F2",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "AlF3": true,
+      "Al": false
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-Sr3F",
+     "formula": "Sr3F",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "SrF2": true,
+      "Sr": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-Al2N",
+     "formula": "Al2N",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "AlN": true,
+      "Al": false
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    },
+    {
+     "id": "AIRSS-Mg2N",
+     "formula": "Mg2N",
+     "pbe_gap_indirect_eV": null,
+     "pbe_gap_direct_min_eV": null,
+     "hse06_gap_indirect_eV": null,
+     "hse06_job_done": false,
+     "hse06_light_gap_indirect_eV": null,
+     "hull_dE_eV_per_atom": null,
+     "hull_dE_ry_per_atom": null,
+     "hull_anion_fraction": null,
+     "hull_note": "candidate PBE energy or refs missing",
+     "hull_distance_valid": false,
+     "reliability_verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+     "refs_ok": {
+      "Mg3N2": false,
+      "Mg": true
+     },
+     "pbe_relax_job_done": false,
+     "pbe_relax_final": null
+    }
+   ],
+   "candidates": {
+    "AIRSS-Ba2F3": {
+     "formula": "Ba2F3",
+     "natoms_primitive": 5,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 19.2,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Ba2F3/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Ba': 'Ba.pbe-spn-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 7.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Ba2F3/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'Ba': 'Ba.pbe-spn-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Ba2F3/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Ba': 'Ba.pbe-spn-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "refs_pbe": {
+      "BaF2": {
+       "mp_id": "mp-aaaaabnp",
+       "nat": 3,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -533.28462966,
+       "e_ry_per_atom": -177.76154322,
+       "anion_fraction": 0.6666666666666666,
+       "run": {
+        "rc": 0,
+        "secs": 64.8,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Ba2F3/ref_BaF2.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Ba": {
+       "mp_id": "mp-aaaaaace",
+       "nat": 2,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -872.22352497,
+       "e_ry_per_atom": -436.111762485,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 82.3,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Ba2F3/ref_Ba.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v19-airss-cert-r1)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 5.5,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Ba2F3/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s (same vc-relax input bug as v18: &IONS present, &CELL namelist missing)"
+     }
+    },
+    "AIRSS-BaF": {
+     "formula": "BaF",
+     "natoms_primitive": 2,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 8.2,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-BaF/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Ba': 'Ba.pbe-spn-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 4.6,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-BaF/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'Ba': 'Ba.pbe-spn-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-BaF/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Ba': 'Ba.pbe-spn-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "refs_pbe": {
+      "BaF2": {
+       "mp_id": "mp-aaaaabnp",
+       "nat": 3,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -533.28462966,
+       "e_ry_per_atom": -177.76154322,
+       "anion_fraction": 0.6666666666666666,
+       "run": {
+        "rc": 0,
+        "secs": 66.5,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-BaF/ref_BaF2.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Ba": {
+       "mp_id": "mp-aaaaaace",
+       "nat": 2,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -872.22352497,
+       "e_ry_per_atom": -436.111762485,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 82.8,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-BaF/ref_Ba.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v19-airss-cert-r1)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 3.4,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-BaF/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s (same vc-relax input bug as v18: &IONS present, &CELL namelist missing)"
+     }
+    },
+    "AIRSS-Zn2F3": {
+     "formula": "Zn2F3",
+     "natoms_primitive": 5,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 22.0,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Zn2F3/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Zn': 'Zn_pbe_v1.uspp.F.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 6.6,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Zn2F3/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Zn': 'Zn_pbe_v1.uspp.F.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Zn2F3/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Zn': 'Zn_pbe_v1.uspp.F.UPF'}"
+     },
+     "refs_pbe": {
+      "ZnF2": {
+       "mp_id": "mp-aaaaacub",
+       "nat": 6,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -1113.35582878,
+       "e_ry_per_atom": -185.55930479666665,
+       "anion_fraction": 0.6666666666666666,
+       "run": {
+        "rc": 0,
+        "secs": 53.1,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Zn2F3/ref_ZnF2.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Zn": {
+       "mp_id": "mp-aaaaaadb",
+       "nat": 2,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -923.04485839,
+       "e_ry_per_atom": -461.522429195,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 20.7,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Zn2F3/ref_Zn.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v19-airss-cert-r1)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 3.0,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Zn2F3/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s (same vc-relax input bug as v18: &IONS present, &CELL namelist missing)"
+     }
+    },
+    "AIRSS-Al3F2": {
+     "formula": "Al3F2",
+     "natoms_primitive": 5,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 10.4,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Al3F2/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 6.0,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Al3F2/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Al3F2/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'F': 'f_pbe_v1.4.uspp.F.UPF'}"
+     },
+     "refs_pbe": {
+      "AlF3": {
+       "mp_id": "mp-aaaaaasa",
+       "nat": 8,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -364.92285372,
+       "e_ry_per_atom": -45.615356715,
+       "anion_fraction": 0.75,
+       "run": {
+        "rc": 0,
+        "secs": 159.4,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Al3F2/ref_AlF3.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Al": {
+       "mp_id": "mp-aaaaaafe",
+       "nat": 1,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": null,
+       "e_ry_per_atom": null,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 3.1,
+        "job_done": false,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Al3F2/ref_Al.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v19-airss-cert-r1)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 4.9,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Al3F2/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s (same vc-relax input bug as v18: &IONS present, &CELL namelist missing)"
+     }
+    },
+    "AIRSS-Sr3F": {
+     "formula": "Sr3F",
+     "natoms_primitive": 4,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 51.3,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Sr3F/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Sr': 'Sr_pbe_v1.uspp.F.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 8.9,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Sr3F/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Sr': 'Sr_pbe_v1.uspp.F.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.8,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Sr3F/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'F': 'f_pbe_v1.4.uspp.F.UPF', 'Sr': 'Sr_pbe_v1.uspp.F.UPF'}"
+     },
+     "refs_pbe": {
+      "SrF2": {
+       "mp_id": "mp-aaaaablt",
+       "nat": 3,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -155.20211128,
+       "e_ry_per_atom": -51.734037093333335,
+       "anion_fraction": 0.6666666666666666,
+       "run": {
+        "rc": 0,
+        "secs": 34.2,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Sr3F/ref_SrF2.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Sr": {
+       "mp_id": "mp-aaaaaafj",
+       "nat": 2,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -140.27258748,
+       "e_ry_per_atom": -70.13629374,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 68.4,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Sr3F/ref_Sr.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v19-airss-cert-r1)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 3.3,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Sr3F/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s (same vc-relax input bug as v18: &IONS present, &CELL namelist missing)"
+     }
+    },
+    "AIRSS-Al2N": {
+     "formula": "Al2N",
+     "natoms_primitive": 3,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 5.5,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Al2N/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 4.2,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Al2N/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Al2N/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Al': 'Al.pbe-n-kjpaw_psl.1.0.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}"
+     },
+     "refs_pbe": {
+      "AlN": {
+       "mp_id": "mp-aaaaaazl",
+       "nat": 4,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -84.98694379,
+       "e_ry_per_atom": -21.2467359475,
+       "anion_fraction": 0.5,
+       "run": {
+        "rc": 0,
+        "secs": 23.3,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Al2N/ref_AlN.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Al": {
+       "mp_id": "mp-aaaaaafe",
+       "nat": 1,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": null,
+       "e_ry_per_atom": null,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 3.1,
+        "job_done": false,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Al2N/ref_Al.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v19-airss-cert-r1)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 3.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Al2N/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s (same vc-relax input bug as v18: &IONS present, &CELL namelist missing)"
+     }
+    },
+    "AIRSS-Mg2N": {
+     "formula": "Mg2N",
+     "natoms_primitive": 3,
+     "pbe": {
+      "kmesh": [
+       4,
+       4,
+       4
+      ],
+      "ecutwfc": 50.0,
+      "run": {
+       "rc": 0,
+       "secs": 4.1,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Mg2N/pbe.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}, eigenvalues from data-file-schema.xml"
+     },
+     "hse06": {
+      "kmesh": [
+       2,
+       2,
+       2
+      ],
+      "ecutwfc": 30.0,
+      "run": {
+       "rc": 0,
+       "secs": 2.9,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Mg2N/hse.out"
+      },
+      "provenance": "CALCULATED: pw.x 7.6 input_dft='hse06' (exx_fraction=0.25, screening_parameter=0.2 a.u.; QE7 k-grid=exchange q-grid), ecutwfc=30 Ry, k-mesh [2, 2, 2], UPF pseudos {'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}"
+     },
+     "pbe_relax": {
+      "run": {
+       "rc": 0,
+       "secs": 1.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Mg2N/relax.out"
+      },
+      "relax_final_energy_line": null,
+      "geometry": "MLFF-relaxed CIF kept for SCF/HSE (relaxed geometry not parsed: pymatgen.io.espresso removed in pymatgen 2026); geometry caveat recorded",
+      "provenance": "CALCULATED: pw.x 7.6 vc-relax PBE, ecutwfc=50 Ry, k-mesh [4, 4, 4], UPF pseudos {'Mg': 'Mg.pbe-n-kjpaw_psl.0.3.0.UPF', 'N': 'N.pbe-n-radius_5.UPF'}"
+     },
+     "refs_pbe": {
+      "Mg3N2": {
+       "mp_id": "mp-aaaaachz",
+       "nat": 40,
+       "kmesh": [
+        2,
+        2,
+        2
+       ],
+       "e_ry_total": null,
+       "e_ry_per_atom": null,
+       "anion_fraction": 0.4,
+       "run": {
+        "rc": 0,
+        "secs": 20.1,
+        "job_done": false,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Mg2N/ref_Mg3N2.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      },
+      "Mg": {
+       "mp_id": "mp-aaaaaafx",
+       "nat": 2,
+       "kmesh": [
+        4,
+        4,
+        4
+       ],
+       "e_ry_total": -67.19712921,
+       "e_ry_per_atom": -33.598564605,
+       "anion_fraction": 0.0,
+       "run": {
+        "rc": 0,
+        "secs": 9.2,
+        "job_done": true,
+        "version": "7.6",
+        "out": "/kaggle/working/qe_AIRSS-Mg2N/ref_Mg.out"
+       },
+       "provenance": "CALCULATED: pw.x 7.6 PBE SCF on the MP structure"
+      }
+     },
+     "hull": {
+      "note": "candidate PBE energy or refs missing"
+     },
+     "provenance": "CALCULATED (Quantum ESPRESSO, Kaggle CPU, private kernel danielvking/amde-qe-v19-airss-cert-r1)",
+     "hse06_light": {
+      "run": {
+       "rc": 0,
+       "secs": 2.7,
+       "job_done": false,
+       "version": "7.6",
+       "out": "/kaggle/working/qe_AIRSS-Mg2N/hse_light.out"
+      },
+      "kmesh": [
+       1,
+       1,
+       1
+      ],
+      "ecutwfc": 24.0,
+      "note": "REDUCED-SETTINGS HSE06 (k 1x1x1, ecut 24): partial certification, not comparable to converged-HSE numbers"
+     },
+     "reliability": {
+      "verdict": "PBE SCF ABORTED (job_done=false after seconds; QE 'charge is wrong: smearing is needed' for metallic system with occupations='fixed') -> NO certified gap; candidate is metallic",
+      "hull_distance_valid": false,
+      "vc_relax": "FAILED in ~1.7 s (same vc-relax input bug as v18: &IONS present, &CELL namelist missing)"
+     }
+    }
+   },
+   "provenance": "CALCULATED (Quantum ESPRESSO 7.6, Kaggle CPU, private kernel; verified ids=['AIRSS-Ba2F3', 'AIRSS-BaF', 'AIRSS-Zn2F3', 'AIRSS-Al3F2', 'AIRSS-Sr3F', 'AIRSS-Al2N', 'AIRSS-Mg2N'])"
   }
  }
 }

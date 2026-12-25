@@ -1,7 +1,7 @@
 {
-  "id": "danielvking/lane-e-drho-screen-v8",
-  "title": "Lane E Drho Screen V8",
-  "code_file": "el_drho_screen.py",
+  "id": "danielvking/lane-e-stability-scan",
+  "title": "Lane E Stability Scan",
+  "code_file": "el_stability_scan.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,

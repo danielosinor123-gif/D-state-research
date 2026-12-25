@@ -1,0 +1,13 @@
+{
+  "id": "danielvking/amde-qe-v19-airss-cert-r1",
+  "title": "AMDE QE V19 AIRSS Cert R1",
+  "code_file": "amde_qe_airss_cert_v19.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": []
+}

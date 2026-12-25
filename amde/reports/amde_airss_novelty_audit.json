@@ -1,0 +1,2804 @@
+{
+ "date": "2026-12-22",
+ "kernels": [
+  "danielvking/amde-qe-v18-airss-cert-r4",
+  "danielvking/amde-qe-v19-airss-cert-r1"
+ ],
+ "candidates": {
+  "AIRSS-MgF": {
+   "formula": "MgF",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "F",
+      "Mg"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "F",
+    "Mg"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "MgF",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"MgF\"",
+      "hits": [
+       {
+        "title": "MGF: Mixed Gaussian Flow for Diverse Trajectory Prediction",
+        "doi": null,
+        "year": "2024",
+        "arxiv_id": "2402.12238v2",
+        "authors": [
+         "Jiahe Chen",
+         "Jinkun Cao",
+         "Dahua Lin",
+         "Kris Kitani",
+         "Jiangmiao Pang"
+        ],
+        "abstract": "To predict future trajectories, the normalizing flow with a standard Gaussian prior suffers from weak diversity. The ineffectiveness comes from the conflict between the fact of asymmetric and multi-modal distribution of likely outcomes and symmetric and single-modal original distribution and supervision losses. Instead, we propose constructing a mixed Gaussian prior for a normalizing flow model for trajectory prediction. The prior is constructed by analyzing the trajectory patterns in the training samples without requiring extra annotations while showing better expressiveness and being multi-m",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Spectroscopy of laser cooling transitions in MgF",
+        "doi": "10.1103/PhysRevA.110.023110",
+        "year": "2024",
+        "arxiv_id": "2403.11785v2",
+        "authors": [
+         "Nickolas H. Pilgram",
+         "Benjamin Baldwin",
+         "David S. La Mantia",
+         "Stephen P. Eckel",
+         "Eric B. Norrgard"
+        ],
+        "abstract": "We measure the complete set of transition frequencies necessary to laser cool and trap MgF molecules. Specifically, we report the frequency of multiple low $J$ transitions of the $X^2Σ^+(v^{\\prime\\prime}=0,1) \\rightarrow A^2Π_{1/2}(v^\\prime=0)$, $X^2Σ^+(v^{\\prime\\prime}=1,2) \\rightarrow A^2Π_{1/2}(v^\\prime=1)$, and $X^2Σ^+(v^{\\prime\\prime}=1) \\rightarrow B^2Σ^+(v^{\\prime}=0)$ bands of MgF. The measured $X^2Σ^+(v^{\\prime\\prime}=1)\\rightarrow B^2Σ^+(v^\\prime=0)$ spectrum allowed the spin-rotation and hyperfine parameters of the $B^2Σ^+(v=0)$ state of MgF to be determined. Furthermore, we demonst",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1103/PhysRevA.110.023110",
+        "crossref_title": "Spectroscopy of laser-cooling transitions in MgF"
+       },
+       {
+        "title": "Radiative Decay Rate and Branching Fractions of MgF",
+        "doi": "10.1103/physreva.108.032809",
+        "year": "2023",
+        "arxiv_id": "2303.16276v1",
+        "authors": [
+         "Eric Norrgard",
+         "Yuly Chamorro",
+         "Catherine Cooksey",
+         "Stephen Eckel",
+         "Nickolas Pilgram"
+        ],
+        "abstract": "We report measured and calculated values of radiative decay rates and vibrational branching fractions for the A$^2Π$ state of MgF. The decay rate measurements use time-correlated single photon counting with roughly 1% total uncertainty. Branching-fraction measurements are performed using two calibrated imaging systems to achieve few percent total uncertainty. We use the highly accurate multireference relativistic ab initio methods to calculate the Franck-Condon factors and transition dipole moments required to determine the decay rates and the branching fractions. The measurements provide a pr",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1103/physreva.108.032809",
+        "crossref_title": "Radiative decay rate and branching fractions of MgF"
+       },
+       {
+        "title": "Three-dimensional modeling magneto-optical trapping of MgF molecule with multilevel rate equations",
+        "doi": "10.1103/PhysRevA.99.033408",
+        "year": "2019",
+        "arxiv_id": "1903.00609v1",
+        "authors": [
+         "Supeng Xu",
+         "Meng Xia",
+         "Ruoxi Gu",
+         "Yanning Yin",
+         "Liang Xu"
+        ],
+        "abstract": "We present a theoretical study of magneto-optical trapping (MOT) force exerted on magnesium monofluoride (MgF) with 3D rate equations, in which we have considered the complex vibrational and rotational levels and the effects of small internal splittings and degeneracies,including fine and hyperfine structures and the magnetic quantum numbers. We investigate the feasibility of MOT for MgF with a very small excited state g-factor ($g_{e} = -0.0002$) and a large radiative decay reate ($Γ = 2π\\times22$MHz) for the electronic transition of X$^2Σ^{+}$ to A$^2Π_{1/2}$ states. We also optimize the MOT",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Entanglement via rotational blockade of MgF molecules in a magic potential",
+        "doi": "10.1039/D0CP04042H",
+        "year": "2020",
+        "arxiv_id": "2008.01293v1",
+        "authors": [
+         "Eunmi Chae"
+        ],
+        "abstract": "Diatomic polar molecules are one of the most promising platforms of quantum computing due to their rich internal states and large electric dipole moments. Here, we propose entangling rotational states of adjacent polar molecules via a strong electric dipole-dipole interaction. The splitting of 1.27 kHz between two entangled states is predicted for MgF molecules in an optical tweezer array. The resolution of the entangled states can be achieved in a magic potential for the molecules where the rotational states have the same trap frequencies. The magic potential can be formed by tuning the angle",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Optimization of experimental parameters for laser-slowing and magneto-optical trapping of MgF molecules",
+        "doi": null,
+        "year": "2025",
+        "arxiv_id": "2511.16022v1",
+        "authors": [
+         "Dongkyu Lim",
+         "Eunmi Chae"
+        ],
+        "abstract": "Diatomic molecules are promising systems for quantum science applications due to their complex energy structures and strong dipole-dipole interactions. Achieving ultracold temperatures is essential for these applications, but the complexity of molecular energy levels requires precise optimization of experimental parameters for laser slowing and magneto-optical trapping (MOT). Here, we simulate and optimize the complete process of slowing and trapping MgF molecules, from a buffer-gas beam source to MOT capture, using Bayesian optimization. By combining laser slowing and MOT simulations, we iden",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Closed-form Characterization of the MGF of AoI in Energy Harvesting Status Update Systems",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2105.07074v2",
+        "authors": [
+         "Mohamed A. Abd-Elmagid",
+         "Harpreet S. Dhillon"
+        ],
+        "abstract": "This paper considers a real-time status update system in which an energy harvesting (EH)-powered transmitter node observes some physical process, and sends its sensed measurements in the form of status updates to a destination node. The status update and harvested energy packets are assumed to arrive at the transmitter according to independent Poisson processes, and the service time of each status update is assumed to be exponentially distributed. We quantify the freshness of status updates when they reach the destination using the concept of Age of Information (AoI). Unlike most of the existi",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Optical cycling of MgF molecules within the hyperfine states in X(N=1) state",
+        "doi": null,
+        "year": "2025",
+        "arxiv_id": "2506.23507v1",
+        "authors": [
+         "Kikyeong Kwon",
+         "Seunghwan Roh",
+         "Youngju Cho",
+         "Yongwoong Lee",
+         "Eunmi Chae"
+        ],
+        "abstract": "We investigated the optical cycling effect of the $\\mathrm{X}^2Σ(v=0,\\ N=1^-) - \\mathrm{A}^2Π_{1/2}(v'=0,\\ J'=1/2^+)$ band of MgF molecules, specifically the $\\mathrm{P_1/Q_{12}(1)}$ transition, which serves as the main transition in the quasi-closed cycling scheme for the laser cooling. A higher number of scattered photons was observed when all three frequency components of the $\\mathrm{P_1/Q_{12}(1)}$ transition were simultaneously applied using acousto-optic modulators (AOMs). Optimal conditions were identified by scanning the detuning of frequency components, the laser beam power ratio, an",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"MgF\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2020.125608",
+        "crossref_title": "Growth of different faces in a body centered cubic lattice: A case of the phase-field-crystal modeling"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2003.11.111",
+        "crossref_title": "Single crystal growth of skutterudite CoP3 under high pressure"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [
+     {
+      "source": "formula",
+      "title": "MGF: Mixed Gaussian Flow for Diverse Trajectory Prediction",
+      "doi": null,
+      "year": "2024",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Spectroscopy of laser cooling transitions in MgF",
+      "doi": "10.1103/PhysRevA.110.023110",
+      "year": "2024",
+      "provenance": "crossref:10.1103/PhysRevA.110.023110",
+      "verified": true
+     },
+     {
+      "source": "formula",
+      "title": "Radiative Decay Rate and Branching Fractions of MgF",
+      "doi": "10.1103/physreva.108.032809",
+      "year": "2023",
+      "provenance": "crossref:10.1103/physreva.108.032809",
+      "verified": true
+     },
+     {
+      "source": "formula",
+      "title": "Three-dimensional modeling magneto-optical trapping of MgF molecule with multilevel rate equations",
+      "doi": "10.1103/PhysRevA.99.033408",
+      "year": "2019",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Entanglement via rotational blockade of MgF molecules in a magic potential",
+      "doi": "10.1039/D0CP04042H",
+      "year": "2020",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Optimization of experimental parameters for laser-slowing and magneto-optical trapping of MgF molecules",
+      "doi": null,
+      "year": "2025",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Closed-form Characterization of the MGF of AoI in Energy Harvesting Status Update Systems",
+      "doi": null,
+      "year": "2021",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Optical cycling of MgF molecules within the hyperfine states in X(N=1) state",
+      "doi": null,
+      "year": "2025",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     }
+    ],
+    "n_mentions": 8,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-AlF": {
+   "formula": "AlF",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "Al",
+      "F"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "Al",
+    "F"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": 0.3086,
+    "pbe_gap_direct_min_eV": 0.7129,
+    "hse06_gap_indirect_eV": 0.4881,
+    "hse06_gap_direct_min_eV": 2.7146,
+    "hse06_job_done": true,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate anion fraction not bracketed by refs"
+   },
+   "db_classify": {
+    "formula": "AlF",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"AlF\"",
+      "hits": [
+       {
+        "title": "The ALF (Algorithms for Lattice Fermions) project release 2.4. Documentation for the auxiliary-field quantum Monte Carlo code",
+        "doi": "10.21468/SciPostPhysCodeb.1-v2.4",
+        "year": "2020",
+        "arxiv_id": "2012.11914v8",
+        "authors": [
+         " ALF Collaboration",
+         "F. F. Assaad",
+         "M. Bercx",
+         "F. Goth",
+         "A. Götz"
+        ],
+        "abstract": "The Algorithms for Lattice Fermions package provides a general code for the finite-temperature and projective auxiliary-field quantum Monte Carlo algorithm. The code is engineered to be able to simulate any model that can be written in terms of sums of single-body operators, of squares of single-body operators and single-body operators coupled to a bosonic field with given dynamics. The package includes five pre-defined model classes: SU(N) Kondo, SU(N) Hubbard, SU(N) t-V and SU(N) models with long range Coulomb repulsion on honeycomb, square and N-leg lattices, as well as $Z_2$ unconstrained ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.21468/SciPostPhysCodeb.1-v2.4",
+        "crossref_title": "The ALF (Algorithms for Lattice Fermions) project release 2.4. Documentation for the auxiliary-field quantum Monte Carlo code"
+       },
+       {
+        "title": "Ricci Flow on ALF manifolds",
+        "doi": null,
+        "year": "2025",
+        "arxiv_id": "2510.21997v1",
+        "authors": [
+         "Dain Kim",
+         "Tristan Ozuch"
+        ],
+        "abstract": "We prove that on ALF $n$-manifolds with $n\\ge 4$ the Ricci flow preserves the ALF structure, and develop a weighted Fredholm framework adapted to ALF manifolds. Motivated by Perelman's $λ$-functional, we define a renormalized functional $λ_{\\mathrm{ALF}}$ whose gradient flow is the Ricci flow. It is built from a relative mass with respect to a reference Ricci-flat metric at infinity. This yields a natural notion of variational and linear stability for Ricci-flat ALF $4$-metrics and lets us show that the conformally Kähler, non-hyperkähler examples are dynamically unstable along Ricci flow. We ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Structures de Weyl ALF",
+        "doi": null,
+        "year": "2010",
+        "arxiv_id": "1011.2916v1",
+        "authors": [
+         "Guillaume Vassal"
+        ],
+        "abstract": "In this paper, we introduce the notions of ALF Weyl connection and of associated mass, and we prouve the positive mass theorem for the ALF Weyl structures.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Continuous thermochemical sources of AlF molecules",
+        "doi": null,
+        "year": "2026",
+        "arxiv_id": "2604.04509v1",
+        "authors": [
+         "Pulkit Kukreja",
+         "Priyansh Agarwal",
+         "Maximilian Doppelbauer",
+         "Jionghao Cai",
+         "Xiangyue Liu"
+        ],
+        "abstract": "The AlF molecule, currently subject to laser cooling and trapping efforts, has the advantage that it can be efficiently produced in a thermochemical reaction between sublimated aluminum trifluoride and aluminum metal. Here we present a series of experiments with continuous molecular beam sources of AlF, utilising this reaction. We demonstrate a compact AlF molecular beam oven whose total far-field brightness is $5\\times 10^{15}$ molecules per steradian per second at 923~K, just below the melting temperature of aluminum metal. The continuous output from the oven begins to exceed the peak bright",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Construction of higher-dimensional ALF Calabi-Yau metrics",
+        "doi": null,
+        "year": "2023",
+        "arxiv_id": "2306.01866v2",
+        "authors": [
+         "Daheng Min"
+        ],
+        "abstract": "Roughly speaking, an ALF metric of real dimension 4n should be a metric such that it has a (4n-1)-dimensional asymptotic cone, the volume growth of this metric is of order 4n-1 and its sectional curvature tends to 0 at infinity. In this paper, we first show that the Taub-NUT deformation of a hyperkähler cone with respect to a locally free S1-symmetry is ALF hyperkähler. Using this metric at infinity, we establish the existence of ALF Calabi-Yau metric on certain crepant resolutions. In particular, we prove that there exist ALF Calabi-Yau metrics on canonical bundles of classical homogeneous Fa",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "On toric Hermitian ALF gravitational instantons",
+        "doi": "10.1007/s00220-022-04562-z",
+        "year": "2021",
+        "arxiv_id": "2112.12711v2",
+        "authors": [
+         "Olivier Biquard",
+         "Paul Gauduchon"
+        ],
+        "abstract": "We give a classification of toric, Hermitian, Ricci flat, ALF Riemannian metrics in dimension 4, including metrics with conical singularities. The only smooth examples are on one hand the hyperKaehler ALF metrics, on the other hand, the Kerr, Taub-NUT and Chen-Teo metrics. There are examples with conical singularities with infinitely many distinct topologies. We provide explicit formulas.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "From ALE to ALF gravitational instantons. II",
+        "doi": null,
+        "year": "2013",
+        "arxiv_id": "1304.3342v1",
+        "authors": [
+         "Hugues Auvray"
+        ],
+        "abstract": "This paper is the sequel of our previous article \"From ALE to ALF gravitational instantons\", where we constructed ALF hyperkahler metrics on minimal resolutions of dihedral Kleinian singularities. In the present article we generalize the construction to smooth deformations of these Kleinian singularities, with help of the computation of the asymptotics of the ALE gravitational instantons.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "On the existence of toric ALE and ALF gravitational instantons",
+        "doi": "10.1007/s00023-026-01767-z",
+        "year": "2026",
+        "arxiv_id": "2604.15159v2",
+        "authors": [
+         "Hari K. Kunduri",
+         "James Lucietti"
+        ],
+        "abstract": "We establish existence and uniqueness results for asymptotically locally Euclidean (ALE) and asymptotically locally flat (ALF) gravitational instantons. In particular, we prove the existence of a unique, Ricci-flat, toric ALE and ALF gravitational instanton, for every admissible rod structure, that is smooth up to possible conical singularites. We also give an elementary proof that any toric ALE or ALF self-dual instanton is a multi-Eguchi-Hanson or multi-Taub-NUT solution.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Effect of increasing acid detergent soluble crude protein and acid detergent lignin on equine in vitro hemicellulose and cellulose digestibility at 48 and 72 h within the Daisy",
+        "doi": "10.1016/j.jevs.2026.106249",
+        "year": "2026",
+        "journal": "J Equine Vet Sci",
+        "cited_by": null,
+        "source_api": "pubmed",
+        "negative_evidence": [
+         "Overall, increasing ADSCP/hemicellulose did not improve IVHD or IVCD, likely due to increased lignification.",
+         "However, increased incubation time improved IVCD, indicating an enzymatic lag time required for cellulose degradation in the horse hindgut."
+        ],
+        "verified": false,
+        "provenance": "pubmed (unverified)"
+       }
+      ],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"AlF\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "The ALF (Algorithms for Lattice Fermions) project release 2.4. Documentation for the auxiliary-field quantum Monte Carlo code",
+        "doi": "10.21468/SciPostPhysCodeb.1-v2.4",
+        "year": "2020",
+        "arxiv_id": "2012.11914v8",
+        "authors": [
+         " ALF Collaboration",
+         "F. F. Assaad",
+         "M. Bercx",
+         "F. Goth",
+         "A. Götz"
+        ],
+        "abstract": "The Algorithms for Lattice Fermions package provides a general code for the finite-temperature and projective auxiliary-field quantum Monte Carlo algorithm. The code is engineered to be able to simulate any model that can be written in terms of sums of single-body operators, of squares of single-body operators and single-body operators coupled to a bosonic field with given dynamics. The package includes five pre-defined model classes: SU(N) Kondo, SU(N) Hubbard, SU(N) t-V and SU(N) models with long range Coulomb repulsion on honeycomb, square and N-leg lattices, as well as $Z_2$ unconstrained ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.21468/SciPostPhysCodeb.1-v2.4",
+        "crossref_title": "The ALF (Algorithms for Lattice Fermions) project release 2.4. Documentation for the auxiliary-field quantum Monte Carlo code"
+       },
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2020.125608",
+        "crossref_title": "Growth of different faces in a body centered cubic lattice: A case of the phase-field-crystal modeling"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [
+     {
+      "source": "formula",
+      "title": "The ALF (Algorithms for Lattice Fermions) project release 2.4. Documentation for the auxiliary-field quantum Monte Carlo code",
+      "doi": "10.21468/SciPostPhysCodeb.1-v2.4",
+      "year": "2020",
+      "provenance": "crossref:10.21468/SciPostPhysCodeb.1-v2.4",
+      "verified": true
+     },
+     {
+      "source": "formula",
+      "title": "Ricci Flow on ALF manifolds",
+      "doi": null,
+      "year": "2025",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Structures de Weyl ALF",
+      "doi": null,
+      "year": "2010",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Continuous thermochemical sources of AlF molecules",
+      "doi": null,
+      "year": "2026",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Construction of higher-dimensional ALF Calabi-Yau metrics",
+      "doi": null,
+      "year": "2023",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "On toric Hermitian ALF gravitational instantons",
+      "doi": "10.1007/s00220-022-04562-z",
+      "year": "2021",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "From ALE to ALF gravitational instantons. II",
+      "doi": null,
+      "year": "2013",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "On the existence of toric ALE and ALF gravitational instantons",
+      "doi": "10.1007/s00023-026-01767-z",
+      "year": "2026",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     }
+    ],
+    "n_mentions": 8,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-Mg3F2": {
+   "formula": "Mg3F2",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "F",
+      "Mg"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "F",
+    "Mg"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": 0.0088,
+    "pbe_gap_direct_min_eV": 0.1792,
+    "hse06_gap_indirect_eV": 0.1227,
+    "hse06_gap_direct_min_eV": 0.4906,
+    "hse06_job_done": true,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": -3.4525828568896304,
+    "hull_dE_valid": false,
+    "hull_note": "INVALID: fixed-occupation metallic SCF energy not comparable to refs; excluded from novelty classification"
+   },
+   "db_classify": {
+    "formula": "Mg3F2",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"Mg3F2\"",
+      "hits": [],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"Mg3F2\" crystal OR phase OR structure",
+      "hits": [],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-K2F3": {
+   "formula": "K2F3",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "F",
+      "K"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "F",
+    "K"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "K2F3",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"K2F3\"",
+      "hits": [
+       {
+        "title": "Tingkat Kesegaran Bunga Krisan Potong Yang DirendamDalam Campuran Air Kelapa Dan Larutan Gula PasirDengan Penambahan Ekstrak Buah Belimbing Wuluh",
+        "doi": null,
+        "year": 2016,
+        "journal": null,
+        "cited_by": 1,
+        "source_api": "openalex",
+        "negative_evidence": [
+         "From the analysis of the test of Anava two lines\r\nobtained at the test result of interaction between the concentration of a solution of\r\ncoconut water with wuluh star fruit extract significant value p = 0,564 (p 0.05 >)\r\nmeans that there is no significant difference or granting of coconut water and "
+        ],
+        "verified": false,
+        "provenance": "openalex (unverified)"
+       }
+      ],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"K2F3\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2020.125608",
+        "crossref_title": "Growth of different faces in a body centered cubic lattice: A case of the phase-field-crystal modeling"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2003.11.111",
+        "crossref_title": "Single crystal growth of skutterudite CoP3 under high pressure"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-Ca3F2": {
+   "formula": "Ca3F2",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "Ca",
+      "F"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "Ca",
+    "F"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": 0.0847,
+    "pbe_gap_direct_min_eV": 0.1468,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": 0.0007,
+    "hull_dE_eV_per_atom": -28.2780406501189,
+    "hull_dE_valid": false,
+    "hull_note": "INVALID: fixed-occupation metallic SCF energy not comparable to refs; excluded from novelty classification"
+   },
+   "db_classify": {
+    "formula": "Ca3F2",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"Ca3F2\"",
+      "hits": [],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"Ca3F2\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2020.125608",
+        "crossref_title": "Growth of different faces in a body centered cubic lattice: A case of the phase-field-crystal modeling"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2003.11.111",
+        "crossref_title": "Single crystal growth of skutterudite CoP3 under high pressure"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-Ba2F3": {
+   "formula": "Ba2F3",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "Ba",
+      "F"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "Ba",
+    "F"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "Ba2F3",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"Ba2F3\"",
+      "hits": [],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"Ba2F3\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "unverified-doi (arxiv)"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2003.11.111",
+        "crossref_title": "Single crystal growth of skutterudite CoP3 under high pressure"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-BaF": {
+   "formula": "BaF",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "Ba",
+      "F"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "Ba",
+    "F"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "BaF",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"BaF\"",
+      "hits": [
+       {
+        "title": "Measuring the electric dipole moment of the electron in BaF",
+        "doi": "10.1140/epjd/e2018-90192-9",
+        "year": "2018",
+        "arxiv_id": "1804.10012v1",
+        "authors": [
+         "The NL-eEDM collaboration",
+         " :",
+         "Parul Aggarwal",
+         "Hendrick L. Bethlem",
+         "Anastasia Borschevsky"
+        ],
+        "abstract": "We investigate the merits of a measurement of the permanent electric dipole moment of the electron ($e$EDM) with barium monofluoride molecules, thereby searching for phenomena of CP violation beyond those incorporated in the Standard Model of particle physics. Although the BaF molecule has a smaller enhancement factor in terms of the effective electric field than other molecules used in current studies (YbF, ThO and ThF$^+$), we show that a competitive measurement is possible by combining Stark-deceleration, laser-cooling and an intense primary cold source of BaF molecules. With the long coher",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1140/epjd/e2018-90192-9",
+        "crossref_title": "Measuring the electric dipole moment of the electron in BaF"
+       },
+       {
+        "title": "Relativistic coupled-cluster study of BaF in search of $\\mathcal{CP}$ violation",
+        "doi": "10.1088/1361-6455/ab84c8",
+        "year": "2020",
+        "arxiv_id": "2002.02505v1",
+        "authors": [
+         "Kaushik Talukdar",
+         "Malaya K. Nayak",
+         "Nayana Vaval",
+         "Sourav Pal"
+        ],
+        "abstract": "BaF is one of the potential candidates for the experimental search of the electric dipole moment of the electron (eEDM). The NL-eEDM collaboration is building a new experimental set up to measure the eEDM using the BaF molecule [The NL-eEDM collaboration, Eur. Phys. J. D (2018) 72: 197]. To analyze the results of such an experiment, one would require the accurate value of the molecular ${\\mathcal{P,T}}$-odd interaction parameters that cannot be measured from any experiment. In this work, we report the precise value of the ${\\mathcal{P,T}}$-odd interaction parameters of the BaF molecule obtaine",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1088/1361-6455/ab84c8",
+        "crossref_title": "Relativistic coupled-cluster study of BaF in search of\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mi>CP</mml:mi>\n                    </mml:math>\n                    violation"
+       },
+       {
+        "title": "Blue-detuned Magneto-optical Trap of BaF molecules",
+        "doi": null,
+        "year": "2025",
+        "arxiv_id": "2506.12892v1",
+        "authors": [
+         "Zixuan Zeng",
+         "Shoukang Yang",
+         "Shuhua Deng",
+         "Bo Yan"
+        ],
+        "abstract": "We report the realization of a blue-detuned magneto-optical trap (BDM) of BaF molecules. The (1 + 1) type BDM and (1 + 2) type conveyor-belt MOT are explored. While the (1+1) BDM provides only weak trapping force, the conveyor-belt MOT significantly compresses the molecular cloud, achieving a radius of 320(20) μm, a temperature of 240(60) μK, and a peak density of 1.3{\\times}10^7 cm^{-3}, representing a significant improvement over the red MOT. Interestingly, the conveyor-belt MOT of BaF exhibits a large capture velocity, and the loading efficiency from red MOT reaches near unity even without ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Enhancement of the electric dipole moment of the electron in BaF molecule",
+        "doi": "10.1103/PhysRevA.56.R3326",
+        "year": "1997",
+        "arxiv_id": "9707011v1",
+        "authors": [
+         "M. Kozlov",
+         "A. Titov",
+         "N. Mosyagin",
+         "P. Souchko"
+        ],
+        "abstract": "We report results of ab initio calculation of the spin-rotational Hamiltonian parameters including P- and P,T-odd terms for the BaF molecule. The ground state wave function of BaF molecule is found with the help of the Relativistic Effective Core Potential method followed by the restoration of molecular four-component spinors in the core region of barium in the framework of a non-variational procedure. Core polarization effects are included with the help of the atomic Many Body Perturbation Theory for Barium atom. For the hyperfine constants the accuracy of this method is about 5-10%.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "A cryogenic apparatus with a rotatable substrate for matrix isolation spectroscopy of BaF in neon crystals down to 3.2 K",
+        "doi": null,
+        "year": "2026",
+        "arxiv_id": "2610.05148v1",
+        "authors": [
+         "Alessandro Lippi",
+         "Diego Bisero",
+         "Caterina Braggio",
+         "Giovanni Carugno",
+         "Roberto Calabrese"
+        ],
+        "abstract": "We present a new experimental apparatus for matrix isolation spectroscopy capable of growing cryogenic crystal matrices doped with barium monofluoride (BaF), a candidate for measurements of the electron electric dipole moment (eEDM). \\\\ In this work, BaF molecules are produced in a cryogenic buffer-gas source and used to dope a neon matrix grown on a substrate, cooled by a cryocooler, reaching temperatures as low as 3.2 K. A rotatable flange allows for multiple substrate orientations, optimizing spectroscopic investigations and matrix crystal growth. \\\\ Fluorescence emission analysis of BaF in",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Cold collision and high-resolution spectroscopy of buffer gas cooled BaF Molecule",
+        "doi": "10.1103/PhysRevA.95.032701",
+        "year": "2016",
+        "arxiv_id": "1612.07449v1",
+        "authors": [
+         "Wenhao Bu",
+         "Tao Chen",
+         "Guitao Lv",
+         "Bo Yan"
+        ],
+        "abstract": "We reported a detailed experimental study of the cold collision of Barium monofluoride (BaF) with buffer gas and the high-resolution spectroscopy relevant with direct laser cooling. BaF molecules are efficiently produced with laser ablation and buffer-gas cooled in a cryogenic apparatus. The laser cooling relevant transition $|X^2Σ, v=0, N=1\\rangle$ to $|A^2Π, v'=0, J'=1/2\\rangle$ is identified. The collision cross section with buffer gas is measured to be $1.4(7)\\times10^{-14} cm^{-2}$, which is very suitable for buffer gas cooling. Both rotational and vibrational temperatures are effectively",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Calculation of the local environment of a barium monofluoride molecule in an argon matrix: A step towards using matrix-isolated BaF for determining the electron electric dipole moment",
+        "doi": "10.1080/00268976.2023.2198044",
+        "year": "2022",
+        "arxiv_id": "2212.09232v2",
+        "authors": [
+         "R. L. Lambo",
+         "G. K. Koyanagi",
+         "A. Ragyanszki",
+         "M. Horbatsch",
+         "R. Fournier"
+        ],
+        "abstract": "The local environment of a barium monofluoride (BaF) molecule embedded in an argon matrix is calculated. A substitution of a BaF molecule for four Ar atoms is found to be strongly favoured compared to substitutions for other numbers of Ar atoms. The equilibrium positions of the BaF molecule and its nearby Ar neighbours are found by minimizing the total energy. The potential barrier that prevents the migration of the BaF molecule within the solid and the barrier that prevents its rotation are calculated. At the cryogenic temperatures used by the EDM$^3$ collaboration, these barriers are suffici",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Radiative deflection of a BaF molecular beam from the optical cycling",
+        "doi": "10.1103/PhysRevA.96.053401",
+        "year": "2017",
+        "arxiv_id": "1709.07602v1",
+        "authors": [
+         "Tao Chen",
+         "Wenhao Bu",
+         "Bo Yan"
+        ],
+        "abstract": "We demonstrate a quasi optical cycling for the $X(v=0)\\to A(v'=0)$ transition and a radiative force induced deflection on the buffer-gas cooled BaF molecular beam. The laser induced fluorescence enhancement with additional sidebands and a polarization modulation scheme indicates that the hyperfine states and the Zeeman sublevels are closed. The quasi optical cycling by repumping the $X(v=1)\\to A(v'=0)$ leads to a $\\sim$ 0.8 mm deflection of the beam via scattering $\\sim$ 150 photons per molecule, in good agreement with the predictions from our multi-level rate equation model. Further improveme",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Cognitive correlates of IFN-α activity in post-treatment Lyme disease syndrome.",
+        "doi": "10.17226/27462",
+        "year": "2027",
+        "journal": "Brain Behav Immun Health",
+        "cited_by": null,
+        "source_api": "pubmed",
+        "negative_evidence": [
+         "Total anti-neural antibody reactivity did not show a significant relationship with cognitive performance."
+        ],
+        "verified": false,
+        "provenance": "pubmed (unverified)"
+       },
+       {
+        "title": "LytM family endopeptidase LmdC is controlled by regulated autoprocessing and proteolytic destruction in ",
+        "doi": "10.1128/jb.00545-26",
+        "year": "2026",
+        "journal": "J Bacteriol",
+        "cited_by": null,
+        "source_api": "pubmed",
+        "negative_evidence": [
+         "We have discovered that LmdC is autocatalytically cleaved into N- and C-terminal domains that are then degraded by the carboxyl-terminal processing proteases Prc and CtpA, respectively.",
+         "In this scenario, the potential for any free LmdC to cleave peptidoglycan at the wrong place would be prevented by its immediate autoprocessing and degradation."
+        ],
+        "verified": false,
+        "provenance": "pubmed (unverified)"
+       },
+       {
+        "title": "Galantamine promotes autophagic flux by enhancing lysosomal function thereby alleviating ischemic stroke injury.",
+        "doi": "10.1016/j.bcp.2026.118752",
+        "year": "2026",
+        "journal": "Biochem Pharmacol",
+        "cited_by": null,
+        "source_api": "pubmed",
+        "negative_evidence": [
+         "A single intraperitoneal (i.p.) dose of Gal (0.3, 1, and 3 mg·kg-1) ameliorated acute injury, whereas 30-day Gal administration (3 mg·kg-1, i.p.) alleviated neurobehavioral deficits during recovery; these effects were reversed by methyllycaconitine citrate (MLA, 6 mg·kg-1, i.p.).",
+         "Mechanistically, Gal restored autophagic flux by enhancing lysosomal function and reducing autophagosome and substrate accumulation in both phases, an effect reversed by MLA.",
+         "Gal inhibited protein kinase B (AKT) activation and promoted transcription factor EB (TFEB) nuclear translocation during both phases; these effects were also reversed by MLA."
+        ],
+        "verified": false,
+        "provenance": "pubmed (unverified)"
+       }
+      ],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"BaF\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2020.125608",
+        "crossref_title": "Growth of different faces in a body centered cubic lattice: A case of the phase-field-crystal modeling"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "unverified-doi (arxiv)"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2003.11.111",
+        "crossref_title": "Single crystal growth of skutterudite CoP3 under high pressure"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [
+     {
+      "source": "formula",
+      "title": "Measuring the electric dipole moment of the electron in BaF",
+      "doi": "10.1140/epjd/e2018-90192-9",
+      "year": "2018",
+      "provenance": "crossref:10.1140/epjd/e2018-90192-9",
+      "verified": true
+     },
+     {
+      "source": "formula",
+      "title": "Relativistic coupled-cluster study of BaF in search of $\\mathcal{CP}$ violation",
+      "doi": "10.1088/1361-6455/ab84c8",
+      "year": "2020",
+      "provenance": "crossref:10.1088/1361-6455/ab84c8",
+      "verified": true
+     },
+     {
+      "source": "formula",
+      "title": "Blue-detuned Magneto-optical Trap of BaF molecules",
+      "doi": null,
+      "year": "2025",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Enhancement of the electric dipole moment of the electron in BaF molecule",
+      "doi": "10.1103/PhysRevA.56.R3326",
+      "year": "1997",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "A cryogenic apparatus with a rotatable substrate for matrix isolation spectroscopy of BaF in neon crystals down to 3.2 K",
+      "doi": null,
+      "year": "2026",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Cold collision and high-resolution spectroscopy of buffer gas cooled BaF Molecule",
+      "doi": "10.1103/PhysRevA.95.032701",
+      "year": "2016",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Calculation of the local environment of a barium monofluoride molecule in an argon matrix: A step towards using matrix-isolated BaF for determining the electron electric dipole moment",
+      "doi": "10.1080/00268976.2023.2198044",
+      "year": "2022",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     },
+     {
+      "source": "formula",
+      "title": "Radiative deflection of a BaF molecular beam from the optical cycling",
+      "doi": "10.1103/PhysRevA.96.053401",
+      "year": "2017",
+      "provenance": "arxiv (unverified)",
+      "verified": false
+     }
+    ],
+    "n_mentions": 8,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-Zn2F3": {
+   "formula": "Zn2F3",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "F",
+      "Zn"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "F",
+    "Zn"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "Zn2F3",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"Zn2F3\"",
+      "hits": [],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"Zn2F3\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2020.125608",
+        "crossref_title": "Growth of different faces in a body centered cubic lattice: A case of the phase-field-crystal modeling"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2003.11.111",
+        "crossref_title": "Single crystal growth of skutterudite CoP3 under high pressure"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-Al3F2": {
+   "formula": "Al3F2",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "Al",
+      "F"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "Al",
+    "F"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "Al3F2",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"Al3F2\"",
+      "hits": [],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"Al3F2\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "unverified-doi (arxiv)"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2003.11.111",
+        "crossref_title": "Single crystal growth of skutterudite CoP3 under high pressure"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-Sr3F": {
+   "formula": "Sr3F",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "F",
+      "Sr"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "F",
+    "Sr"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "Sr3F",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"Sr3F\"",
+      "hits": [],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"Sr3F\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "unverified-doi (arxiv)"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "unverified-doi (arxiv)"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-Al2N": {
+   "formula": "Al2N",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "Al",
+      "N"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "Al",
+    "N"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "Al2N",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"Al2N\"",
+      "hits": [],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"Al2N\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2020.125608",
+        "crossref_title": "Growth of different faces in a body centered cubic lattice: A case of the phase-field-crystal modeling"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2003.11.111",
+        "crossref_title": "Single crystal growth of skutterudite CoP3 under high pressure"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  },
+  "AIRSS-Mg2N": {
+   "formula": "Mg2N",
+   "filters": {
+    "cost_gate": {
+     "elements": [
+      "Mg",
+      "N"
+     ],
+     "banned_hits": [],
+     "passed": true
+    }
+   },
+   "elements": [
+    "Mg",
+    "N"
+   ],
+   "dft": {
+    "pbe_gap_indirect_eV": null,
+    "pbe_gap_direct_min_eV": null,
+    "hse06_gap_indirect_eV": null,
+    "hse06_gap_direct_min_eV": null,
+    "hse06_job_done": false,
+    "hse06_light_gap_indirect_eV": null,
+    "hull_dE_eV_per_atom": null,
+    "hull_dE_valid": false,
+    "hull_note": "candidate PBE energy or refs missing"
+   },
+   "db_classify": {
+    "formula": "Mg2N",
+    "category": 3,
+    "confidence": "low-medium (absence from searched DBs only; not proof of novelty)",
+    "evidence": [
+     "MP queried (HTTP 200 via api.materialsproject.org/materials/core/): 0 exact-formula entries - absence is NOT proof of novelty",
+     "COD: 0 entries with this formula"
+    ],
+    "provenance": "amde/novelty.py: local known set + MP API (if key) + COD REST + StructureMatcher; queries in query_log.jsonl"
+   },
+   "literature": {
+    "queries": {
+     "formula": {
+      "query": "\"Mg2N\"",
+      "hits": [],
+      "reused": true
+     },
+     "formula_crystal": {
+      "query": "\"Mg2N\" crystal OR phase OR structure",
+      "hits": [
+       {
+        "title": "Growth of different faces in a body centered cubic lattice: a case of the phase-field-crystal modeling",
+        "doi": "10.1016/j.jcrysgro.2020.125608",
+        "year": "2019",
+        "arxiv_id": "1911.08248v2",
+        "authors": [
+         "Vladimir Ankudinov",
+         "Peter K. Galenko"
+        ],
+        "abstract": "Interface energy and kinetic coefficient of crystal growth strongly depend on the face of the crystalline lattice. To investigate the kinetic anisotropy and velocity of different crystallographic faces we use the hyperbolic (modified) phase field crystal model which takes into account atomic density (as a slow thermodynamic variable) and atomic flux (as a fast thermodynamic variable). Such model covers slow and rapid regimes of interfaces propagation at small and large driving forces during solidification. In example of BCC crystal lattice invading the homogeneous liquid, dynamical regimes of ",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2020.125608",
+        "crossref_title": "Growth of different faces in a body centered cubic lattice: A case of the phase-field-crystal modeling"
+       },
+       {
+        "title": "Phase diagram analysis and crystal growth of solid solutions Ca_{1-x}Sr_xF_2",
+        "doi": "10.1016/j.jcrysgro.2007.09.031",
+        "year": "2007",
+        "arxiv_id": "0708.4323v2",
+        "authors": [
+         "D. Klimm",
+         "M. Rabe",
+         "R. Bertram",
+         "R. Uecker",
+         "L. Parthier"
+        ],
+        "abstract": "The binary phase diagram CaF$_2$--SrF$_2$ was investigated by differential thermal analysis (DTA). Both substances exhibit unlimited mutual solubility with an azeotropic point showing a minimum melting temperature of T_\\mathrm{min}=1373^{\\circ}$C for the composition Ca$_{0.582}$Sr$_{0.418}$F$_2$. Close to this composition, homogeneous single crystals up to 30 mm diameter without remarkable segregation could be grown by the Czochralski method.",
+        "source_api": "arxiv",
+        "verified": true,
+        "provenance": "crossref:10.1016/j.jcrysgro.2007.09.031",
+        "crossref_title": "Phase diagram analysis and crystal growth of solid solutions"
+       },
+       {
+        "title": "Single Crystal Growth of Skutterudite CoP3 under High Pressure",
+        "doi": "10.1016/j.jcrysgro.2003.11.111",
+        "year": "2003",
+        "arxiv_id": "0312059v1",
+        "authors": [
+         "C. H. Lee",
+         "H. Kito",
+         "H. Ihara",
+         "K. Akita",
+         "N. Yanase"
+        ],
+        "abstract": "A new method to grow single crystals of skutterudite compounds is examined. Using a wedge-type, cubic-anvil, high-pressure apparatus, single crystals of CoP3 were grown from stoichiometric melts under a pressure of 3.5 GPa. Powder x-ray diffraction and electron probe microanalysis measurements indicate that the as-grown boules are a single phase of CoP3. The results suggest that CoP3 is a congruent melting compound under high pressure.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "unverified-doi (arxiv)"
+       },
+       {
+        "title": "Crystal Growth of a New 8H Perovskite Sr8Os6.3O24 Exhibiting High TC Ferromagnetism",
+        "doi": null,
+        "year": "2021",
+        "arxiv_id": "2103.06305v1",
+        "authors": [
+         "Gohil S. Thakur",
+         "Thomas Doert",
+         "Shrikant Mohitkar",
+         "Walter Schnelle",
+         "Claudia Felser"
+        ],
+        "abstract": "Single crystals of a new twinned hexagonal perovskite compound Sr8Os6.3O24 have been synthesized, and structural and magnetic properties have been determined. The compound crystallizes in a hexagonal cell with lattice parameters a = 9.6988(3) Å and c = 18.1657(5) Å. The structure is an eight-layered hexagonal B-site deficient perovskite with the layer sequence (ccch)2 and represents the first example of a hexagonal structure among 5d oxides adopting a twin option. The sample shows spontaneous ferromagnetic magnetization below 430 K with a small saturation moment of 0.11 μB/Os ion. This is the ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Crystal growth and properties of the non-centrosymmetric superconductor, Ru7B3",
+        "doi": "10.1016/j.jcrysgro.2014.03.003",
+        "year": "2014",
+        "arxiv_id": "1403.1776v1",
+        "authors": [
+         "Ravi P. Singh",
+         "Natalia A. Parzyk",
+         "Martin R. Lees",
+         "Don McK Paul",
+         "Geetha Balakrishnan"
+        ],
+        "abstract": "We describe the crystal growth of high quality single crystals of the non-centrosymmetric superconductor, Ru7B3 by the floating zone technique, using an optical furnace equipped with xenon arc lamps. The crystals obtained are large and suitable for detailed measurements, and have been examined using x-ray Laue patterns. The superconducting properties of the crystals obtained have been investigated by magnetisation and resistivity measurements. Crystals have also been grown starting with enriched 11B isotope, making them suitable for neutron scattering experiments.",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and characterization of CaFe$_{1-x}$Co$_x$AsF single crystals by CaAs flux method",
+        "doi": "10.1016/j.jcrysgro.2016.07.029",
+        "year": "2016",
+        "arxiv_id": "1605.04642v1",
+        "authors": [
+         "Yonghui Ma",
+         "Kangkang Hu",
+         "Qiucheng Ji",
+         "Bo Gao",
+         "Hui Zhang"
+        ],
+        "abstract": "Millimeter sized single crystals of CaFe$_{1-x}$Co$_x$AsF were grown using a self-flux method. It is found that high-quality single crystals can be grown from three approaches with different initial raw materials. The chemical compositions and crystal structure were characterized carefully. The c-axis lattice constant is suppressed by the Co substitution. Superconductivity with the critical transition $T_c$ as high as 21 K was confirmed by both the resistivity and magnetic susceptibility measurements in the sample with $x$ = 0.12. Moreover, it is found that $T_c$ can be enhanced for about 1 K ",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Floating Zone Growth of Large Single Crystals of SrFeO_3-x",
+        "doi": "10.1016/j.jcrysgro.2012.09.049",
+        "year": "2012",
+        "arxiv_id": "1208.6030v1",
+        "authors": [
+         "D. C. Peets",
+         "Jung-hwa Kim",
+         "M. Reehuis",
+         "P. Dosanjh",
+         "B. Keimer"
+        ],
+        "abstract": "The Fe^{4+}-containing cubic perovskite phase SrFeO_3-x is of interest both for its high-temperature, oxygen-conducting properties as a solid oxide fuel cell component, and at low temperatures, where it exhibits a plethora of helical magnetic phases and a candidate Skyrmion lattice. However, a sequence of structural phase transitions encountered on cooling to room temperature has limited the size of single crystals. We report the floating-zone growth and oxygen-annealing of multiple-cubic-centimetre-sized single crystals of SrFeO_3-x, suitable for inelastic neutron scattering and other measure",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       },
+       {
+        "title": "Growth and Characterization of Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$ Single Crystals",
+        "doi": "10.1016/j.jcrysgro.2007.02.043",
+        "year": "2006",
+        "arxiv_id": "0611349v3",
+        "authors": [
+         "Huiqian Luo",
+         "Lei Fang",
+         "Gang Mu",
+         "Hai-Hu Wen"
+        ],
+        "abstract": "High-quality Bi$_{2+x}$Sr$_{2-x}$CuO$_{6+δ}$(0$<$x$\\leq$0.5) single crystals have been grown successfully using the travelling-solvent floating-zone(TSFZ) technique. The samples with $x >$ 0.05 are in the underdoped level. The structure of these crystals was investigated by X-ray diffraction. The evolution of c-axis lattice parameters with varied \\emph{x} is displayed, which is strongly associated with the behavior of $T_{c}$. The crystals exhibit superconducting transitions with $T_c=9$ to 0.8 K for the samples with $x=0.05$ to 0.20, while for samples with $x=0.25$ and above no superconductiv",
+        "source_api": "arxiv",
+        "verified": false,
+        "provenance": "arxiv (unverified)"
+       }
+      ],
+      "reused": true
+     }
+    },
+    "exact_formula_mentions": [],
+    "n_mentions": 0,
+    "caveat": "exact-token title/abstract match; may hit diatomic-molecule papers (e.g. gas-phase MgF/AlF spectroscopy) or unrelated acronyms (e.g. 'ALF' lattice-Fermion code) - human review of each mention required before treating as prior art"
+   }
+  }
+ },
+ "provenance": "MP API exact-formula (+structure matcher when key), COD REST, OpenAlex/arXiv/PubMed + Crossref DOI verification; queries logged query_log.jsonl; absence != novelty"
+}

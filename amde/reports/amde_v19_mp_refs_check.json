@@ -1,0 +1,331 @@
+{
+ "cand:Ba2F3": {
+  "formula": "Ba2F3",
+  "n": 0,
+  "top": []
+ },
+ "cand:BaF": {
+  "formula": "BaF",
+  "n": 0,
+  "top": []
+ },
+ "cand:Zn2F3": {
+  "formula": "Zn2F3",
+  "n": 0,
+  "top": []
+ },
+ "cand:Al3F2": {
+  "formula": "Al3F2",
+  "n": 0,
+  "top": []
+ },
+ "cand:Sr3F": {
+  "formula": "Sr3F",
+  "n": 0,
+  "top": []
+ },
+ "cand:Mg2N": {
+  "formula": "Mg2N",
+  "n": 0,
+  "top": []
+ },
+ "cand:Al2N": {
+  "formula": "Al2N",
+  "n": 0,
+  "top": []
+ },
+ "ref:BaF2": {
+  "formula": "BaF2",
+  "n": 3,
+  "top": [
+   {
+    "id": "mp-aaaaabnp",
+    "pretty": "BaF2",
+    "hull": 0.0,
+    "nsites": 3
+   },
+   {
+    "id": "mp-aaabfpwr",
+    "pretty": "BaF2",
+    "hull": 0.01871512666666586,
+    "nsites": 12
+   },
+   {
+    "id": "mp-aaaaamum",
+    "pretty": "BaF2",
+    "hull": 0.13628535166666822,
+    "nsites": 6
+   }
+  ]
+ },
+ "ref:Ba": {
+  "formula": "Ba",
+  "n": 11,
+  "top": [
+   {
+    "id": "mp-aaaaaace",
+    "pretty": "Ba",
+    "hull": 0.0,
+    "nsites": 2
+   },
+   {
+    "id": "mp-aaackkoe",
+    "pretty": "Ba",
+    "hull": 7.525499999871954e-05,
+    "nsites": 2
+   },
+   {
+    "id": "mp-aaacifyr",
+    "pretty": "Ba",
+    "hull": 0.018660004999997426,
+    "nsites": 2
+   },
+   {
+    "id": "mp-aaaaaaes",
+    "pretty": "Ba",
+    "hull": 0.06425214499999754,
+    "nsites": 2
+   }
+  ]
+ },
+ "ref:ZnF2": {
+  "formula": "ZnF2",
+  "n": 2,
+  "top": [
+   {
+    "id": "mp-aaaaacub",
+    "pretty": "ZnF2",
+    "hull": 0.0,
+    "nsites": 6
+   },
+   {
+    "id": "mp-aaaaalkn",
+    "pretty": "ZnF2",
+    "hull": 0.0023652708333337102,
+    "nsites": 12
+   }
+  ]
+ },
+ "ref:Zn": {
+  "formula": "Zn",
+  "n": 8,
+  "top": [
+   {
+    "id": "mp-aaaaaadb",
+    "pretty": "Zn",
+    "hull": 0.0,
+    "nsites": 2
+   },
+   {
+    "id": "mp-aaafupqq",
+    "pretty": "Zn",
+    "hull": 0.005205379999999593,
+    "nsites": 1
+   },
+   {
+    "id": "mp-aaacppdc",
+    "pretty": "Zn",
+    "hull": 0.007402094999999775,
+    "nsites": 3
+   },
+   {
+    "id": "mp-aaacsvzs",
+    "pretty": "Zn",
+    "hull": 0.04885189270000012,
+    "nsites": 100
+   }
+  ]
+ },
+ "ref:AlF3": {
+  "formula": "AlF3",
+  "n": 14,
+  "top": [
+   {
+    "id": "mp-aaaaaasa",
+    "pretty": "AlF3",
+    "hull": 0.0,
+    "nsites": 8
+   },
+   {
+    "id": "mp-aaackucl",
+    "pretty": "AlF3",
+    "hull": 0.002904201249999794,
+    "nsites": 12
+   },
+   {
+    "id": "mp-aaacpiah",
+    "pretty": "AlF3",
+    "hull": 0.009294764999999927,
+    "nsites": 8
+   },
+   {
+    "id": "mp-aaaaalxf",
+    "pretty": "AlF3",
+    "hull": 0.009358996249999585,
+    "nsites": 4
+   }
+  ]
+ },
+ "ref:Al": {
+  "formula": "Al",
+  "n": 10,
+  "top": [
+   {
+    "id": "mp-aaaaaafe",
+    "pretty": "Al",
+    "hull": 0.0,
+    "nsites": 1
+   },
+   {
+    "id": "mp-aaacpifo",
+    "pretty": "Al",
+    "hull": 0.010480727500000064,
+    "nsites": 4
+   },
+   {
+    "id": "mp-aaafupsa",
+    "pretty": "Al",
+    "hull": 0.03207822500000024,
+    "nsites": 2
+   },
+   {
+    "id": "mp-aaacsvxp",
+    "pretty": "Al",
+    "hull": 0.09475041080000057,
+    "nsites": 100
+   }
+  ]
+ },
+ "ref:SrF2": {
+  "formula": "SrF2",
+  "n": 4,
+  "top": [
+   {
+    "id": "mp-aaaaablt",
+    "pretty": "SrF2",
+    "hull": 0.0,
+    "nsites": 3
+   },
+   {
+    "id": "mp-aaacktnr",
+    "pretty": "SrF2",
+    "hull": 0.02665916666666579,
+    "nsites": 12
+   },
+   {
+    "id": "mp-aaacksnw",
+    "pretty": "SrF2",
+    "hull": 0.06457278833333291,
+    "nsites": 12
+   },
+   {
+    "id": "mp-aaacfzug",
+    "pretty": "SrF2",
+    "hull": 0.17096475333333316,
+    "nsites": 6
+   }
+  ]
+ },
+ "ref:Sr": {
+  "formula": "Sr",
+  "n": 11,
+  "top": [
+   {
+    "id": "mp-aaaaaafj",
+    "pretty": "Sr",
+    "hull": 0.0,
+    "nsites": 2
+   },
+   {
+    "id": "mp-aaacpoar",
+    "pretty": "Sr",
+    "hull": 0.0029346366666676005,
+    "nsites": 3
+   },
+   {
+    "id": "mp-aaabxivy",
+    "pretty": "Sr",
+    "hull": 0.02695565249999987,
+    "nsites": 4
+   },
+   {
+    "id": "mp-aaaaaacy",
+    "pretty": "Sr",
+    "hull": 0.044811709999999394,
+    "nsites": 1
+   }
+  ]
+ },
+ "ref:Mg3N2": {
+  "formula": "Mg3N2",
+  "n": 1,
+  "top": [
+   {
+    "id": "mp-aaaaachz",
+    "pretty": "Mg3N2",
+    "hull": 0.0,
+    "nsites": 40
+   }
+  ]
+ },
+ "ref:Mg": {
+  "formula": "Mg",
+  "n": 9,
+  "top": [
+   {
+    "id": "mp-aaaaaafx",
+    "pretty": "Mg",
+    "hull": 0.0,
+    "nsites": 2
+   },
+   {
+    "id": "mp-aaacdjxc",
+    "pretty": "Mg",
+    "hull": 0.008570822499999409,
+    "nsites": 4
+   },
+   {
+    "id": "mp-aaackgnq",
+    "pretty": "Mg",
+    "hull": 0.010957432777777498,
+    "nsites": 9
+   },
+   {
+    "id": "mp-aaacidek",
+    "pretty": "Mg",
+    "hull": 0.03018996499999993,
+    "nsites": 1
+   }
+  ]
+ },
+ "ref:AlN": {
+  "formula": "AlN",
+  "n": 4,
+  "top": [
+   {
+    "id": "mp-aaaaaazl",
+    "pretty": "AlN",
+    "hull": 0.0,
+    "nsites": 4
+   },
+   {
+    "id": "mp-aaaaacnk",
+    "pretty": "AlN",
+    "hull": 0.020749162499999585,
+    "nsites": 2
+   },
+   {
+    "id": "mp-aaaaatmw",
+    "pretty": "AlN",
+    "hull": 0.11529023000000116,
+    "nsites": 4
+   },
+   {
+    "id": "mp-aaaaabze",
+    "pretty": "AlN",
+    "hull": 0.17200263750000033,
+    "nsites": 2
+   }
+  ]
+ }
+}
